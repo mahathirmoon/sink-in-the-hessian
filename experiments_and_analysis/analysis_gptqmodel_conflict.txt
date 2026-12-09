@@ -1,0 +1,43 @@
+============================== GPTQModel 7.15.0 (exclude minus keep)
+base: wt2 std 9.29 | wt2 start token per window 9.36 | their rows: mean 192 tokens
+variant                                                wt2 std wt2 S/win  FLORES  Bangla   nonLat   Latin
+GM1|their-recipe|their-rows|bs8|keep                     78.16     10.17   12.97   34.40    16.70    8.00
+GM2|their-recipe|their-rows|bs8|exclude                  12.50     12.53   41.78  109.14    54.43   24.90
+GM3|their-recipe|their-rows|bs1|keep                     78.16     10.17   12.97   34.40    16.70    8.00
+GM4|their-recipe|their-rows|bs1|exclude                  12.50     12.53   41.78  109.14    54.43   24.90
+GM5|their-recipe|our-windows|keep                        16.02     10.45   15.58   44.45    20.79    8.63
+GM6|their-recipe|our-windows|exclude                     11.57     11.53   28.05   75.34    36.06   17.38
+GM7|e15-config|our-windows|keep                        2124.30     10.03   10.60   26.78    14.05    6.01
+GM8|e15-config|our-windows|exclude                       10.80     10.80   18.81   48.83    24.87   10.73
+
+first minus second (FLORES mean D; 95% CI):
+  their-recipe|their-rows|bs8  +28.81 [+18.68, +41.79]* | Bangla  +74.74 | non-Latin +37.74 | Latin +16.90 | wt2 std prefers first, wt2 S/window prefers second
+  their-recipe|their-rows|bs1  +28.81 [+18.68, +41.79]* | Bangla  +74.74 | non-Latin +37.74 | Latin +16.90 | wt2 std prefers first, wt2 S/window prefers second
+  their-recipe|our-windows    +12.48 [ +9.01, +16.83]* | Bangla  +30.88 | non-Latin +15.27 | Latin  +8.75 | wt2 std prefers first, wt2 S/window prefers second
+  e15-config|our-windows       +8.20 [ +5.58, +11.53]* | Bangla  +22.05 | non-Latin +10.82 | Latin  +4.72 | wt2 std prefers first, wt2 S/window prefers second
+
+batch size 8 vs 1 identical: True
+
+============================== textbook GPTQ (no toolkit)
+base: wt2 std 9.29 | wt2 start token per window 9.36 | their rows: mean 192 tokens
+variant                                                wt2 std wt2 S/win  FLORES  Bangla   nonLat   Latin
+rtn|sym                                                  11.75     11.91   21.81   54.79    28.36   13.08
+rtn|asym                                                 11.20     11.35   17.89   47.72    23.59   10.29
+T1|their-rows|bos-kept|sym-act|d0.01                    274.77     10.16   15.17   40.05    19.77    9.03
+T2|their-rows|bos-row-deleted|sym-act|d0.01              15.37     15.22   60.84  127.92    74.71   42.34
+T3|their-rows|no-bos|sym-act|d0.01                       11.40     32.05   59.02  123.68    74.18   38.79
+T4|anchor|our-windows|start|asym|d0.01                 2668.53     10.11   10.56   26.01    14.00    5.97
+T5|anchor|our-windows|start|sym-act|d0.01                17.81     10.15   13.73   37.18    18.37    7.56
+T6|anchor|our-windows|start-row-deleted|sym-act|d0.01     15.61     15.39   67.29  146.57    84.91   43.80
+
+first minus second (FLORES mean D; 95% CI):
+  T2 - T1                     +45.67 [+34.84, +58.98]* | Bangla  +87.87 | non-Latin +54.94 | Latin +33.31 | wt2 std prefers first, wt2 S/window prefers second
+  T3 - T1                     +43.85 [+36.01, +51.68]* | Bangla  +83.63 | non-Latin +54.42 | Latin +29.76 | wt2 std prefers first, wt2 S/window prefers second
+  T6 - T5                     +53.56 [+39.46, +70.67]* | Bangla +109.39 | non-Latin +66.54 | Latin +36.24 | wt2 std prefers first, wt2 S/window prefers second
+
+anchors (FLORES mean D: this run vs paper):
+  T4|anchor|our-windows|start|asym|d0.01                10.56 vs  10.78
+  T5|anchor|our-windows|start|sym-act|d0.01             13.73 vs  13.69
+  T6|anchor|our-windows|start-row-deleted|sym-act|d0.01  67.29 vs  61.96
+premise check (layer 0, position 0 max |diff| across rows): T1 0, T2 0, T3 0.15, T4 0, T5 0, T6 0
+transformers 5.20.2, torch 2.11.0+cu130

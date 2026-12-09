@@ -1,0 +1,670 @@
+20:59:26 device cuda Tesla T4 torch 2.11.0+cu130 transformers 5.20.2
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 59085.80 examples/s]
+20:59:36 data en articles 258 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 45146.43 examples/s]
+20:59:41 data ru articles 50 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 47254.44 examples/s]
+20:59:46 data hi articles 50 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 42743.29 examples/s]
+20:59:51 data bn articles 51 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 134562.21 examples/s]
+20:59:57 data sw articles 61 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 91463.31 examples/s]
+21:00:01 data zh articles 13 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 138981.39 examples/s]
+21:00:05 data es articles 15 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 134289.35 examples/s]
+21:00:09 data fr articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 135304.98 examples/s]
+21:00:14 data de articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 88900.04 examples/s]
+21:00:18 data ja articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 54809.99 examples/s]
+21:00:23 data ar articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 96371.55 examples/s]
+21:00:28 data ko articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 130374.86 examples/s]
+21:00:32 data tr articles 15 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 98599.28 examples/s]
+21:00:36 data vi articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 38671.04 examples/s]
+21:00:41 data th articles 15 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 144448.54 examples/s]
+21:00:45 data id articles 15 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 47204.21 examples/s]
+21:00:50 data fa articles 15 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 45788.79 examples/s]
+21:00:54 data ur articles 17 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 34006.03 examples/s]
+21:00:59 data ta articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 42236.35 examples/s]
+21:01:03 data te articles 13 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 103265.59 examples/s]
+21:01:07 data yo articles 14 passages 488 questions 900
+21:01:07 data done 122 s; common questions 900
+
+Generating test split:   0%|          | 0/4358 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 4358/4358 [00:00<00:00, 502233.19 examples/s]
+
+Generating train split:   0%|          | 0/36718 [00:00<?, ? examples/s]
+Generating train split: 100%|██████████| 36718/36718 [00:00<00:00, 861121.73 examples/s]
+
+Generating validation split:   0%|          | 0/3760 [00:00<?, ? examples/s]
+Generating validation split: 100%|██████████| 3760/3760 [00:00<00:00, 634146.25 examples/s]
+21:01:12 Qwen3-1.7B-x2s start token 151643 <|endoftext|>
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+21:01:21 Qwen3-1.7B-x2s WikiText-2 windows 146 | FLORES tokens per passage (mean, max): {'en': (106, 279), 'ru': (184, 490), 'hi': (456, 1273), 'bn': (524, 1328), 'sw': (202, 544), 'zh': (117, 294), 'es': (164, 442), 'fr': (171, 452), 'de': (171, 457), 'ja': (153, 381), 'ar': (179, 475), 'ko': (177, 459), 'tr': (177, 478), 'vi': (155, 361), 'th': (279, 726), 'id': (168, 428), 'fa': (283, 689), 'ur': (345, 904), 'ta': (658, 1747), 'te': (755, 1967), 'yo': (292, 663)}
+21:01:21 Qwen3-1.7B-x2s jobs [('gptq|EN|0.01|mid|d0', 160, 0.0099), ('sgpt|EN|0.01|mid|d0', 160, 0.0099), ('sgpt|EN|0.01|bos|d0', 160, 0.0099), ('sgpt|BAL21|0.01|mid|d0', 168, 0.0099), ('sgpt|BAL21|0.01|bos|d0', 168, 0.0099)]
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+21:02:50 Qwen3-1.7B-x2s amp check: max relative gap 5.402889189309772e-05 use amp: True
+21:04:53 Qwen3-1.7B-x2s baseline BPB {'en': 0.8451, 'ru': 0.565, 'hi': 0.5788, 'bn': 0.6126, 'sw': 2.1174, 'zh': 1.0723, 'es': 0.9209, 'fr': 0.8301, 'de': 0.9187, 'ja': 0.8983, 'ar': 0.8413, 'ko': 1.0743, 'tr': 1.1527, 'vi': 0.8178, 'th': 0.4728, 'id': 1.0192, 'fa': 0.8606, 'ur': 0.9757, 'ta': 0.5327, 'te': 0.6355, 'yo': 2.4505} sec 122.8
+21:06:56 Qwen3-1.7B-x2s original weights stored as torch.bfloat16
+21:07:32 Qwen3-1.7B-x2s smoke SparseGPT per-matrix sparsity layer 0 job 1 site down down=0.5000
+time 1.85
+error 0.028658023104071617
+21:07:34 Qwen3-1.7B-x2s smoke SparseGPT reference check layer 0 site down mask disagreement 0.00040705999708734453 relative difference 0.017114488407969475 loss ratio ours/reference 1.0000003400643172
+21:07:34 Qwen3-1.7B-x2s smoke SparseGPT per-matrix sparsity layer 0 job 2 site down down=0.5000
+21:07:34 Qwen3-1.7B-x2s smoke SparseGPT per-matrix sparsity layer 0 job 3 site down down=0.5000
+21:07:34 Qwen3-1.7B-x2s smoke SparseGPT per-matrix sparsity layer 0 job 4 site down down=0.5000
+21:07:36 Qwen3-1.7B-x2s smoke SparseGPT per-matrix sparsity layer 0 job 1 site mlp gate=0.5000 up=0.5000
+time 0.54
+error 0.09138335287570953
+time 0.51
+error 0.0632811188697815
+21:07:37 Qwen3-1.7B-x2s smoke SparseGPT reference check layer 0 site mlp mask disagreement 0.0005445480346679688 relative difference 0.01958548091351986 loss ratio ours/reference 0.9999711410776664
+21:07:37 Qwen3-1.7B-x2s smoke SparseGPT per-matrix sparsity layer 0 job 2 site mlp gate=0.5000 up=0.5000
+21:07:37 Qwen3-1.7B-x2s smoke SparseGPT per-matrix sparsity layer 0 job 3 site mlp gate=0.5000 up=0.5000
+21:07:37 Qwen3-1.7B-x2s smoke SparseGPT per-matrix sparsity layer 0 job 4 site mlp gate=0.5000 up=0.5000
+21:07:38 Qwen3-1.7B-x2s smoke SparseGPT per-matrix sparsity layer 0 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+time 0.55
+error 0.021823378279805183
+time 0.59
+error 0.011470265686511993
+time 0.57
+error 0.010911574587225914
+21:07:40 Qwen3-1.7B-x2s smoke SparseGPT reference check layer 0 site attn mask disagreement 0.00017762184143066406 relative difference 0.010050998069345951 loss ratio ours/reference 0.9999818180012077
+21:07:40 Qwen3-1.7B-x2s smoke SparseGPT per-matrix sparsity layer 0 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:07:40 Qwen3-1.7B-x2s smoke SparseGPT per-matrix sparsity layer 0 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:07:40 Qwen3-1.7B-x2s smoke SparseGPT per-matrix sparsity layer 0 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:07:40 Qwen3-1.7B-x2s smoke SparseGPT per-matrix sparsity layer 0 job 1 site o o=0.5000
+time 0.52
+error 0.02656685933470726
+21:07:41 Qwen3-1.7B-x2s smoke SparseGPT reference check layer 0 site o mask disagreement 0.00019741058349609375 relative difference 0.01074138842523098 loss ratio ours/reference 1.0000316082358185
+21:07:41 Qwen3-1.7B-x2s smoke SparseGPT per-matrix sparsity layer 0 job 2 site o o=0.5000
+21:07:41 Qwen3-1.7B-x2s smoke SparseGPT per-matrix sparsity layer 0 job 3 site o o=0.5000
+21:07:41 Qwen3-1.7B-x2s smoke SparseGPT per-matrix sparsity layer 0 job 4 site o o=0.5000
+21:07:47 Qwen3-1.7B-x2s smoke layer 0 {'pass1': 13.7, 'chol': 2.3, 'gptq': 12.8, 'pass2': 5.9} elapsed 522 gpu peak GB 9.06 | RAM used GB 10.5 of 31.3 | /tmp used GB 5645.9
+21:08:06 Qwen3-1.7B-x2s smoke SparseGPT per-matrix sparsity layer 1 job 1 site down down=0.5000
+time 1.73
+error 0.008172031491994858
+21:08:08 Qwen3-1.7B-x2s smoke SparseGPT reference check layer 1 site down mask disagreement 8.440017700195312e-05 relative difference 0.00913989543914795 loss ratio ours/reference 0.9999956298014195
+21:08:08 Qwen3-1.7B-x2s smoke SparseGPT per-matrix sparsity layer 1 job 2 site down down=0.5000
+21:08:08 Qwen3-1.7B-x2s smoke SparseGPT per-matrix sparsity layer 1 job 3 site down down=0.5000
+21:08:08 Qwen3-1.7B-x2s smoke SparseGPT per-matrix sparsity layer 1 job 4 site down down=0.5000
+21:08:09 Qwen3-1.7B-x2s smoke SparseGPT per-matrix sparsity layer 1 job 1 site mlp gate=0.5000 up=0.5000
+time 0.52
+error 0.037719883024692535
+time 0.52
+error 0.014595679938793182
+21:08:10 Qwen3-1.7B-x2s smoke SparseGPT reference check layer 1 site mlp mask disagreement 9.322166442871094e-05 relative difference 0.006709061097353697 loss ratio ours/reference 1.0000065635370237
+21:08:10 Qwen3-1.7B-x2s smoke SparseGPT per-matrix sparsity layer 1 job 2 site mlp gate=0.5000 up=0.5000
+21:08:10 Qwen3-1.7B-x2s smoke SparseGPT per-matrix sparsity layer 1 job 3 site mlp gate=0.5000 up=0.5000
+21:08:10 Qwen3-1.7B-x2s smoke SparseGPT per-matrix sparsity layer 1 job 4 site mlp gate=0.5000 up=0.5000
+21:08:11 Qwen3-1.7B-x2s smoke SparseGPT per-matrix sparsity layer 1 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+time 0.51
+error 0.01660585217177868
+time 0.51
+error 0.008223957382142544
+time 0.51
+error 0.010007593780755997
+21:08:13 Qwen3-1.7B-x2s smoke SparseGPT reference check layer 1 site attn mask disagreement 0.0003437995910644531 relative difference 0.013675046153366566 loss ratio ours/reference 1.0000132432926434
+21:08:13 Qwen3-1.7B-x2s smoke SparseGPT per-matrix sparsity layer 1 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:08:13 Qwen3-1.7B-x2s smoke SparseGPT per-matrix sparsity layer 1 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:08:13 Qwen3-1.7B-x2s smoke SparseGPT per-matrix sparsity layer 1 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:08:13 Qwen3-1.7B-x2s smoke SparseGPT per-matrix sparsity layer 1 job 1 site o o=0.5000
+time 0.54
+error 0.028459250926971436
+21:08:14 Qwen3-1.7B-x2s smoke SparseGPT reference check layer 1 site o mask disagreement 0.00017595291137695312 relative difference 0.009947892278432846 loss ratio ours/reference 0.9999976780739706
+21:08:14 Qwen3-1.7B-x2s smoke SparseGPT per-matrix sparsity layer 1 job 2 site o o=0.5000
+21:08:14 Qwen3-1.7B-x2s smoke SparseGPT per-matrix sparsity layer 1 job 3 site o o=0.5000
+21:08:14 Qwen3-1.7B-x2s smoke SparseGPT per-matrix sparsity layer 1 job 4 site o o=0.5000
+21:08:20 Qwen3-1.7B-x2s smoke layer 1 {'pass1': 27.5, 'chol': 4.7, 'gptq': 23.9, 'pass2': 11.8} elapsed 555 gpu peak GB 9.06 | RAM used GB 10.3 of 31.3 | /tmp used GB 5646.1
+21:08:47 Qwen3-1.7B-x2s smoke gptq|EN|0.01|mid|d0 en= -0.60 ru=  0.36 hi=  2.55 bn=  2.16 sw=  0.28 | worst=3.85 mean=1.25 (21 langs) | no-start-token mean 1.11 | WikiText-2 ppl no-start 8.94 start 8.97 (base 8.93 8.96) | 18s
+21:09:06 Qwen3-1.7B-x2s smoke sgpt|EN|0.01|mid|d0 en=  1.03 ru=  1.26 hi= 32.18 bn= 53.88 sw=  1.89 | worst=77.37 mean=18.02 (21 langs) | no-start-token mean 17.19 | WikiText-2 ppl no-start 9.10 start 9.29 (base 8.93 8.96) | 36s
+21:09:24 Qwen3-1.7B-x2s smoke sgpt|EN|0.01|bos|d0 en=  1.01 ru=  1.26 hi= 30.13 bn= 48.28 sw=  1.87 | worst=76.30 mean=17.22 (21 langs) | no-start-token mean 17.30 | WikiText-2 ppl no-start 9.09 start 9.18 (base 8.93 8.96) | 54s
+21:09:41 Qwen3-1.7B-x2s smoke sgpt|BAL21|0.01|mid|d0 en=  1.87 ru=  0.18 hi=  0.87 bn=  2.47 sw=  0.61 | worst=5.11 mean=2.08 (21 langs) | no-start-token mean 1.99 | WikiText-2 ppl no-start 9.05 start 9.16 (base 8.93 8.96) | 72s
+21:09:59 Qwen3-1.7B-x2s smoke sgpt|BAL21|0.01|bos|d0 en=  0.34 ru= -0.14 hi=  1.04 bn=  2.60 sw=  0.49 | worst=3.52 mean=1.55 (21 langs) | no-start-token mean 2.10 | WikiText-2 ppl no-start 9.02 start 9.05 (base 8.93 8.96) | 90s
+21:10:00 Qwen3-1.7B-x2s SMOKE OK 181.0 s
+21:10:00 Qwen3-1.7B-x2s disk for compressed weights: need about 6.8 GB, free 2511.2 GB
+21:10:23 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 0 job 1 site down down=0.5000
+21:10:23 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 0 job 2 site down down=0.5000
+21:10:23 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 0 job 3 site down down=0.5000
+21:10:23 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 0 job 4 site down down=0.5000
+21:10:24 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 0 job 1 site mlp gate=0.5000 up=0.5000
+21:10:24 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 0 job 2 site mlp gate=0.5000 up=0.5000
+21:10:24 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 0 job 3 site mlp gate=0.5000 up=0.5000
+21:10:24 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 0 job 4 site mlp gate=0.5000 up=0.5000
+21:10:25 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 0 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:10:25 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 0 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:10:25 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 0 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:10:25 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 0 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:10:26 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 0 job 1 site o o=0.5000
+21:10:26 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 0 job 2 site o o=0.5000
+21:10:26 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 0 job 3 site o o=0.5000
+21:10:26 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 0 job 4 site o o=0.5000
+21:10:32 Qwen3-1.7B-x2s full layer 0 {'pass1': 13.7, 'chol': 2.3, 'gptq': 5.9, 'pass2': 5.9} elapsed 687 gpu peak GB 9.06 | RAM used GB 11.2 of 31.3 | /tmp used GB 5645.9
+21:10:51 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 1 job 1 site down down=0.5000
+21:10:51 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 1 job 2 site down down=0.5000
+21:10:51 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 1 job 3 site down down=0.5000
+21:10:51 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 1 job 4 site down down=0.5000
+21:10:52 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 1 job 1 site mlp gate=0.5000 up=0.5000
+21:10:52 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 1 job 2 site mlp gate=0.5000 up=0.5000
+21:10:53 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 1 job 3 site mlp gate=0.5000 up=0.5000
+21:10:53 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 1 job 4 site mlp gate=0.5000 up=0.5000
+21:10:53 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 1 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:10:53 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 1 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:10:53 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 1 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:10:53 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 1 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:10:54 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 1 job 1 site o o=0.5000
+21:10:54 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 1 job 2 site o o=0.5000
+21:10:54 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 1 job 3 site o o=0.5000
+21:10:54 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 1 job 4 site o o=0.5000
+21:11:00 Qwen3-1.7B-x2s full layer 1 {'pass1': 27.5, 'chol': 4.6, 'gptq': 11.8, 'pass2': 11.8} elapsed 715 gpu peak GB 9.06 | RAM used GB 11.1 of 31.3 | /tmp used GB 5646.1
+21:11:19 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 2 job 1 site down down=0.5000
+21:11:19 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 2 job 2 site down down=0.5000
+21:11:19 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 2 job 3 site down down=0.5000
+21:11:19 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 2 job 4 site down down=0.5000
+21:11:20 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 2 job 1 site mlp gate=0.5000 up=0.5000
+21:11:20 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 2 job 2 site mlp gate=0.5000 up=0.5000
+21:11:20 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 2 job 3 site mlp gate=0.5000 up=0.5000
+21:11:20 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 2 job 4 site mlp gate=0.5000 up=0.5000
+21:11:21 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 2 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:11:21 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 2 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:11:21 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 2 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:11:21 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 2 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:11:22 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 2 job 1 site o o=0.5000
+21:11:22 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 2 job 2 site o o=0.5000
+21:11:22 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 2 job 3 site o o=0.5000
+21:11:22 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 2 job 4 site o o=0.5000
+21:11:27 Qwen3-1.7B-x2s full layer 2 {'pass1': 41.1, 'chol': 6.9, 'gptq': 17.7, 'pass2': 17.7} elapsed 743 gpu peak GB 9.06 | RAM used GB 11.1 of 31.3 | /tmp used GB 5646.3
+21:11:47 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 3 job 1 site down down=0.5000
+21:11:47 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 3 job 2 site down down=0.5000
+21:11:47 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 3 job 3 site down down=0.5000
+21:11:47 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 3 job 4 site down down=0.5000
+21:11:48 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 3 job 1 site mlp gate=0.5000 up=0.5000
+21:11:48 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 3 job 2 site mlp gate=0.5000 up=0.5000
+21:11:48 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 3 job 3 site mlp gate=0.5000 up=0.5000
+21:11:48 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 3 job 4 site mlp gate=0.5000 up=0.5000
+21:11:49 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 3 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:11:49 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 3 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:11:49 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 3 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:11:49 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 3 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:11:49 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 3 job 1 site o o=0.5000
+21:11:49 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 3 job 2 site o o=0.5000
+21:11:49 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 3 job 3 site o o=0.5000
+21:11:49 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 3 job 4 site o o=0.5000
+21:11:55 Qwen3-1.7B-x2s full layer 3 {'pass1': 54.8, 'chol': 9.2, 'gptq': 23.6, 'pass2': 23.7} elapsed 771 gpu peak GB 9.06 | RAM used GB 11.1 of 31.3 | /tmp used GB 5646.6
+21:12:15 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 4 job 1 site down down=0.5000
+21:12:15 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 4 job 2 site down down=0.5000
+21:12:15 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 4 job 3 site down down=0.5000
+21:12:15 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 4 job 4 site down down=0.5000
+21:12:16 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 4 job 1 site mlp gate=0.5000 up=0.5000
+21:12:16 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 4 job 2 site mlp gate=0.5000 up=0.5000
+21:12:16 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 4 job 3 site mlp gate=0.5000 up=0.5000
+21:12:16 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 4 job 4 site mlp gate=0.5000 up=0.5000
+21:12:17 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 4 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:12:17 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 4 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:12:17 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 4 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:12:17 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 4 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:12:17 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 4 job 1 site o o=0.5000
+21:12:17 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 4 job 2 site o o=0.5000
+21:12:17 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 4 job 3 site o o=0.5000
+21:12:17 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 4 job 4 site o o=0.5000
+21:12:23 Qwen3-1.7B-x2s full layer 4 {'pass1': 68.6, 'chol': 11.5, 'gptq': 29.6, 'pass2': 29.6} elapsed 799 gpu peak GB 9.06 | RAM used GB 11.1 of 31.3 | /tmp used GB 5646.8
+21:12:43 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 5 job 1 site down down=0.5000
+21:12:43 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 5 job 2 site down down=0.5000
+21:12:43 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 5 job 3 site down down=0.5000
+21:12:43 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 5 job 4 site down down=0.5000
+21:12:44 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 5 job 1 site mlp gate=0.5000 up=0.5000
+21:12:44 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 5 job 2 site mlp gate=0.5000 up=0.5000
+21:12:44 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 5 job 3 site mlp gate=0.5000 up=0.5000
+21:12:44 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 5 job 4 site mlp gate=0.5000 up=0.5000
+21:12:45 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 5 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:12:45 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 5 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:12:45 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 5 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:12:45 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 5 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:12:45 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 5 job 1 site o o=0.5000
+21:12:45 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 5 job 2 site o o=0.5000
+21:12:45 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 5 job 3 site o o=0.5000
+21:12:45 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 5 job 4 site o o=0.5000
+21:12:51 Qwen3-1.7B-x2s full layer 5 {'pass1': 82.3, 'chol': 13.8, 'gptq': 35.4, 'pass2': 35.5} elapsed 826 gpu peak GB 9.06 | RAM used GB 11.1 of 31.3 | /tmp used GB 5647.1
+21:13:11 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 6 job 1 site down down=0.5000
+21:13:11 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 6 job 2 site down down=0.5000
+21:13:11 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 6 job 3 site down down=0.5000
+21:13:11 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 6 job 4 site down down=0.5000
+21:13:12 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 6 job 1 site mlp gate=0.5000 up=0.5000
+21:13:12 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 6 job 2 site mlp gate=0.5000 up=0.5000
+21:13:12 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 6 job 3 site mlp gate=0.5000 up=0.5000
+21:13:12 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 6 job 4 site mlp gate=0.5000 up=0.5000
+21:13:13 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 6 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:13:13 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 6 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:13:13 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 6 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:13:13 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 6 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:13:13 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 6 job 1 site o o=0.5000
+21:13:13 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 6 job 2 site o o=0.5000
+21:13:13 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 6 job 3 site o o=0.5000
+21:13:13 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 6 job 4 site o o=0.5000
+21:13:19 Qwen3-1.7B-x2s full layer 6 {'pass1': 96.0, 'chol': 16.1, 'gptq': 41.3, 'pass2': 41.5} elapsed 854 gpu peak GB 9.06 | RAM used GB 11.1 of 31.3 | /tmp used GB 5647.3
+21:13:38 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 7 job 1 site down down=0.5000
+21:13:38 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 7 job 2 site down down=0.5000
+21:13:38 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 7 job 3 site down down=0.5000
+21:13:39 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 7 job 4 site down down=0.5000
+21:13:40 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 7 job 1 site mlp gate=0.5000 up=0.5000
+21:13:40 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 7 job 2 site mlp gate=0.5000 up=0.5000
+21:13:40 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 7 job 3 site mlp gate=0.5000 up=0.5000
+21:13:40 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 7 job 4 site mlp gate=0.5000 up=0.5000
+21:13:41 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 7 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:13:41 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 7 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:13:41 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 7 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:13:41 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 7 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:13:41 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 7 job 1 site o o=0.5000
+21:13:41 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 7 job 2 site o o=0.5000
+21:13:41 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 7 job 3 site o o=0.5000
+21:13:41 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 7 job 4 site o o=0.5000
+21:13:47 Qwen3-1.7B-x2s full layer 7 {'pass1': 109.8, 'chol': 18.4, 'gptq': 47.2, 'pass2': 47.3} elapsed 882 gpu peak GB 9.06 | RAM used GB 11.1 of 31.3 | /tmp used GB 5647.5
+21:14:06 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 8 job 1 site down down=0.5000
+21:14:06 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 8 job 2 site down down=0.5000
+21:14:06 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 8 job 3 site down down=0.5000
+21:14:06 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 8 job 4 site down down=0.5000
+21:14:08 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 8 job 1 site mlp gate=0.5000 up=0.5000
+21:14:08 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 8 job 2 site mlp gate=0.5000 up=0.5000
+21:14:08 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 8 job 3 site mlp gate=0.5000 up=0.5000
+21:14:08 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 8 job 4 site mlp gate=0.5000 up=0.5000
+21:14:09 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 8 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:14:09 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 8 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:14:09 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 8 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:14:09 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 8 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:14:09 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 8 job 1 site o o=0.5000
+21:14:09 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 8 job 2 site o o=0.5000
+21:14:09 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 8 job 3 site o o=0.5000
+21:14:09 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 8 job 4 site o o=0.5000
+21:14:15 Qwen3-1.7B-x2s full layer 8 {'pass1': 123.5, 'chol': 20.7, 'gptq': 53.0, 'pass2': 53.2} elapsed 910 gpu peak GB 9.06 | RAM used GB 11.1 of 31.3 | /tmp used GB 5647.8
+21:14:34 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 9 job 1 site down down=0.5000
+21:14:34 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 9 job 2 site down down=0.5000
+21:14:34 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 9 job 3 site down down=0.5000
+21:14:34 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 9 job 4 site down down=0.5000
+21:14:35 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 9 job 1 site mlp gate=0.5000 up=0.5000
+21:14:35 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 9 job 2 site mlp gate=0.5000 up=0.5000
+21:14:35 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 9 job 3 site mlp gate=0.5000 up=0.5000
+21:14:35 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 9 job 4 site mlp gate=0.5000 up=0.5000
+21:14:36 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 9 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:14:36 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 9 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:14:36 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 9 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:14:36 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 9 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:14:37 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 9 job 1 site o o=0.5000
+21:14:37 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 9 job 2 site o o=0.5000
+21:14:37 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 9 job 3 site o o=0.5000
+21:14:37 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 9 job 4 site o o=0.5000
+21:14:43 Qwen3-1.7B-x2s full layer 9 {'pass1': 137.2, 'chol': 23.0, 'gptq': 58.8, 'pass2': 59.1} elapsed 938 gpu peak GB 9.06 | RAM used GB 11.1 of 31.3 | /tmp used GB 5648.0
+21:15:02 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 10 job 1 site down down=0.5000
+21:15:02 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 10 job 2 site down down=0.5000
+21:15:02 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 10 job 3 site down down=0.5000
+21:15:02 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 10 job 4 site down down=0.5000
+21:15:03 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 10 job 1 site mlp gate=0.5000 up=0.5000
+21:15:03 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 10 job 2 site mlp gate=0.5000 up=0.5000
+21:15:03 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 10 job 3 site mlp gate=0.5000 up=0.5000
+21:15:03 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 10 job 4 site mlp gate=0.5000 up=0.5000
+21:15:04 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 10 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:15:04 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 10 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:15:04 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 10 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:15:04 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 10 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:15:04 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 10 job 1 site o o=0.5000
+21:15:04 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 10 job 2 site o o=0.5000
+21:15:04 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 10 job 3 site o o=0.5000
+21:15:04 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 10 job 4 site o o=0.5000
+21:15:10 Qwen3-1.7B-x2s full layer 10 {'pass1': 150.9, 'chol': 25.3, 'gptq': 64.7, 'pass2': 65.0} elapsed 966 gpu peak GB 9.06 | RAM used GB 11.1 of 31.3 | /tmp used GB 5648.2
+21:15:30 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 11 job 1 site down down=0.5000
+21:15:30 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 11 job 2 site down down=0.5000
+21:15:30 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 11 job 3 site down down=0.5000
+21:15:30 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 11 job 4 site down down=0.5000
+21:15:31 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 11 job 1 site mlp gate=0.5000 up=0.5000
+21:15:31 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 11 job 2 site mlp gate=0.5000 up=0.5000
+21:15:31 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 11 job 3 site mlp gate=0.5000 up=0.5000
+21:15:31 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 11 job 4 site mlp gate=0.5000 up=0.5000
+21:15:32 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 11 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:15:32 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 11 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:15:32 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 11 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:15:32 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 11 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:15:32 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 11 job 1 site o o=0.5000
+21:15:32 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 11 job 2 site o o=0.5000
+21:15:32 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 11 job 3 site o o=0.5000
+21:15:32 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 11 job 4 site o o=0.5000
+21:15:38 Qwen3-1.7B-x2s full layer 11 {'pass1': 164.6, 'chol': 27.6, 'gptq': 70.7, 'pass2': 71.0} elapsed 994 gpu peak GB 9.06 | RAM used GB 11.1 of 31.3 | /tmp used GB 5648.5
+21:15:58 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 12 job 1 site down down=0.5000
+21:15:58 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 12 job 2 site down down=0.5000
+21:15:58 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 12 job 3 site down down=0.5000
+21:15:58 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 12 job 4 site down down=0.5000
+21:15:59 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 12 job 1 site mlp gate=0.5000 up=0.5000
+21:15:59 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 12 job 2 site mlp gate=0.5000 up=0.5000
+21:15:59 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 12 job 3 site mlp gate=0.5000 up=0.5000
+21:15:59 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 12 job 4 site mlp gate=0.5000 up=0.5000
+21:16:00 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 12 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:16:00 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 12 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:16:00 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 12 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:16:00 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 12 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:16:00 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 12 job 1 site o o=0.5000
+21:16:00 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 12 job 2 site o o=0.5000
+21:16:00 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 12 job 3 site o o=0.5000
+21:16:00 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 12 job 4 site o o=0.5000
+21:16:06 Qwen3-1.7B-x2s full layer 12 {'pass1': 178.3, 'chol': 29.9, 'gptq': 76.4, 'pass2': 76.9} elapsed 1021 gpu peak GB 9.06 | RAM used GB 11.1 of 31.3 | /tmp used GB 5648.7
+21:16:25 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 13 job 1 site down down=0.5000
+21:16:25 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 13 job 2 site down down=0.5000
+21:16:25 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 13 job 3 site down down=0.5000
+21:16:25 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 13 job 4 site down down=0.5000
+21:16:27 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 13 job 1 site mlp gate=0.5000 up=0.5000
+21:16:27 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 13 job 2 site mlp gate=0.5000 up=0.5000
+21:16:27 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 13 job 3 site mlp gate=0.5000 up=0.5000
+21:16:27 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 13 job 4 site mlp gate=0.5000 up=0.5000
+21:16:28 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 13 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:16:28 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 13 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:16:28 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 13 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:16:28 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 13 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:16:28 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 13 job 1 site o o=0.5000
+21:16:28 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 13 job 2 site o o=0.5000
+21:16:28 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 13 job 3 site o o=0.5000
+21:16:28 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 13 job 4 site o o=0.5000
+21:16:34 Qwen3-1.7B-x2s full layer 13 {'pass1': 192.0, 'chol': 32.2, 'gptq': 82.3, 'pass2': 82.8} elapsed 1049 gpu peak GB 9.06 | RAM used GB 11.1 of 31.3 | /tmp used GB 5648.9
+21:16:53 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 14 job 1 site down down=0.5000
+21:16:53 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 14 job 2 site down down=0.5000
+21:16:53 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 14 job 3 site down down=0.5000
+21:16:53 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 14 job 4 site down down=0.5000
+21:16:54 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 14 job 1 site mlp gate=0.5000 up=0.5000
+21:16:54 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 14 job 2 site mlp gate=0.5000 up=0.5000
+21:16:54 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 14 job 3 site mlp gate=0.5000 up=0.5000
+21:16:54 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 14 job 4 site mlp gate=0.5000 up=0.5000
+21:16:55 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 14 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:16:55 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 14 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:16:55 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 14 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:16:55 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 14 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:16:56 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 14 job 1 site o o=0.5000
+21:16:56 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 14 job 2 site o o=0.5000
+21:16:56 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 14 job 3 site o o=0.5000
+21:16:56 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 14 job 4 site o o=0.5000
+21:17:02 Qwen3-1.7B-x2s full layer 14 {'pass1': 205.7, 'chol': 34.5, 'gptq': 88.0, 'pass2': 88.7} elapsed 1077 gpu peak GB 9.06 | RAM used GB 11.1 of 31.3 | /tmp used GB 5649.2
+21:17:21 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 15 job 1 site down down=0.5000
+21:17:21 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 15 job 2 site down down=0.5000
+21:17:21 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 15 job 3 site down down=0.5000
+21:17:21 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 15 job 4 site down down=0.5000
+21:17:22 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 15 job 1 site mlp gate=0.5000 up=0.5000
+21:17:22 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 15 job 2 site mlp gate=0.5000 up=0.5000
+21:17:22 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 15 job 3 site mlp gate=0.5000 up=0.5000
+21:17:22 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 15 job 4 site mlp gate=0.5000 up=0.5000
+21:17:23 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 15 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:17:23 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 15 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:17:23 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 15 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:17:23 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 15 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:17:24 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 15 job 1 site o o=0.5000
+21:17:24 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 15 job 2 site o o=0.5000
+21:17:24 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 15 job 3 site o o=0.5000
+21:17:24 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 15 job 4 site o o=0.5000
+21:17:30 Qwen3-1.7B-x2s full layer 15 {'pass1': 219.5, 'chol': 36.8, 'gptq': 94.1, 'pass2': 94.7} elapsed 1105 gpu peak GB 9.06 | RAM used GB 11.1 of 31.3 | /tmp used GB 5649.4
+21:17:49 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 16 job 1 site down down=0.5000
+21:17:49 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 16 job 2 site down down=0.5000
+21:17:49 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 16 job 3 site down down=0.5000
+21:17:49 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 16 job 4 site down down=0.5000
+21:17:50 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 16 job 1 site mlp gate=0.5000 up=0.5000
+21:17:50 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 16 job 2 site mlp gate=0.5000 up=0.5000
+21:17:50 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 16 job 3 site mlp gate=0.5000 up=0.5000
+21:17:50 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 16 job 4 site mlp gate=0.5000 up=0.5000
+21:17:51 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 16 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:17:51 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 16 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:17:51 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 16 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:17:51 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 16 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:17:52 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 16 job 1 site o o=0.5000
+21:17:52 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 16 job 2 site o o=0.5000
+21:17:52 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 16 job 3 site o o=0.5000
+21:17:52 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 16 job 4 site o o=0.5000
+21:17:58 Qwen3-1.7B-x2s full layer 16 {'pass1': 233.2, 'chol': 39.1, 'gptq': 99.9, 'pass2': 100.8} elapsed 1133 gpu peak GB 9.06 | RAM used GB 11.1 of 31.3 | /tmp used GB 5649.6
+21:18:17 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 17 job 1 site down down=0.5000
+21:18:17 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 17 job 2 site down down=0.5000
+21:18:17 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 17 job 3 site down down=0.5000
+21:18:17 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 17 job 4 site down down=0.5000
+21:18:18 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 17 job 1 site mlp gate=0.5000 up=0.5000
+21:18:18 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 17 job 2 site mlp gate=0.5000 up=0.5000
+21:18:18 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 17 job 3 site mlp gate=0.5000 up=0.5000
+21:18:18 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 17 job 4 site mlp gate=0.5000 up=0.5000
+21:18:19 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 17 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:18:19 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 17 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:18:19 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 17 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:18:19 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 17 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:18:20 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 17 job 1 site o o=0.5000
+21:18:20 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 17 job 2 site o o=0.5000
+21:18:20 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 17 job 3 site o o=0.5000
+21:18:20 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 17 job 4 site o o=0.5000
+21:18:26 Qwen3-1.7B-x2s full layer 17 {'pass1': 247.0, 'chol': 41.4, 'gptq': 105.9, 'pass2': 106.7} elapsed 1161 gpu peak GB 9.06 | RAM used GB 11.1 of 31.3 | /tmp used GB 5649.9
+21:18:45 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 18 job 1 site down down=0.5000
+21:18:45 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 18 job 2 site down down=0.5000
+21:18:45 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 18 job 3 site down down=0.5000
+21:18:45 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 18 job 4 site down down=0.5000
+21:18:46 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 18 job 1 site mlp gate=0.5000 up=0.5000
+21:18:46 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 18 job 2 site mlp gate=0.5000 up=0.5000
+21:18:46 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 18 job 3 site mlp gate=0.5000 up=0.5000
+21:18:46 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 18 job 4 site mlp gate=0.5000 up=0.5000
+21:18:47 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 18 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:18:47 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 18 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:18:47 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 18 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:18:47 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 18 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:18:47 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 18 job 1 site o o=0.5000
+21:18:48 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 18 job 2 site o o=0.5000
+21:18:48 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 18 job 3 site o o=0.5000
+21:18:48 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 18 job 4 site o o=0.5000
+21:18:53 Qwen3-1.7B-x2s full layer 18 {'pass1': 260.7, 'chol': 43.7, 'gptq': 111.7, 'pass2': 112.7} elapsed 1189 gpu peak GB 9.06 | RAM used GB 11.1 of 31.3 | /tmp used GB 5650.1
+21:19:13 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 19 job 1 site down down=0.5000
+21:19:13 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 19 job 2 site down down=0.5000
+21:19:13 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 19 job 3 site down down=0.5000
+21:19:13 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 19 job 4 site down down=0.5000
+21:19:14 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 19 job 1 site mlp gate=0.5000 up=0.5000
+21:19:14 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 19 job 2 site mlp gate=0.5000 up=0.5000
+21:19:14 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 19 job 3 site mlp gate=0.5000 up=0.5000
+21:19:14 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 19 job 4 site mlp gate=0.5000 up=0.5000
+21:19:15 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 19 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:19:15 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 19 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:19:15 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 19 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:19:15 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 19 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:19:15 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 19 job 1 site o o=0.5000
+21:19:15 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 19 job 2 site o o=0.5000
+21:19:15 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 19 job 3 site o o=0.5000
+21:19:15 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 19 job 4 site o o=0.5000
+21:19:21 Qwen3-1.7B-x2s full layer 19 {'pass1': 274.5, 'chol': 46.0, 'gptq': 117.5, 'pass2': 118.7} elapsed 1217 gpu peak GB 9.06 | RAM used GB 11.1 of 31.3 | /tmp used GB 5650.4
+21:19:41 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 20 job 1 site down down=0.5000
+21:19:41 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 20 job 2 site down down=0.5000
+21:19:41 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 20 job 3 site down down=0.5000
+21:19:41 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 20 job 4 site down down=0.5000
+21:19:42 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 20 job 1 site mlp gate=0.5000 up=0.5000
+21:19:42 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 20 job 2 site mlp gate=0.5000 up=0.5000
+21:19:42 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 20 job 3 site mlp gate=0.5000 up=0.5000
+21:19:42 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 20 job 4 site mlp gate=0.5000 up=0.5000
+21:19:43 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 20 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:19:43 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 20 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:19:43 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 20 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:19:43 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 20 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:19:43 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 20 job 1 site o o=0.5000
+21:19:43 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 20 job 2 site o o=0.5000
+21:19:43 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 20 job 3 site o o=0.5000
+21:19:43 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 20 job 4 site o o=0.5000
+21:19:49 Qwen3-1.7B-x2s full layer 20 {'pass1': 288.2, 'chol': 48.3, 'gptq': 123.3, 'pass2': 124.6} elapsed 1245 gpu peak GB 9.06 | RAM used GB 11.1 of 31.3 | /tmp used GB 5650.6
+21:20:09 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 21 job 1 site down down=0.5000
+21:20:09 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 21 job 2 site down down=0.5000
+21:20:09 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 21 job 3 site down down=0.5000
+21:20:09 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 21 job 4 site down down=0.5000
+21:20:10 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 21 job 1 site mlp gate=0.5000 up=0.5000
+21:20:10 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 21 job 2 site mlp gate=0.5000 up=0.5000
+21:20:10 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 21 job 3 site mlp gate=0.5000 up=0.5000
+21:20:10 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 21 job 4 site mlp gate=0.5000 up=0.5000
+21:20:11 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 21 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:20:11 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 21 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:20:11 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 21 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:20:11 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 21 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:20:11 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 21 job 1 site o o=0.5000
+21:20:11 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 21 job 2 site o o=0.5000
+21:20:11 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 21 job 3 site o o=0.5000
+21:20:11 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 21 job 4 site o o=0.5000
+21:20:17 Qwen3-1.7B-x2s full layer 21 {'pass1': 302.0, 'chol': 50.6, 'gptq': 129.2, 'pass2': 130.6} elapsed 1273 gpu peak GB 9.06 | RAM used GB 11.1 of 31.3 | /tmp used GB 5650.8
+21:20:37 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 22 job 1 site down down=0.5000
+21:20:37 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 22 job 2 site down down=0.5000
+21:20:37 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 22 job 3 site down down=0.5000
+21:20:37 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 22 job 4 site down down=0.5000
+21:20:38 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 22 job 1 site mlp gate=0.5000 up=0.5000
+21:20:38 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 22 job 2 site mlp gate=0.5000 up=0.5000
+21:20:38 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 22 job 3 site mlp gate=0.5000 up=0.5000
+21:20:38 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 22 job 4 site mlp gate=0.5000 up=0.5000
+21:20:39 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 22 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:20:39 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 22 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:20:39 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 22 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:20:39 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 22 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:20:39 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 22 job 1 site o o=0.5000
+21:20:39 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 22 job 2 site o o=0.5000
+21:20:39 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 22 job 3 site o o=0.5000
+21:20:39 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 22 job 4 site o o=0.5000
+21:20:45 Qwen3-1.7B-x2s full layer 22 {'pass1': 315.8, 'chol': 52.9, 'gptq': 135.1, 'pass2': 136.5} elapsed 1301 gpu peak GB 9.06 | RAM used GB 11.1 of 31.3 | /tmp used GB 5651.1
+21:21:05 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 23 job 1 site down down=0.5000
+21:21:05 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 23 job 2 site down down=0.5000
+21:21:05 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 23 job 3 site down down=0.5000
+21:21:05 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 23 job 4 site down down=0.5000
+21:21:06 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 23 job 1 site mlp gate=0.5000 up=0.5000
+21:21:06 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 23 job 2 site mlp gate=0.5000 up=0.5000
+21:21:06 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 23 job 3 site mlp gate=0.5000 up=0.5000
+21:21:06 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 23 job 4 site mlp gate=0.5000 up=0.5000
+21:21:07 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 23 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:21:07 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 23 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:21:07 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 23 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:21:07 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 23 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:21:07 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 23 job 1 site o o=0.5000
+21:21:07 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 23 job 2 site o o=0.5000
+21:21:07 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 23 job 3 site o o=0.5000
+21:21:07 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 23 job 4 site o o=0.5000
+21:21:13 Qwen3-1.7B-x2s full layer 23 {'pass1': 329.6, 'chol': 55.2, 'gptq': 140.9, 'pass2': 142.5} elapsed 1328 gpu peak GB 9.06 | RAM used GB 11.1 of 31.3 | /tmp used GB 5651.3
+21:21:33 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 24 job 1 site down down=0.5000
+21:21:33 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 24 job 2 site down down=0.5000
+21:21:33 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 24 job 3 site down down=0.5000
+21:21:33 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 24 job 4 site down down=0.5000
+21:21:34 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 24 job 1 site mlp gate=0.5000 up=0.5000
+21:21:34 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 24 job 2 site mlp gate=0.5000 up=0.5000
+21:21:34 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 24 job 3 site mlp gate=0.5000 up=0.5000
+21:21:34 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 24 job 4 site mlp gate=0.5000 up=0.5000
+21:21:35 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 24 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:21:35 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 24 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:21:35 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 24 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:21:35 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 24 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:21:35 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 24 job 1 site o o=0.5000
+21:21:35 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 24 job 2 site o o=0.5000
+21:21:35 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 24 job 3 site o o=0.5000
+21:21:35 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 24 job 4 site o o=0.5000
+21:21:41 Qwen3-1.7B-x2s full layer 24 {'pass1': 343.3, 'chol': 57.5, 'gptq': 146.7, 'pass2': 148.4} elapsed 1356 gpu peak GB 9.06 | RAM used GB 11.1 of 31.3 | /tmp used GB 5651.5
+21:22:00 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 25 job 1 site down down=0.5000
+21:22:00 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 25 job 2 site down down=0.5000
+21:22:00 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 25 job 3 site down down=0.5000
+21:22:01 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 25 job 4 site down down=0.5000
+21:22:02 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 25 job 1 site mlp gate=0.5000 up=0.5000
+21:22:02 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 25 job 2 site mlp gate=0.5000 up=0.5000
+21:22:02 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 25 job 3 site mlp gate=0.5000 up=0.5000
+21:22:02 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 25 job 4 site mlp gate=0.5000 up=0.5000
+21:22:03 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 25 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:22:03 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 25 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:22:03 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 25 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:22:03 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 25 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:22:03 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 25 job 1 site o o=0.5000
+21:22:03 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 25 job 2 site o o=0.5000
+21:22:03 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 25 job 3 site o o=0.5000
+21:22:03 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 25 job 4 site o o=0.5000
+21:22:09 Qwen3-1.7B-x2s full layer 25 {'pass1': 357.1, 'chol': 59.8, 'gptq': 152.6, 'pass2': 154.4} elapsed 1384 gpu peak GB 9.06 | RAM used GB 11.1 of 31.3 | /tmp used GB 5651.8
+21:22:28 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 26 job 1 site down down=0.5000
+21:22:28 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 26 job 2 site down down=0.5000
+21:22:28 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 26 job 3 site down down=0.5000
+21:22:28 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 26 job 4 site down down=0.5000
+21:22:30 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 26 job 1 site mlp gate=0.5000 up=0.5000
+21:22:30 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 26 job 2 site mlp gate=0.5000 up=0.5000
+21:22:30 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 26 job 3 site mlp gate=0.5000 up=0.5000
+21:22:30 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 26 job 4 site mlp gate=0.5000 up=0.5000
+21:22:31 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 26 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:22:31 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 26 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:22:31 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 26 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:22:31 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 26 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:22:31 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 26 job 1 site o o=0.5000
+21:22:31 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 26 job 2 site o o=0.5000
+21:22:31 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 26 job 3 site o o=0.5000
+21:22:31 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 26 job 4 site o o=0.5000
+21:22:37 Qwen3-1.7B-x2s full layer 26 {'pass1': 370.9, 'chol': 62.1, 'gptq': 158.4, 'pass2': 160.3} elapsed 1412 gpu peak GB 9.06 | RAM used GB 11.1 of 31.3 | /tmp used GB 5652.0
+21:22:56 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 27 job 1 site down down=0.5000
+21:22:56 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 27 job 2 site down down=0.5000
+21:22:56 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 27 job 3 site down down=0.5000
+21:22:56 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 27 job 4 site down down=0.5000
+21:22:58 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 27 job 1 site mlp gate=0.5000 up=0.5000
+21:22:58 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 27 job 2 site mlp gate=0.5000 up=0.5000
+21:22:58 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 27 job 3 site mlp gate=0.5000 up=0.5000
+21:22:58 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 27 job 4 site mlp gate=0.5000 up=0.5000
+21:22:58 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 27 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:22:58 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 27 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:22:58 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 27 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:22:59 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 27 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:22:59 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 27 job 1 site o o=0.5000
+21:22:59 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 27 job 2 site o o=0.5000
+21:22:59 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 27 job 3 site o o=0.5000
+21:22:59 Qwen3-1.7B-x2s full SparseGPT per-matrix sparsity layer 27 job 4 site o o=0.5000
+21:23:05 Qwen3-1.7B-x2s full layer 27 {'pass1': 384.7, 'chol': 64.4, 'gptq': 164.3, 'pass2': 166.2} elapsed 1440 gpu peak GB 9.06 | RAM used GB 11.1 of 31.3 | /tmp used GB 5652.2
+21:37:39 Qwen3-1.7B-x2s full gptq|EN|0.01|mid|d0 en=  3.37 ru=  6.61 hi= 12.06 bn= 14.69 sw=  6.88 | worst=19.32 mean=8.54 (21 langs) | no-start-token mean 9.27 | WikiText-2 ppl no-start 10.06 start 10.19 (base 9.39 9.47) | 563s
+21:46:50 Qwen3-1.7B-x2s full sgpt|EN|0.01|mid|d0 en=  8.80 ru= 55.52 hi=124.47 bn=116.17 sw= 26.02 | worst=129.50 mean=67.17 (21 langs) | no-start-token mean 68.03 | WikiText-2 ppl no-start 12.89 start 13.02 (base 9.39 9.47) | 1114s
+21:56:01 Qwen3-1.7B-x2s full sgpt|EN|0.01|bos|d0 en=  9.04 ru= 55.59 hi=122.97 bn=118.52 sw= 26.70 | worst=133.29 mean=67.72 (21 langs) | no-start-token mean 69.57 | WikiText-2 ppl no-start 12.87 start 12.99 (base 9.39 9.47) | 1665s
+22:05:13 Qwen3-1.7B-x2s full sgpt|BAL21|0.01|mid|d0 en= 13.84 ru= 17.29 hi= 20.06 bn= 24.47 sw= 10.17 | worst=29.27 mean=16.97 (21 langs) | no-start-token mean 16.42 | WikiText-2 ppl no-start 14.39 start 14.53 (base 9.39 9.47) | 2216s
+22:14:23 Qwen3-1.7B-x2s full sgpt|BAL21|0.01|bos|d0 en= 13.13 ru= 15.26 hi= 19.67 bn= 23.78 sw=  8.66 | worst=28.01 mean=15.89 (21 langs) | no-start-token mean 16.67 | WikiText-2 ppl no-start 14.37 start 14.48 (base 9.39 9.47) | 2767s
+22:14:26 Qwen3-1.7B-x2s DONE; total elapsed 4521
+22:14:26 ALL DONE 4522 s
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __script__.ipynb to html
+[NbConvertApp] Writing 615318 bytes to __results__.html

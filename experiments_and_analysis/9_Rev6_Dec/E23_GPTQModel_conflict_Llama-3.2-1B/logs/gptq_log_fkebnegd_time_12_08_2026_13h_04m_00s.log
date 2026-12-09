@@ -1,0 +1,1456 @@
+{
+    "process": "gptq",
+    "layer": 0,
+    "module": "self_attn.k_proj",
+    "feat: in, out": "2048, 512",
+    "dtype: size": "bf16: 2.1MB",
+    "loss": "0.0000092289",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.104",
+    "fwd_time": "0.505",
+    "(v)ram": "cuda 0.91G, 0.87G"
+}
+{
+    "process": "gptq",
+    "layer": 0,
+    "module": "self_attn.v_proj",
+    "feat: in, out": "2048, 512",
+    "dtype: size": "bf16: 2.1MB",
+    "loss": "0.0000002379",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.104",
+    "fwd_time": "0.505",
+    "(v)ram": "cuda 0.91G, 0.87G"
+}
+{
+    "process": "gptq",
+    "layer": 0,
+    "module": "self_attn.q_proj",
+    "feat: in, out": "2048, 2048",
+    "dtype: size": "bf16: 8.3MB",
+    "loss": "0.0000190024",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.111",
+    "fwd_time": "0.505",
+    "(v)ram": "cuda 0.91G, 0.87G"
+}
+{
+    "process": "gptq",
+    "layer": 0,
+    "module": "self_attn.o_proj",
+    "feat: in, out": "2048, 2048",
+    "dtype: size": "bf16: 8.3MB",
+    "loss": "0.0000000230",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.051",
+    "fwd_time": "0.710",
+    "(v)ram": "cuda 1.21G, 1.2G"
+}
+{
+    "process": "gptq",
+    "layer": 0,
+    "module": "mlp.up_proj",
+    "feat: in, out": "2048, 8192",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000157263",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.113",
+    "fwd_time": "1.887",
+    "(v)ram": "cuda 1.21G, 1.2G"
+}
+{
+    "process": "gptq",
+    "layer": 0,
+    "module": "mlp.gate_proj",
+    "feat: in, out": "2048, 8192",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000199063",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.116",
+    "fwd_time": "1.887",
+    "(v)ram": "cuda 1.21G, 1.2G"
+}
+{
+    "process": "gptq",
+    "layer": 0,
+    "module": "mlp.down_proj",
+    "feat: in, out": "8192, 2048",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000001077",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.783",
+    "fwd_time": "4.052",
+    "(v)ram": "cuda 2.18G, 1.44G"
+}
+{
+    "process": "gptq",
+    "layer": 1,
+    "module": "self_attn.q_proj",
+    "feat: in, out": "2048, 2048",
+    "dtype: size": "bf16: 8.3MB",
+    "loss": "0.0000300514",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.092",
+    "fwd_time": "0.377",
+    "(v)ram": "cuda 2.18G, 1.44G"
+}
+{
+    "process": "gptq",
+    "layer": 1,
+    "module": "self_attn.k_proj",
+    "feat: in, out": "2048, 512",
+    "dtype: size": "bf16: 2.1MB",
+    "loss": "0.0000160819",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.103",
+    "fwd_time": "0.377",
+    "(v)ram": "cuda 2.18G, 1.44G"
+}
+{
+    "process": "gptq",
+    "layer": 1,
+    "module": "self_attn.v_proj",
+    "feat: in, out": "2048, 512",
+    "dtype: size": "bf16: 2.1MB",
+    "loss": "0.0000009200",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.107",
+    "fwd_time": "0.377",
+    "(v)ram": "cuda 2.18G, 1.44G"
+}
+{
+    "process": "gptq",
+    "layer": 1,
+    "module": "self_attn.o_proj",
+    "feat: in, out": "2048, 2048",
+    "dtype: size": "bf16: 8.3MB",
+    "loss": "0.0000001083",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.056",
+    "fwd_time": "0.695",
+    "(v)ram": "cuda 2.18G, 1.44G"
+}
+{
+    "process": "gptq",
+    "layer": 1,
+    "module": "mlp.gate_proj",
+    "feat: in, out": "2048, 8192",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000296780",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.110",
+    "fwd_time": "1.934",
+    "(v)ram": "cuda 2.18G, 1.44G"
+}
+{
+    "process": "gptq",
+    "layer": 1,
+    "module": "mlp.up_proj",
+    "feat: in, out": "2048, 8192",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000216526",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.114",
+    "fwd_time": "1.934",
+    "(v)ram": "cuda 2.18G, 1.44G"
+}
+{
+    "process": "gptq",
+    "layer": 1,
+    "module": "mlp.down_proj",
+    "feat: in, out": "8192, 2048",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000002108",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.766",
+    "fwd_time": "4.195",
+    "(v)ram": "cuda 2.18G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 2,
+    "module": "self_attn.q_proj",
+    "feat: in, out": "2048, 2048",
+    "dtype: size": "bf16: 8.3MB",
+    "loss": "0.0000603557",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.091",
+    "fwd_time": "0.381",
+    "(v)ram": "cuda 2.18G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 2,
+    "module": "self_attn.k_proj",
+    "feat: in, out": "2048, 512",
+    "dtype: size": "bf16: 2.1MB",
+    "loss": "0.0000317007",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.098",
+    "fwd_time": "0.381",
+    "(v)ram": "cuda 2.18G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 2,
+    "module": "self_attn.v_proj",
+    "feat: in, out": "2048, 512",
+    "dtype: size": "bf16: 2.1MB",
+    "loss": "0.0000021501",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.107",
+    "fwd_time": "0.381",
+    "(v)ram": "cuda 2.18G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 2,
+    "module": "self_attn.o_proj",
+    "feat: in, out": "2048, 2048",
+    "dtype: size": "bf16: 8.3MB",
+    "loss": "0.0000001058",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.055",
+    "fwd_time": "0.721",
+    "(v)ram": "cuda 2.18G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 2,
+    "module": "mlp.up_proj",
+    "feat: in, out": "2048, 8192",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000271595",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.110",
+    "fwd_time": "2.021",
+    "(v)ram": "cuda 2.18G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 2,
+    "module": "mlp.gate_proj",
+    "feat: in, out": "2048, 8192",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000436212",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.119",
+    "fwd_time": "2.021",
+    "(v)ram": "cuda 2.18G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 2,
+    "module": "mlp.down_proj",
+    "feat: in, out": "8192, 2048",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000003380",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.795",
+    "fwd_time": "4.340",
+    "(v)ram": "cuda 2.51G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 3,
+    "module": "self_attn.q_proj",
+    "feat: in, out": "2048, 2048",
+    "dtype: size": "bf16: 8.3MB",
+    "loss": "0.0000394915",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.097",
+    "fwd_time": "0.381",
+    "(v)ram": "cuda 2.51G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 3,
+    "module": "self_attn.k_proj",
+    "feat: in, out": "2048, 512",
+    "dtype: size": "bf16: 2.1MB",
+    "loss": "0.0000180664",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.107",
+    "fwd_time": "0.381",
+    "(v)ram": "cuda 2.51G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 3,
+    "module": "self_attn.v_proj",
+    "feat: in, out": "2048, 512",
+    "dtype: size": "bf16: 2.1MB",
+    "loss": "0.0000024792",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.113",
+    "fwd_time": "0.381",
+    "(v)ram": "cuda 2.51G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 3,
+    "module": "self_attn.o_proj",
+    "feat: in, out": "2048, 2048",
+    "dtype: size": "bf16: 8.3MB",
+    "loss": "0.0000002137",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.055",
+    "fwd_time": "0.708",
+    "(v)ram": "cuda 2.51G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 3,
+    "module": "mlp.gate_proj",
+    "feat: in, out": "2048, 8192",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000601234",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.101",
+    "fwd_time": "2.069",
+    "(v)ram": "cuda 1.32G, 0.95G"
+}
+{
+    "process": "gptq",
+    "layer": 3,
+    "module": "mlp.up_proj",
+    "feat: in, out": "2048, 8192",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000299111",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.114",
+    "fwd_time": "2.069",
+    "(v)ram": "cuda 1.32G, 0.95G"
+}
+{
+    "process": "gptq",
+    "layer": 3,
+    "module": "mlp.down_proj",
+    "feat: in, out": "8192, 2048",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000004630",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.761",
+    "fwd_time": "4.221",
+    "(v)ram": "cuda 1.75G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 4,
+    "module": "self_attn.k_proj",
+    "feat: in, out": "2048, 512",
+    "dtype: size": "bf16: 2.1MB",
+    "loss": "0.0000183531",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.096",
+    "fwd_time": "0.384",
+    "(v)ram": "cuda 1.75G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 4,
+    "module": "self_attn.v_proj",
+    "feat: in, out": "2048, 512",
+    "dtype: size": "bf16: 2.1MB",
+    "loss": "0.0000022062",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.104",
+    "fwd_time": "0.384",
+    "(v)ram": "cuda 1.75G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 4,
+    "module": "self_attn.q_proj",
+    "feat: in, out": "2048, 2048",
+    "dtype: size": "bf16: 8.3MB",
+    "loss": "0.0000379682",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.109",
+    "fwd_time": "0.384",
+    "(v)ram": "cuda 1.75G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 4,
+    "module": "self_attn.o_proj",
+    "feat: in, out": "2048, 2048",
+    "dtype: size": "bf16: 8.3MB",
+    "loss": "0.0000003045",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.052",
+    "fwd_time": "0.700",
+    "(v)ram": "cuda 1.76G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 4,
+    "module": "mlp.up_proj",
+    "feat: in, out": "2048, 8192",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000299749",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.114",
+    "fwd_time": "1.935",
+    "(v)ram": "cuda 1.76G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 4,
+    "module": "mlp.gate_proj",
+    "feat: in, out": "2048, 8192",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000656095",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.117",
+    "fwd_time": "1.935",
+    "(v)ram": "cuda 1.76G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 4,
+    "module": "mlp.down_proj",
+    "feat: in, out": "8192, 2048",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000005177",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.783",
+    "fwd_time": "4.105",
+    "(v)ram": "cuda 2.5G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 5,
+    "module": "self_attn.q_proj",
+    "feat: in, out": "2048, 2048",
+    "dtype: size": "bf16: 8.3MB",
+    "loss": "0.0000510555",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.091",
+    "fwd_time": "0.382",
+    "(v)ram": "cuda 2.5G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 5,
+    "module": "self_attn.k_proj",
+    "feat: in, out": "2048, 512",
+    "dtype: size": "bf16: 2.1MB",
+    "loss": "0.0000296971",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.101",
+    "fwd_time": "0.382",
+    "(v)ram": "cuda 2.5G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 5,
+    "module": "self_attn.v_proj",
+    "feat: in, out": "2048, 512",
+    "dtype: size": "bf16: 2.1MB",
+    "loss": "0.0000019711",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.108",
+    "fwd_time": "0.382",
+    "(v)ram": "cuda 2.5G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 5,
+    "module": "self_attn.o_proj",
+    "feat: in, out": "2048, 2048",
+    "dtype: size": "bf16: 8.3MB",
+    "loss": "0.0000003060",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.055",
+    "fwd_time": "0.705",
+    "(v)ram": "cuda 2.5G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 5,
+    "module": "mlp.gate_proj",
+    "feat: in, out": "2048, 8192",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000613368",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.109",
+    "fwd_time": "1.905",
+    "(v)ram": "cuda 2.5G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 5,
+    "module": "mlp.up_proj",
+    "feat: in, out": "2048, 8192",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000327994",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.113",
+    "fwd_time": "1.905",
+    "(v)ram": "cuda 2.5G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 5,
+    "module": "mlp.down_proj",
+    "feat: in, out": "8192, 2048",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000006393",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.740",
+    "fwd_time": "4.058",
+    "(v)ram": "cuda 2.5G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 6,
+    "module": "self_attn.v_proj",
+    "feat: in, out": "2048, 512",
+    "dtype: size": "bf16: 2.1MB",
+    "loss": "0.0000025742",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.102",
+    "fwd_time": "0.379",
+    "(v)ram": "cuda 2.5G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 6,
+    "module": "self_attn.k_proj",
+    "feat: in, out": "2048, 512",
+    "dtype: size": "bf16: 2.1MB",
+    "loss": "0.0000233936",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.108",
+    "fwd_time": "0.379",
+    "(v)ram": "cuda 2.5G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 6,
+    "module": "self_attn.q_proj",
+    "feat: in, out": "2048, 2048",
+    "dtype: size": "bf16: 8.3MB",
+    "loss": "0.0000366860",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.118",
+    "fwd_time": "0.379",
+    "(v)ram": "cuda 2.5G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 6,
+    "module": "self_attn.o_proj",
+    "feat: in, out": "2048, 2048",
+    "dtype: size": "bf16: 8.3MB",
+    "loss": "0.0000004787",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.054",
+    "fwd_time": "0.698",
+    "(v)ram": "cuda 2.5G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 6,
+    "module": "mlp.up_proj",
+    "feat: in, out": "2048, 8192",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000336978",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.111",
+    "fwd_time": "1.884",
+    "(v)ram": "cuda 2.5G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 6,
+    "module": "mlp.gate_proj",
+    "feat: in, out": "2048, 8192",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000614768",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.115",
+    "fwd_time": "1.884",
+    "(v)ram": "cuda 2.5G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 6,
+    "module": "mlp.down_proj",
+    "feat: in, out": "8192, 2048",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000006467",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.763",
+    "fwd_time": "4.050",
+    "(v)ram": "cuda 2.5G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 7,
+    "module": "self_attn.q_proj",
+    "feat: in, out": "2048, 2048",
+    "dtype: size": "bf16: 8.3MB",
+    "loss": "0.0000447998",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.098",
+    "fwd_time": "0.379",
+    "(v)ram": "cuda 2.5G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 7,
+    "module": "self_attn.k_proj",
+    "feat: in, out": "2048, 512",
+    "dtype: size": "bf16: 2.1MB",
+    "loss": "0.0000238550",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.107",
+    "fwd_time": "0.379",
+    "(v)ram": "cuda 2.5G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 7,
+    "module": "self_attn.v_proj",
+    "feat: in, out": "2048, 512",
+    "dtype: size": "bf16: 2.1MB",
+    "loss": "0.0000030052",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.110",
+    "fwd_time": "0.379",
+    "(v)ram": "cuda 2.5G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 7,
+    "module": "self_attn.o_proj",
+    "feat: in, out": "2048, 2048",
+    "dtype: size": "bf16: 8.3MB",
+    "loss": "0.0000004726",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.055",
+    "fwd_time": "0.692",
+    "(v)ram": "cuda 2.5G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 7,
+    "module": "mlp.gate_proj",
+    "feat: in, out": "2048, 8192",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000585772",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.111",
+    "fwd_time": "1.881",
+    "(v)ram": "cuda 2.5G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 7,
+    "module": "mlp.up_proj",
+    "feat: in, out": "2048, 8192",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000356736",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.115",
+    "fwd_time": "1.881",
+    "(v)ram": "cuda 2.5G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 7,
+    "module": "mlp.down_proj",
+    "feat: in, out": "8192, 2048",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000007594",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.746",
+    "fwd_time": "4.045",
+    "(v)ram": "cuda 2.5G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 8,
+    "module": "self_attn.k_proj",
+    "feat: in, out": "2048, 512",
+    "dtype: size": "bf16: 2.1MB",
+    "loss": "0.0000295496",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.087",
+    "fwd_time": "0.378",
+    "(v)ram": "cuda 2.5G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 8,
+    "module": "self_attn.v_proj",
+    "feat: in, out": "2048, 512",
+    "dtype: size": "bf16: 2.1MB",
+    "loss": "0.0000029422",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.101",
+    "fwd_time": "0.378",
+    "(v)ram": "cuda 2.5G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 8,
+    "module": "self_attn.q_proj",
+    "feat: in, out": "2048, 2048",
+    "dtype: size": "bf16: 8.3MB",
+    "loss": "0.0000480150",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.107",
+    "fwd_time": "0.378",
+    "(v)ram": "cuda 2.5G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 8,
+    "module": "self_attn.o_proj",
+    "feat: in, out": "2048, 2048",
+    "dtype: size": "bf16: 8.3MB",
+    "loss": "0.0000005916",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.055",
+    "fwd_time": "0.694",
+    "(v)ram": "cuda 2.5G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 8,
+    "module": "mlp.up_proj",
+    "feat: in, out": "2048, 8192",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000401251",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.112",
+    "fwd_time": "1.973",
+    "(v)ram": "cuda 1.52G, 1.2G"
+}
+{
+    "process": "gptq",
+    "layer": 8,
+    "module": "mlp.gate_proj",
+    "feat: in, out": "2048, 8192",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000642685",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.116",
+    "fwd_time": "1.973",
+    "(v)ram": "cuda 1.52G, 1.2G"
+}
+{
+    "process": "gptq",
+    "layer": 8,
+    "module": "mlp.down_proj",
+    "feat: in, out": "8192, 2048",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000010040",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.777",
+    "fwd_time": "4.046",
+    "(v)ram": "cuda 2.51G, 1.44G"
+}
+{
+    "process": "gptq",
+    "layer": 9,
+    "module": "self_attn.k_proj",
+    "feat: in, out": "2048, 512",
+    "dtype: size": "bf16: 2.1MB",
+    "loss": "0.0000233853",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.099",
+    "fwd_time": "0.380",
+    "(v)ram": "cuda 2.51G, 1.44G"
+}
+{
+    "process": "gptq",
+    "layer": 9,
+    "module": "self_attn.q_proj",
+    "feat: in, out": "2048, 2048",
+    "dtype: size": "bf16: 8.3MB",
+    "loss": "0.0000564406",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.104",
+    "fwd_time": "0.380",
+    "(v)ram": "cuda 2.51G, 1.44G"
+}
+{
+    "process": "gptq",
+    "layer": 9,
+    "module": "self_attn.v_proj",
+    "feat: in, out": "2048, 512",
+    "dtype: size": "bf16: 2.1MB",
+    "loss": "0.0000035264",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.110",
+    "fwd_time": "0.380",
+    "(v)ram": "cuda 2.51G, 1.44G"
+}
+{
+    "process": "gptq",
+    "layer": 9,
+    "module": "self_attn.o_proj",
+    "feat: in, out": "2048, 2048",
+    "dtype: size": "bf16: 8.3MB",
+    "loss": "0.0000008203",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.055",
+    "fwd_time": "0.698",
+    "(v)ram": "cuda 2.51G, 1.44G"
+}
+{
+    "process": "gptq",
+    "layer": 9,
+    "module": "mlp.gate_proj",
+    "feat: in, out": "2048, 8192",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000701735",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.110",
+    "fwd_time": "1.908",
+    "(v)ram": "cuda 2.51G, 1.44G"
+}
+{
+    "process": "gptq",
+    "layer": 9,
+    "module": "mlp.up_proj",
+    "feat: in, out": "2048, 8192",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000424787",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.114",
+    "fwd_time": "1.908",
+    "(v)ram": "cuda 2.51G, 1.44G"
+}
+{
+    "process": "gptq",
+    "layer": 9,
+    "module": "mlp.down_proj",
+    "feat: in, out": "8192, 2048",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000012221",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.757",
+    "fwd_time": "4.052",
+    "(v)ram": "cuda 2.51G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 10,
+    "module": "self_attn.k_proj",
+    "feat: in, out": "2048, 512",
+    "dtype: size": "bf16: 2.1MB",
+    "loss": "0.0000294759",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.083",
+    "fwd_time": "0.385",
+    "(v)ram": "cuda 2.51G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 10,
+    "module": "self_attn.q_proj",
+    "feat: in, out": "2048, 2048",
+    "dtype: size": "bf16: 8.3MB",
+    "loss": "0.0000607738",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.102",
+    "fwd_time": "0.385",
+    "(v)ram": "cuda 2.51G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 10,
+    "module": "self_attn.v_proj",
+    "feat: in, out": "2048, 512",
+    "dtype: size": "bf16: 2.1MB",
+    "loss": "0.0000040871",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.104",
+    "fwd_time": "0.385",
+    "(v)ram": "cuda 2.51G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 10,
+    "module": "self_attn.o_proj",
+    "feat: in, out": "2048, 2048",
+    "dtype: size": "bf16: 8.3MB",
+    "loss": "0.0000005300",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.056",
+    "fwd_time": "0.699",
+    "(v)ram": "cuda 2.51G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 10,
+    "module": "mlp.up_proj",
+    "feat: in, out": "2048, 8192",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000497205",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.113",
+    "fwd_time": "1.925",
+    "(v)ram": "cuda 2.51G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 10,
+    "module": "mlp.gate_proj",
+    "feat: in, out": "2048, 8192",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000790381",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.117",
+    "fwd_time": "1.925",
+    "(v)ram": "cuda 2.51G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 10,
+    "module": "mlp.down_proj",
+    "feat: in, out": "8192, 2048",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000015399",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.783",
+    "fwd_time": "4.129",
+    "(v)ram": "cuda 2.51G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 11,
+    "module": "self_attn.q_proj",
+    "feat: in, out": "2048, 2048",
+    "dtype: size": "bf16: 8.3MB",
+    "loss": "0.0000582022",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.090",
+    "fwd_time": "0.386",
+    "(v)ram": "cuda 2.51G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 11,
+    "module": "self_attn.k_proj",
+    "feat: in, out": "2048, 512",
+    "dtype: size": "bf16: 2.1MB",
+    "loss": "0.0000342582",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.101",
+    "fwd_time": "0.386",
+    "(v)ram": "cuda 2.51G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 11,
+    "module": "self_attn.v_proj",
+    "feat: in, out": "2048, 512",
+    "dtype: size": "bf16: 2.1MB",
+    "loss": "0.0000039518",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.109",
+    "fwd_time": "0.386",
+    "(v)ram": "cuda 2.51G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 11,
+    "module": "self_attn.o_proj",
+    "feat: in, out": "2048, 2048",
+    "dtype: size": "bf16: 8.3MB",
+    "loss": "0.0000004493",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.058",
+    "fwd_time": "0.699",
+    "(v)ram": "cuda 2.51G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 11,
+    "module": "mlp.gate_proj",
+    "feat: in, out": "2048, 8192",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000866599",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.110",
+    "fwd_time": "1.943",
+    "(v)ram": "cuda 2.51G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 11,
+    "module": "mlp.up_proj",
+    "feat: in, out": "2048, 8192",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000557456",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.114",
+    "fwd_time": "1.943",
+    "(v)ram": "cuda 2.51G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 11,
+    "module": "mlp.down_proj",
+    "feat: in, out": "8192, 2048",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000017509",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.768",
+    "fwd_time": "4.154",
+    "(v)ram": "cuda 2.51G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 12,
+    "module": "self_attn.k_proj",
+    "feat: in, out": "2048, 512",
+    "dtype: size": "bf16: 2.1MB",
+    "loss": "0.0000356718",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.079",
+    "fwd_time": "0.381",
+    "(v)ram": "cuda 2.51G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 12,
+    "module": "self_attn.v_proj",
+    "feat: in, out": "2048, 512",
+    "dtype: size": "bf16: 2.1MB",
+    "loss": "0.0000040993",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.103",
+    "fwd_time": "0.381",
+    "(v)ram": "cuda 2.51G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 12,
+    "module": "self_attn.q_proj",
+    "feat: in, out": "2048, 2048",
+    "dtype: size": "bf16: 8.3MB",
+    "loss": "0.0000602478",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.105",
+    "fwd_time": "0.381",
+    "(v)ram": "cuda 2.51G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 12,
+    "module": "self_attn.o_proj",
+    "feat: in, out": "2048, 2048",
+    "dtype: size": "bf16: 8.3MB",
+    "loss": "0.0000004288",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.055",
+    "fwd_time": "0.704",
+    "(v)ram": "cuda 2.51G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 12,
+    "module": "mlp.up_proj",
+    "feat: in, out": "2048, 8192",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000620740",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.112",
+    "fwd_time": "1.941",
+    "(v)ram": "cuda 2.51G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 12,
+    "module": "mlp.gate_proj",
+    "feat: in, out": "2048, 8192",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000912796",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.116",
+    "fwd_time": "1.941",
+    "(v)ram": "cuda 2.51G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 12,
+    "module": "mlp.down_proj",
+    "feat: in, out": "8192, 2048",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000021562",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.783",
+    "fwd_time": "4.130",
+    "(v)ram": "cuda 2.51G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 13,
+    "module": "self_attn.v_proj",
+    "feat: in, out": "2048, 512",
+    "dtype: size": "bf16: 2.1MB",
+    "loss": "0.0000073009",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.092",
+    "fwd_time": "0.408",
+    "(v)ram": "cuda 2.51G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 13,
+    "module": "self_attn.k_proj",
+    "feat: in, out": "2048, 512",
+    "dtype: size": "bf16: 2.1MB",
+    "loss": "0.0000356730",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.101",
+    "fwd_time": "0.408",
+    "(v)ram": "cuda 2.51G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 13,
+    "module": "self_attn.q_proj",
+    "feat: in, out": "2048, 2048",
+    "dtype: size": "bf16: 8.3MB",
+    "loss": "0.0000707991",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.107",
+    "fwd_time": "0.408",
+    "(v)ram": "cuda 2.51G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 13,
+    "module": "self_attn.o_proj",
+    "feat: in, out": "2048, 2048",
+    "dtype: size": "bf16: 8.3MB",
+    "loss": "0.0000006139",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.055",
+    "fwd_time": "0.702",
+    "(v)ram": "cuda 2.51G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 13,
+    "module": "mlp.gate_proj",
+    "feat: in, out": "2048, 8192",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000983697",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.114",
+    "fwd_time": "2.012",
+    "(v)ram": "cuda 1.52G, 1.2G"
+}
+{
+    "process": "gptq",
+    "layer": 13,
+    "module": "mlp.up_proj",
+    "feat: in, out": "2048, 8192",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000729617",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.117",
+    "fwd_time": "2.012",
+    "(v)ram": "cuda 1.52G, 1.2G"
+}
+{
+    "process": "gptq",
+    "layer": 13,
+    "module": "mlp.down_proj",
+    "feat: in, out": "8192, 2048",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000032161",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.756",
+    "fwd_time": "4.075",
+    "(v)ram": "cuda 1.75G, 1.94G"
+}
+{
+    "process": "gptq",
+    "layer": 14,
+    "module": "self_attn.v_proj",
+    "feat: in, out": "2048, 512",
+    "dtype: size": "bf16: 2.1MB",
+    "loss": "0.0000164308",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.100",
+    "fwd_time": "0.385",
+    "(v)ram": "cuda 1.75G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 14,
+    "module": "self_attn.k_proj",
+    "feat: in, out": "2048, 512",
+    "dtype: size": "bf16: 2.1MB",
+    "loss": "0.0000381675",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.105",
+    "fwd_time": "0.385",
+    "(v)ram": "cuda 1.75G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 14,
+    "module": "self_attn.q_proj",
+    "feat: in, out": "2048, 2048",
+    "dtype: size": "bf16: 8.3MB",
+    "loss": "0.0000740231",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.113",
+    "fwd_time": "0.385",
+    "(v)ram": "cuda 1.75G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 14,
+    "module": "self_attn.o_proj",
+    "feat: in, out": "2048, 2048",
+    "dtype: size": "bf16: 8.3MB",
+    "loss": "0.0000012271",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.053",
+    "fwd_time": "0.701",
+    "(v)ram": "cuda 1.75G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 14,
+    "module": "mlp.gate_proj",
+    "feat: in, out": "2048, 8192",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0001189157",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.112",
+    "fwd_time": "1.918",
+    "(v)ram": "cuda 1.75G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 14,
+    "module": "mlp.up_proj",
+    "feat: in, out": "2048, 8192",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000814938",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.115",
+    "fwd_time": "1.918",
+    "(v)ram": "cuda 1.75G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 14,
+    "module": "mlp.down_proj",
+    "feat: in, out": "8192, 2048",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000042104",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.780",
+    "fwd_time": "4.063",
+    "(v)ram": "cuda 2.51G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 15,
+    "module": "self_attn.k_proj",
+    "feat: in, out": "2048, 512",
+    "dtype: size": "bf16: 2.1MB",
+    "loss": "0.0000359092",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.081",
+    "fwd_time": "0.380",
+    "(v)ram": "cuda 2.51G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 15,
+    "module": "self_attn.q_proj",
+    "feat: in, out": "2048, 2048",
+    "dtype: size": "bf16: 8.3MB",
+    "loss": "0.0000642899",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.099",
+    "fwd_time": "0.380",
+    "(v)ram": "cuda 2.51G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 15,
+    "module": "self_attn.v_proj",
+    "feat: in, out": "2048, 512",
+    "dtype: size": "bf16: 2.1MB",
+    "loss": "0.0000152942",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.103",
+    "fwd_time": "0.380",
+    "(v)ram": "cuda 2.51G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 15,
+    "module": "self_attn.o_proj",
+    "feat: in, out": "2048, 2048",
+    "dtype: size": "bf16: 8.3MB",
+    "loss": "0.0000051210",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.056",
+    "fwd_time": "0.697",
+    "(v)ram": "cuda 2.51G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 15,
+    "module": "mlp.gate_proj",
+    "feat: in, out": "2048, 8192",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0001322966",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.110",
+    "fwd_time": "1.906",
+    "(v)ram": "cuda 2.51G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 15,
+    "module": "mlp.up_proj",
+    "feat: in, out": "2048, 8192",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000993962",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.113",
+    "fwd_time": "1.906",
+    "(v)ram": "cuda 2.51G, 1.95G"
+}
+{
+    "process": "gptq",
+    "layer": 15,
+    "module": "mlp.down_proj",
+    "feat: in, out": "8192, 2048",
+    "dtype: size": "bf16: 33.0MB",
+    "loss": "0.0000097955",
+    "samples": "81760",
+    "damp": "0.05000",
+    "time": "0.755",
+    "fwd_time": "4.053",
+    "(v)ram": "cuda 2.51G, 1.95G"
+}

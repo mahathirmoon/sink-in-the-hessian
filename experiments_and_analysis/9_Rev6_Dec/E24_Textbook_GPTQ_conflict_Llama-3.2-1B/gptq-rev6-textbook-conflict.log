@@ -1,0 +1,65 @@
+[{"stream_name":"stdout","time":34.871155484,"data":"16:40:16 device Tesla T4 torch 2.11.0+cu130 transformers 5.20.2\n"}
+,{"stream_name":"stderr","time":35.2362686,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":45.373333032,"data":"\rGenerating test split:   0%|          | 0/4358 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 4358/4358 [00:00\u003c00:00, 44091.99 examples/s]\n"}
+,{"stream_name":"stderr","time":45.432992911,"data":"\rGenerating train split:   0%|          | 0/36718 [00:00\u003c?, ? examples/s]\rGenerating train split: 100%|██████████| 36718/36718 [00:00\u003c00:00, 621640.47 examples/s]\n"}
+,{"stream_name":"stderr","time":45.440574537,"data":"\rGenerating validation split:   0%|          | 0/3760 [00:00\u003c?, ? examples/s]\rGenerating validation split: 100%|██████████| 3760/3760 [00:00\u003c00:00, 538006.45 examples/s]\n"}
+,{"stream_name":"stderr","time":51.599462392,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 52340.11 examples/s]\n"}
+,{"stream_name":"stderr","time":56.327673052,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 42839.82 examples/s]\n"}
+,{"stream_name":"stderr","time":61.087305548,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 44261.87 examples/s]\n"}
+,{"stream_name":"stderr","time":65.961838948,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 37002.40 examples/s]\n"}
+,{"stream_name":"stderr","time":70.191314649,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 135962.89 examples/s]\n"}
+,{"stream_name":"stderr","time":74.337978987,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 112925.50 examples/s]\n"}
+,{"stream_name":"stderr","time":78.954490482,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 106852.17 examples/s]\n"}
+,{"stream_name":"stderr","time":83.117356484,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 124414.94 examples/s]\n"}
+,{"stream_name":"stderr","time":87.083684548,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 131634.19 examples/s]\n"}
+,{"stream_name":"stderr","time":91.608554063,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 74126.14 examples/s]\n"}
+,{"stream_name":"stderr","time":95.614458148,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 46250.50 examples/s]\n"}
+,{"stream_name":"stderr","time":99.605323941,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 92108.28 examples/s]\n"}
+,{"stream_name":"stderr","time":103.964481332,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 129382.84 examples/s]\n"}
+,{"stream_name":"stderr","time":108.044491465,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 101996.04 examples/s]\n"}
+,{"stream_name":"stderr","time":112.044874377,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 41299.68 examples/s]\n"}
+,{"stream_name":"stderr","time":116.599934824,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 140173.55 examples/s]\n"}
+,{"stream_name":"stderr","time":120.609887274,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 49739.42 examples/s]\n"}
+,{"stream_name":"stderr","time":125.033463032,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 45953.22 examples/s]\n"}
+,{"stream_name":"stderr","time":129.143429683,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 28851.95 examples/s]\n"}
+,{"stream_name":"stderr","time":133.707280694,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 33608.50 examples/s]\n"}
+,{"stream_name":"stderr","time":137.036160071,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 100326.20 examples/s]\n"}
+,{"stream_name":"stderr","time":139.713233418,"data":"[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (289077 \u003e 131072). Running this sequence through the model will result in indexing errors\n"}
+,{"stream_name":"stderr","time":140.080781995,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":158.215166828,"data":"\rLoading weights:   0%|          | 0/146 [00:00\u003c?, ?it/s]\rLoading weights:   1%|          | 1/146 [00:00\u003c02:04,  1.17it/s]\rLoading weights:  76%|███████▌  | 111/146 [00:00\u003c00:00, 156.54it/s]\rLoading weights: 100%|██████████| 146/146 [00:01\u003c00:00, 127.82it/s]\n"}
+,{"stream_name":"stdout","time":165.10941045,"data":"16:42:26 Llama-3.2-1B base                               wt2 9.83 (BOS-per-window 10.09) | 5s\n"}
+,{"stream_name":"stdout","time":172.547216155,"data":"16:42:33 Llama-3.2-1B rtn|sym                            wt2 12.21 (BOS-per-window 12.08) | FLORES mean D 21.10 | bn 57.81 | 3s\n"}
+,{"stream_name":"stdout","time":177.885162106,"data":"16:42:39 Llama-3.2-1B rtn|asym                           wt2 11.59 (BOS-per-window 11.48) | FLORES mean D 17.98 | bn 50.37 | 3s\n"}
+,{"stream_name":"stdout","time":250.10032338,"data":"16:43:51 Llama-3.2-1B T1|their-rows|bos-kept|sym-act|d0.01 quantised in 71s | premise 0 | tokens 1519\n"}
+,{"stream_name":"stdout","time":254.275488823,"data":"16:43:55 Llama-3.2-1B T1|their-rows|bos-kept|sym-act|d0.01 wt2 77.45 (BOS-per-window 12.02) | FLORES mean D 20.87 | bn 56.75 | 4s\n"}
+,{"stream_name":"stdout","time":327.002301317,"data":"16:45:08 Llama-3.2-1B T2|their-rows|bos-row-deleted|sym-act|d0.01 quantised in 72s | premise 0 | tokens 1519\n"}
+,{"stream_name":"stdout","time":331.383701268,"data":"16:45:12 Llama-3.2-1B T2|their-rows|bos-row-deleted|sym-act|d0.01 wt2 12.66 (BOS-per-window 12.89) | FLORES mean D 31.56 | bn 82.86 | 4s\n"}
+,{"stream_name":"stdout","time":331.386077781,"data":"16:45:12 REV6-TB smoke DONE 321 s\n"}
+,{"stream_name":"stdout","time":331.602353972,"data":"16:45:13 SMOKE OK\n"}
+,{"stream_name":"stdout","time":331.603749923,"data":"16:45:13 device Tesla T4 torch 2.11.0+cu130 transformers 5.20.2\n"}
+,{"stream_name":"stderr","time":426.291786484,"data":"[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (289077 \u003e 131072). Running this sequence through the model will result in indexing errors\n"}
+,{"stream_name":"stderr","time":427.784049002,"data":"\rLoading weights:   0%|          | 0/146 [00:00\u003c?, ?it/s]\rLoading weights:   1%|          | 1/146 [00:00\u003c01:45,  1.37it/s]\rLoading weights:  64%|██████▎   | 93/146 [00:00\u003c00:00, 146.54it/s]\rLoading weights:  95%|█████████▍| 138/146 [00:01\u003c00:00, 150.82it/s]\rLoading weights: 100%|██████████| 146/146 [00:01\u003c00:00, 127.40it/s]\n"}
+,{"stream_name":"stdout","time":577.004415112,"data":"16:49:18 Llama-3.2-1B base                               wt2 9.29 (BOS-per-window 9.36) | 148s\n"}
+,{"stream_name":"stdout","time":729.159659782,"data":"16:51:50 Llama-3.2-1B rtn|sym                            wt2 11.75 (BOS-per-window 11.91) | FLORES mean D 21.81 | bn 54.79 | 148s\n"}
+,{"stream_name":"stdout","time":879.465512378,"data":"16:54:20 Llama-3.2-1B rtn|asym                           wt2 11.20 (BOS-per-window 11.35) | FLORES mean D 17.89 | bn 47.72 | 148s\n"}
+,{"stream_name":"stdout","time":987.197116126,"data":"16:56:08 Llama-3.2-1B T1|their-rows|bos-kept|sym-act|d0.01 quantised in 107s | premise 0 | tokens 24589\n"}
+,{"stream_name":"stdout","time":1135.837122898,"data":"16:58:37 Llama-3.2-1B T1|their-rows|bos-kept|sym-act|d0.01 wt2 274.77 (BOS-per-window 10.16) | FLORES mean D 15.17 | bn 40.05 | 148s\n"}
+,{"stream_name":"stdout","time":1242.357737811,"data":"17:00:23 Llama-3.2-1B T2|their-rows|bos-row-deleted|sym-act|d0.01 quantised in 106s | premise 0 | tokens 24589\n"}
+,{"stream_name":"stdout","time":1391.075473294,"data":"17:02:52 Llama-3.2-1B T2|their-rows|bos-row-deleted|sym-act|d0.01 wt2 15.37 (BOS-per-window 15.22) | FLORES mean D 60.84 | bn 127.92 | 148s\n"}
+,{"stream_name":"stdout","time":1498.145533813,"data":"17:04:39 Llama-3.2-1B T3|their-rows|no-bos|sym-act|d0.01 quantised in 107s | premise 0.15 | tokens 24461\n"}
+,{"stream_name":"stdout","time":1646.675743133,"data":"17:07:08 Llama-3.2-1B T3|their-rows|no-bos|sym-act|d0.01 wt2 11.40 (BOS-per-window 32.05) | FLORES mean D 59.02 | bn 123.68 | 148s\n"}
+,{"stream_name":"stdout","time":1829.111270803,"data":"17:10:10 Llama-3.2-1B T4|anchor|our-windows|start|asym|d0.01 quantised in 182s | premise 0 | tokens 81920\n"}
+,{"stream_name":"stdout","time":1977.321248368,"data":"17:12:38 Llama-3.2-1B T4|anchor|our-windows|start|asym|d0.01 wt2 2668.53 (BOS-per-window 10.11) | FLORES mean D 10.56 | bn 26.01 | 148s\n"}
+,{"stream_name":"stdout","time":2159.363694178,"data":"17:15:40 Llama-3.2-1B T5|anchor|our-windows|start|sym-act|d0.01 quantised in 182s | premise 0 | tokens 81920\n"}
+,{"stream_name":"stdout","time":2308.321865913,"data":"17:18:09 Llama-3.2-1B T5|anchor|our-windows|start|sym-act|d0.01 wt2 17.81 (BOS-per-window 10.15) | FLORES mean D 13.73 | bn 37.18 | 148s\n"}
+,{"stream_name":"stdout","time":2490.02512892,"data":"17:21:11 Llama-3.2-1B T6|anchor|our-windows|start-row-deleted|sym-act|d0.01 quantised in 181s | premise 0 | tokens 81920\n"}
+,{"stream_name":"stdout","time":2638.148562045,"data":"17:23:39 Llama-3.2-1B T6|anchor|our-windows|start-row-deleted|sym-act|d0.01 wt2 15.61 (BOS-per-window 15.39) | FLORES mean D 67.29 | bn 146.57 | 148s\n"}
+,{"stream_name":"stdout","time":2638.185048451,"data":"17:23:39 REV6-TB full DONE 2307 s\n"}
+,{"stream_name":"stdout","time":2638.407213061,"data":"17:23:39 ALL DONE\n"}
+,{"stream_name":"stderr","time":2645.39929751,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2645.399327444,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2645.664479066,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2645.664503548,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2646.492672306,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2647.837240374,"data":"[NbConvertApp] Writing 578088 bytes to __results__.html\n"}
+]

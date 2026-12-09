@@ -1,0 +1,140 @@
+== 1. Main table: mean D (claimed values from the handbook / FACTS)
+PASS Qwen3-0.6B rtn                                                 got    12.531  claimed    12.530
+PASS Qwen3-0.6B gptq|EN|0.01|mid|d0                                 got    14.281  claimed    14.280
+PASS Qwen3-0.6B gptq|BAL21|0.1|bos|d0                               got     6.747  claimed     6.750
+PASS Llama-3.2-1B rtn                                               got    17.896  claimed    17.900
+PASS Llama-3.2-1B gptq|EN|0.01|mid|d0                               got    20.884  claimed    20.880
+PASS Llama-3.2-1B gptq|BAL21|0.1|bos|d0                             got     4.398  claimed     4.400
+PASS Qwen3-1.7B rtn                                                 got     7.699  claimed     7.700
+PASS Qwen3-1.7B gptq|EN|0.01|mid|d0                                 got     8.535  claimed     8.540
+PASS Qwen3-1.7B gptq|BAL21|0.1|bos|d0                               got     3.676  claimed     3.680
+PASS Gemma-2-2B rtn                                                 got     4.129  claimed     4.130
+PASS Gemma-2-2B gptq|EN|0.01|mid|d0                                 got     5.426  claimed     5.430
+PASS Gemma-2-2B gptq|BAL21|0.1|bos|d0                               got     1.754  claimed     1.750
+PASS Llama-3.2-3B rtn                                               got     5.312  claimed     5.310
+PASS Llama-3.2-3B gptq|EN|0.01|mid|d0                               got     9.145  claimed     9.140
+PASS Llama-3.2-3B gptq|BAL21|0.1|bos|d0                             got     2.184  claimed     2.180
+PASS Qwen3-4B rtn                                                   got     5.168  claimed     5.170
+PASS Qwen3-4B gptq|EN|0.01|mid|d0                                   got     4.103  claimed     4.100
+PASS Qwen3-4B gptq|BAL21|0.1|bos|d0                                 got     1.760  claimed     1.760
+PASS Llama-3.1-8B rtn                                               got     5.189  claimed     5.190
+PASS Llama-3.1-8B gptq|EN|0.01|mid|d0                               got     9.241  claimed     9.240
+PASS Llama-3.1-8B gptq|BAL21|0.1|bos|d0                             got     2.362  claimed     2.360
+PASS Mistral-7B rtn                                                 got     2.831  claimed     2.830
+PASS Mistral-7B gptq|EN|0.01|mid|d0                                 got     5.626  claimed     5.630
+PASS Mistral-7B gptq|BAL21|0.1|bos|d0                               got     1.678  claimed     1.680
+PASS Llama-3.1-8B-Instruct rtn                                      got     6.316  claimed     6.320
+PASS Llama-3.1-8B-Instruct gptq|EN|0.01|mid|d0                      got     9.877  claimed     9.880
+PASS Llama-3.1-8B-Instruct gptq|BAL21|0.1|bos|d0                    got     2.566  claimed     2.570
+PASS Qwen2.5-7B-Instruct rtn                                        got     4.643  claimed     4.640
+PASS Qwen2.5-7B-Instruct gptq|EN|0.01|mid|d0                        got     5.635  claimed     5.640
+PASS Qwen2.5-7B-Instruct gptq|BAL21|0.1|bos|d0                      got     1.535  claimed     1.540
+PASS Llama-3.1-8B-Instruct released                                 got     4.475  claimed     4.480
+PASS Qwen2.5-7B-Instruct released                                   got     2.479  claimed     2.480
+
+== 2. Standard GPTQ vs RTN (own bootstrap, B=4000, own seed): claimed significantly worse in 8/10, best beats RTN 10/10
+   Qwen3-0.6B             standard-RTN  +1.75 [ +0.49, +2.98] * | best-RTN  -5.78 [ -7.23, -4.47] *
+   Llama-3.2-1B           standard-RTN  +2.99 [ +1.64, +4.29] * | best-RTN -13.50 [-19.83, -8.19] *
+   Qwen3-1.7B             standard-RTN  +0.84 [ -0.31, +1.98]   | best-RTN  -4.02 [ -4.56, -3.52] *
+   Gemma-2-2B             standard-RTN  +1.30 [ +0.94, +1.65] * | best-RTN  -2.38 [ -2.71, -2.06] *
+   Llama-3.2-3B           standard-RTN  +3.83 [ +2.63, +5.37] * | best-RTN  -3.13 [ -4.29, -2.18] *
+   Qwen3-4B               standard-RTN  -1.07 [ -1.43, -0.70] * | best-RTN  -3.41 [ -3.86, -2.99] *
+   Llama-3.1-8B           standard-RTN  +4.05 [ +2.94, +5.25] * | best-RTN  -2.83 [ -3.79, -1.99] *
+   Mistral-7B             standard-RTN  +2.80 [ +1.88, +3.80] * | best-RTN  -1.15 [ -1.43, -0.89] *
+   Llama-3.1-8B-Instruct  standard-RTN  +3.56 [ +2.63, +4.59] * | best-RTN  -3.75 [ -4.53, -3.00] *
+   Qwen2.5-7B-Instruct    standard-RTN  +0.99 [ +0.13, +2.00] * | best-RTN  -3.11 [ -3.65, -2.59] *
+PASS models where standard GPTQ is significantly worse than RTN     got     8.000  claimed     8.000
+PASS models where best GPTQ significantly beats RTN                 got    10.000  claimed    10.000
+
+== 3. Who pays: non-Latin vs Latin harm (standard - RTN, mean over the 8 base + 2 instruct models), Bangla
+PASS non-Latin mean harm                                            got     3.248  claimed     3.250
+PASS Latin mean harm                                                got     0.579  claimed     0.580
+PASS models in which Bangla is harmed                               got     9.000  claimed     9.000
+
+== 4. Belebele, Bangla, best minus standard (accuracy points)
+PASS Llama-3.1-8B bn                                                got     9.000  claimed     9.000
+PASS Llama-3.1-8B-Instruct bn                                       got    12.000  claimed    12.000
+
+== 5. One row: share of the format gain recovered by 'body + sink row' = (mid - midB)/(mid - bos)
+PASS Llama-3.2-1B share                                             got     0.958  claimed     0.960
+PASS Llama-3.2-3B share                                             got     0.981  claimed     0.980
+PASS Llama-3.1-8B share                                             got     0.969  claimed     0.970
+PASS Llama-3.2-3B sink-row-removed minus start-token                got     3.094  claimed     3.090
+PASS Llama-3.1-8B sink-row-removed minus start-token                got     4.152  claimed     4.150
+
+== 6. Factorial (Llama-3.2-1B): row effect without / with context
+PASS row effect, no context (midB - mid-1)                          got    -6.049  claimed    -6.050
+PASS row effect, with context (bos - bos-1)                         got    -7.720  claimed    -7.720
+PASS context effect, no row (bos-1 - mid-1)                         got     1.248  claimed     1.250
+
+== 7. Dose-response and random control (Llama-3.2-1B)
+PASS alpha series mid-1                                             got    17.252  claimed    17.250
+PASS alpha series midA0.25                                          got    11.472  claimed    11.470
+PASS alpha series midA0.5                                           got    11.243  claimed    11.240
+PASS alpha series midB                                              got    11.203  claimed    11.200
+PASS alpha series midA2                                             got    10.737  claimed    10.740
+PASS alpha series midA4                                             got    10.736  claimed    10.740
+PASS alpha series midR                                              got    18.138  claimed    18.140
+PASS alpha 0.25 recovered share (mid-1 - midA0.25)/(mid-1 - bos)    got     0.893  claimed     0.890
+
+== 8. Toolkit settings (Llama-3.2-1B): sink-row-removed minus start-token per setting
+PASS gptq                                                           got     7.720  claimed     7.720
+PASS gptq_act                                                       got    25.227  claimed    25.230
+PASS gptq_sym                                                       got    10.329  claimed    10.330
+PASS gptq_sym_act                                                   got    48.277  claimed    48.280
+PASS sym+act-order sink-row-removed mean D                          got    61.963  claimed    61.960
+PASS act-order standard minus RTN                                   got    -3.122  claimed    -3.120
+
+== 9. Lemma premise (Llama-3.2-1B mechanism run): start rows identical in every layer, rank one
+PASS max |diff| of start rows across 160 windows, any layer         got     0.000  claimed     0.000
+PASS min Frobenius/trace of the start-row block (1 = rank one)      got     1.000  claimed     1.000
+PASS start-row share of tr(H), layer-1 down_proj                    got     0.995  claimed     0.995
+
+== 10. Which evaluation picks the FLORES-best calibration (RQ2, 29 cells)
+PASS all cells: cells                                               got    29.000  claimed    29.000
+PASS all cells: standard picks best                                 got     8.000  claimed     8.000
+PASS all cells: start-per-window picks best                         got    28.000  claimed    28.000
+PASS all cells: mean cost of standard pick                          got     5.958  claimed     5.960
+PASS all cells: mean Bangla cost of standard pick                   got    13.828  claimed    13.830
+PASS all cells: max cost of standard pick                           got    43.850  claimed    43.850
+PASS native base cells: cells                                       got    15.000  claimed    15.000
+PASS native base cells: standard picks best                         got     0.000  claimed     0.000
+PASS native base cells: start-per-window picks best                 got    15.000  claimed    15.000
+PASS native base cells: mean cost of standard pick                  got    10.229  claimed    10.230
+PASS native base cells: mean Bangla cost of standard pick           got    24.139  claimed    24.140
+PASS native base cells: max cost of standard pick                   got    43.850  claimed    43.850
+PASS Qwen cells: cells                                              got    10.000  claimed    10.000
+PASS Qwen cells: standard picks best                                got     6.000  claimed     6.000
+PASS Qwen cells: start-per-window picks best                        got     9.000  claimed     9.000
+PASS Qwen cells: mean cost of standard pick                         got     0.266  claimed     0.270
+PASS Qwen cells: mean Bangla cost of standard pick                  got     0.422  claimed     0.420
+PASS Qwen cells: max cost of standard pick                          got     1.255  claimed     1.260
+PASS Llama base cells: cells                                        got    13.000  claimed    13.000
+PASS Llama base cells: standard picks best                          got     0.000  claimed     0.000
+PASS Llama base cells: start-per-window picks best                  got    13.000  claimed    13.000
+PASS Llama base cells: mean cost of standard pick                   got    11.597  claimed    11.600
+PASS Llama base cells: mean Bangla cost of standard pick            got    27.259  claimed    27.260
+PASS Llama base cells: max cost of standard pick                    got    43.850  claimed    43.850
+
+== 11. Textbook GPTQ on GPTQModel's rows (Table 4 bottom) and main-grid WikiText
+PASS T1 WikiText standard                                           got   274.772  claimed   274.770
+PASS T1 WikiText start per window                                   got    10.164  claimed    10.160
+PASS T1 FLORES D                                                    got    15.165  claimed    15.170
+PASS T2 WikiText standard                                           got    15.368  claimed    15.370
+PASS T2 WikiText start per window                                   got    15.216  claimed    15.220
+PASS T2 FLORES D                                                    got    60.838  claimed    60.840
+PASS T3 WikiText standard                                           got    11.397  claimed    11.400
+PASS T3 WikiText start per window                                   got    32.051  claimed    32.050
+PASS T3 FLORES D                                                    got    59.015  claimed    59.020
+PASS Llama-3.2-1B keep: WikiText standard                           got  4134.511  claimed  4135.000
+PASS Llama-3.2-1B keep: WikiText start per window                   got    10.616  claimed    10.600
+PASS Llama-3.2-3B keep: WikiText standard                           got  3965.276  claimed  3965.000
+PASS Llama-3.2-3B keep: WikiText start per window                   got     8.163  claimed     8.200
+PASS Llama-3.1-8B keep: WikiText standard                           got  9481.157  claimed  9481.000
+PASS Llama-3.1-8B keep: WikiText start per window                   got     6.561  claimed     6.600
+
+== 12. Belebele, start token alone (EN start d.1 minus EN no-start d.1), accuracy points
+PASS Llama-3.2-3B start token alone                                 got     5.587  claimed     5.600
+PASS Llama-3.1-8B start token alone                                 got     5.127  claimed     5.100
+
+SUMMARY: 105 checks, 0 FAIL

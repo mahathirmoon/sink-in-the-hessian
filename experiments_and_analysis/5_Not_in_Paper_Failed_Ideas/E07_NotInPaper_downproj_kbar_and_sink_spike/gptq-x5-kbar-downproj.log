@@ -1,0 +1,157 @@
+[{"stream_name":"stderr","time":16.951416684,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":143.665838472,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 37777.45 examples/s]\n"}
+,{"stream_name":"stderr","time":145.52417058,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 46586.12 examples/s]\n"}
+,{"stream_name":"stderr","time":147.389637078,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 47841.95 examples/s]\n"}
+,{"stream_name":"stderr","time":149.323342657,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 37105.69 examples/s]\n"}
+,{"stream_name":"stderr","time":151.185170701,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 145826.84 examples/s]\n"}
+,{"stream_name":"stderr","time":153.199811032,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 116540.82 examples/s]\n"}
+,{"stream_name":"stderr","time":155.042483851,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 143542.23 examples/s]\n"}
+,{"stream_name":"stderr","time":156.913001043,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 132726.47 examples/s]\n"}
+,{"stream_name":"stderr","time":158.891787869,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 147162.82 examples/s]\n"}
+,{"stream_name":"stderr","time":160.751568143,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 98339.85 examples/s]\n"}
+,{"stream_name":"stderr","time":162.611340008,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 56780.39 examples/s]\n"}
+,{"stream_name":"stderr","time":164.6051212,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 91723.33 examples/s]\n"}
+,{"stream_name":"stderr","time":166.472679956,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 127057.34 examples/s]\n"}
+,{"stream_name":"stderr","time":168.307446297,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 103435.36 examples/s]\n"}
+,{"stream_name":"stderr","time":170.1565447,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 50579.15 examples/s]\n"}
+,{"stream_name":"stderr","time":172.000230917,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 143052.66 examples/s]\n"}
+,{"stream_name":"stderr","time":173.855383979,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 50974.61 examples/s]\n"}
+,{"stream_name":"stderr","time":175.722044501,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 48487.20 examples/s]\n"}
+,{"stream_name":"stderr","time":177.594938021,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 32618.50 examples/s]\n"}
+,{"stream_name":"stderr","time":179.460057852,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 38559.25 examples/s]\n"}
+,{"stream_name":"stderr","time":181.304170787,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 119476.93 examples/s]\n"}
+,{"stream_name":"stdout","time":183.442208523,"data":"20:43:06 devices 2 Tesla T4 matrices on cuda:1 torch 2.11.0+cu130\n"}
+,{"stream_name":"stderr","time":198.700915345,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":210.961189223,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stdout","time":230.76718671,"data":"20:43:53 smoke layer 0 calibration inverses done 47 s; start-token spike (|x0|/median|x|) {'median': 2.6799200773239136, 'max': 2.754757881164551}\n"}
+,{"stream_name":"stdout","time":231.34051542,"data":"20:43:53 smoke check kbar(down, layer 0 , bn, EN-mid .01) 28.710476948287504 direct 28.71047855742087\n"}
+,{"stream_name":"stdout","time":231.859534159,"data":"20:43:54 smoke layer 0 done 48 s\n"}
+,{"stream_name":"stdout","time":236.091454572,"data":"20:43:58 smoke layer 1 calibration inverses done 52 s; start-token spike (|x0|/median|x|) {'median': 4.3712873458862305, 'max': 4.47814416885376}\n"}
+,{"stream_name":"stdout","time":236.80224106,"data":"20:43:59 smoke layer 1 done 53 s\n"}
+,{"stream_name":"stdout","time":241.189258428,"data":"20:44:03 smoke layer 2 calibration inverses done 58 s; start-token spike (|x0|/median|x|) {'median': 866.0366516113281, 'max': 895.4691772460938}\n"}
+,{"stream_name":"stdout","time":242.019093365,"data":"20:44:04 smoke layer 2 done 58 s\n"}
+,{"stream_name":"stdout","time":246.685783933,"data":"20:44:09 smoke layer 3 calibration inverses done 63 s; start-token spike (|x0|/median|x|) {'median': 0.029494534246623516, 'max': 0.030042534694075584}\n"}
+,{"stream_name":"stdout","time":247.630926173,"data":"20:44:10 smoke layer 3 done 64 s\n"}
+,{"stream_name":"stdout","time":253.415756821,"data":"20:44:16 smoke layer 7 calibration inverses done 70 s; start-token spike (|x0|/median|x|) {'median': 0.017928458750247955, 'max': 0.019714228808879852}\n"}
+,{"stream_name":"stdout","time":254.893824282,"data":"20:44:17 smoke layer 7 done 71 s\n"}
+,{"stream_name":"stdout","time":259.526578739,"data":"20:44:22 SMOKE OK (own process) 78 s\n"}
+,{"stream_name":"stdout","time":261.292553385,"data":"20:44:23 devices 2 Tesla T4 matrices on cuda:1 torch 2.11.0+cu130\n"}
+,{"stream_name":"stderr","time":268.976523997,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stdout","time":281.741424414,"data":"20:44:44 Qwen3-0.6B layer 0 calibration inverses done 20 s; start-token spike (|x0|/median|x|) {'median': 2.66185200214386, 'max': 2.9815480709075928}\n"}
+,{"stream_name":"stdout","time":283.812267102,"data":"20:44:46 Qwen3-0.6B check kbar(down, layer 0 , bn, EN-mid .01) 4.295763635322978 direct 4.295763643000365\n"}
+,{"stream_name":"stdout","time":290.224725009,"data":"20:44:52 Qwen3-0.6B layer 0 done 29 s\n"}
+,{"stream_name":"stdout","time":299.973716354,"data":"20:45:02 Qwen3-0.6B layer 1 calibration inverses done 38 s; start-token spike (|x0|/median|x|) {'median': 4.368297576904297, 'max': 4.656062126159668}\n"}
+,{"stream_name":"stdout","time":311.090071023,"data":"20:45:13 Qwen3-0.6B layer 1 done 50 s\n"}
+,{"stream_name":"stdout","time":323.179656197,"data":"20:45:25 Qwen3-0.6B layer 2 calibration inverses done 62 s; start-token spike (|x0|/median|x|) {'median': 865.4530639648438, 'max': 915.7926635742188}\n"}
+,{"stream_name":"stdout","time":336.865228717,"data":"20:45:39 Qwen3-0.6B layer 2 done 75 s\n"}
+,{"stream_name":"stdout","time":351.298578486,"data":"20:45:53 Qwen3-0.6B layer 3 calibration inverses done 90 s; start-token spike (|x0|/median|x|) {'median': 0.029522554948925972, 'max': 0.031208263710141182}\n"}
+,{"stream_name":"stdout","time":368.194580598,"data":"20:46:10 Qwen3-0.6B layer 3 done 107 s\n"}
+,{"stream_name":"stdout","time":391.582266402,"data":"20:46:34 Qwen3-0.6B layer 7 calibration inverses done 130 s; start-token spike (|x0|/median|x|) {'median': 0.017849293537437916, 'max': 0.019714228808879852}\n"}
+,{"stream_name":"stdout","time":419.53163232,"data":"20:47:02 Qwen3-0.6B layer 7 done 158 s\n"}
+,{"stream_name":"stdout","time":421.192601582,"data":"20:47:03 model Qwen3-0.6B exit code 0 ok 162 s\n"}
+,{"stream_name":"stdout","time":422.966871262,"data":"20:47:05 devices 2 Tesla T4 matrices on cuda:1 torch 2.11.0+cu130\n"}
+,{"stream_name":"stderr","time":426.900089202,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":435.668761387,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stdout","time":524.705016967,"data":"20:48:47 Llama-3.2-1B layer 0 calibration inverses done 102 s; start-token spike (|x0|/median|x|) {'median': 18.485469818115234, 'max': 20.03304100036621}\n"}
+,{"stream_name":"stdout","time":547.339538035,"data":"20:49:09 Llama-3.2-1B layer 0 done 124 s\n"}
+,{"stream_name":"stdout","time":617.283691142,"data":"20:50:19 Llama-3.2-1B layer 1 calibration inverses done 194 s; start-token spike (|x0|/median|x|) {'median': 340.87542724609375, 'max': 367.8850402832031}\n"}
+,{"stream_name":"stdout","time":642.743174376,"data":"20:50:45 Llama-3.2-1B layer 1 done 220 s\n"}
+,{"stream_name":"stdout","time":715.880793957,"data":"20:51:58 Llama-3.2-1B layer 2 calibration inverses done 293 s; start-token spike (|x0|/median|x|) {'median': 0.5471159815788269, 'max': 0.6106038689613342}\n"}
+,{"stream_name":"stdout","time":744.16527597,"data":"20:52:26 Llama-3.2-1B layer 2 done 321 s\n"}
+,{"stream_name":"stdout","time":820.609200474,"data":"20:53:43 Llama-3.2-1B layer 3 calibration inverses done 397 s; start-token spike (|x0|/median|x|) {'median': 0.44996559619903564, 'max': 0.48600146174430847}\n"}
+,{"stream_name":"stdout","time":853.004852158,"data":"20:54:15 Llama-3.2-1B layer 3 done 430 s\n"}
+,{"stream_name":"stdout","time":934.572540767,"data":"20:55:37 Llama-3.2-1B layer 4 calibration inverses done 511 s; start-token spike (|x0|/median|x|) {'median': 0.5191690623760223, 'max': 0.5457882881164551}\n"}
+,{"stream_name":"stdout","time":971.534548594,"data":"20:56:14 Llama-3.2-1B layer 4 done 548 s\n"}
+,{"stream_name":"stdout","time":973.319778375,"data":"20:56:15 model Llama-3.2-1B exit code 0 ok 552 s\n"}
+,{"stream_name":"stdout","time":975.119686888,"data":"20:56:17 devices 2 Tesla T4 matrices on cuda:1 torch 2.11.0+cu130\n"}
+,{"stream_name":"stderr","time":979.181000661,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":985.113786642,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stdout","time":1046.888135901,"data":"20:57:29 Qwen3-1.7B layer 0 calibration inverses done 72 s; start-token spike (|x0|/median|x|) {'median': 2.1922563314437866, 'max': 2.7981157302856445}\n"}
+,{"stream_name":"stdout","time":1062.570699838,"data":"20:57:45 Qwen3-1.7B layer 0 done 87 s\n"}
+,{"stream_name":"stdout","time":1097.832984809,"data":"20:58:20 Qwen3-1.7B layer 1 calibration inverses done 122 s; start-token spike (|x0|/median|x|) {'median': 16.786664962768555, 'max': 18.268356323242188}\n"}
+,{"stream_name":"stdout","time":1115.225120841,"data":"20:58:37 Qwen3-1.7B layer 1 done 140 s\n"}
+,{"stream_name":"stdout","time":1153.368933542,"data":"20:59:15 Qwen3-1.7B layer 2 calibration inverses done 178 s; start-token spike (|x0|/median|x|) {'median': 1630.0938110351562, 'max': 1781.2615966796875}\n"}
+,{"stream_name":"stdout","time":1174.228031594,"data":"20:59:36 Qwen3-1.7B layer 2 done 199 s\n"}
+,{"stream_name":"stdout","time":1215.645558844,"data":"21:00:18 Qwen3-1.7B layer 3 calibration inverses done 240 s; start-token spike (|x0|/median|x|) {'median': 0.01815109606832266, 'max': 0.020312268286943436}\n"}
+,{"stream_name":"stdout","time":1240.413590689,"data":"21:00:42 Qwen3-1.7B layer 3 done 265 s\n"}
+,{"stream_name":"stdout","time":1299.111856251,"data":"21:01:41 Qwen3-1.7B layer 7 calibration inverses done 324 s; start-token spike (|x0|/median|x|) {'median': 0.007801899453625083, 'max': 0.008588909171521664}\n"}
+,{"stream_name":"stdout","time":1342.167433606,"data":"21:02:24 Qwen3-1.7B layer 7 done 367 s\n"}
+,{"stream_name":"stdout","time":1344.008128731,"data":"21:02:26 model Qwen3-1.7B exit code 0 ok 371 s\n"}
+,{"stream_name":"stdout","time":1345.769909475,"data":"21:02:28 devices 2 Tesla T4 matrices on cuda:1 torch 2.11.0+cu130\n"}
+,{"stream_name":"stderr","time":1349.801451237,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":1357.832430418,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stdout","time":1492.27163484,"data":"21:04:54 Gemma-2-2B layer 0 calibration inverses done 146 s; start-token spike (|x0|/median|x|) {'median': 0.6347674429416656, 'max': 0.7890398502349854}\n"}
+,{"stream_name":"stdout","time":1510.348150417,"data":"21:05:12 Gemma-2-2B layer 0 done 164 s\n"}
+,{"stream_name":"stdout","time":1603.548440591,"data":"21:06:46 Gemma-2-2B layer 1 calibration inverses done 258 s; start-token spike (|x0|/median|x|) {'median': 1.2726526856422424, 'max': 1.3981431722640991}\n"}
+,{"stream_name":"stdout","time":1623.81846826,"data":"21:07:06 Gemma-2-2B layer 1 done 278 s\n"}
+,{"stream_name":"stdout","time":1719.625187521,"data":"21:08:42 Gemma-2-2B layer 2 calibration inverses done 374 s; start-token spike (|x0|/median|x|) {'median': 0.13349547237157822, 'max': 0.14216674864292145}\n"}
+,{"stream_name":"stdout","time":1741.216272789,"data":"21:09:03 Gemma-2-2B layer 2 done 395 s\n"}
+,{"stream_name":"stdout","time":1841.914006526,"data":"21:10:44 Gemma-2-2B layer 3 calibration inverses done 496 s; start-token spike (|x0|/median|x|) {'median': 0.20865768939256668, 'max': 0.2182241976261139}\n"}
+,{"stream_name":"stdout","time":1865.84836489,"data":"21:11:08 Gemma-2-2B layer 3 done 520 s\n"}
+,{"stream_name":"stdout","time":1979.380072681,"data":"21:13:01 Gemma-2-2B layer 6 calibration inverses done 633 s; start-token spike (|x0|/median|x|) {'median': 0.05711534060537815, 'max': 0.06068579480051994}\n"}
+,{"stream_name":"stdout","time":2012.566300474,"data":"21:13:35 Gemma-2-2B layer 6 done 667 s\n"}
+,{"stream_name":"stdout","time":2014.611035292,"data":"21:13:37 model Gemma-2-2B exit code 0 ok 671 s\n"}
+,{"stream_name":"stdout","time":2016.452170658,"data":"21:13:39 devices 2 Tesla T4 matrices on cuda:1 torch 2.11.0+cu130\n"}
+,{"stream_name":"stderr","time":2020.512125822,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":2029.019941638,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stdout","time":2142.827860892,"data":"21:15:45 Llama-3.2-3B layer 0 calibration inverses done 126 s; start-token spike (|x0|/median|x|) {'median': 10.734561920166016, 'max': 11.714105606079102}\n"}
+,{"stream_name":"stdout","time":2167.209738021,"data":"21:16:09 Llama-3.2-3B layer 0 done 151 s\n"}
+,{"stream_name":"stdout","time":2240.721789846,"data":"21:17:23 Llama-3.2-3B layer 1 calibration inverses done 224 s; start-token spike (|x0|/median|x|) {'median': 364.10302734375, 'max': 408.62408447265625}\n"}
+,{"stream_name":"stdout","time":2267.680100325,"data":"21:17:50 Llama-3.2-3B layer 1 done 251 s\n"}
+,{"stream_name":"stdout","time":2346.441629765,"data":"21:19:09 Llama-3.2-3B layer 2 calibration inverses done 330 s; start-token spike (|x0|/median|x|) {'median': 0.583367645740509, 'max': 0.6566246151924133}\n"}
+,{"stream_name":"stdout","time":2378.471326307,"data":"21:19:41 Llama-3.2-3B layer 2 done 362 s\n"}
+,{"stream_name":"stdout","time":2463.680936588,"data":"21:21:06 Llama-3.2-3B layer 3 calibration inverses done 447 s; start-token spike (|x0|/median|x|) {'median': 0.4284452348947525, 'max': 0.4784665107727051}\n"}
+,{"stream_name":"stdout","time":2501.902449197,"data":"21:21:44 Llama-3.2-3B layer 3 done 485 s\n"}
+,{"stream_name":"stdout","time":2609.995284701,"data":"21:23:32 Llama-3.2-3B layer 7 calibration inverses done 593 s; start-token spike (|x0|/median|x|) {'median': 0.3100813180208206, 'max': 0.3262138366699219}\n"}
+,{"stream_name":"stdout","time":2675.946284053,"data":"21:24:38 Llama-3.2-3B layer 7 done 659 s\n"}
+,{"stream_name":"stdout","time":2677.965334159,"data":"21:24:40 model Llama-3.2-3B exit code 0 ok 663 s\n"}
+,{"stream_name":"stdout","time":2679.726040805,"data":"21:24:42 devices 2 Tesla T4 matrices on cuda:1 torch 2.11.0+cu130\n"}
+,{"stream_name":"stderr","time":2683.871856155,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":2689.816155019,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stdout","time":2846.327400421,"data":"21:27:28 Qwen3-4B layer 0 calibration inverses done 166 s; start-token spike (|x0|/median|x|) {'median': 6.234366178512573, 'max': 11.278051376342773}\n"}
+,{"stream_name":"stdout","time":2877.602967976,"data":"21:28:00 Qwen3-4B layer 0 done 198 s\n"}
+,{"stream_name":"stdout","time":2987.446364619,"data":"21:29:50 Qwen3-4B layer 1 calibration inverses done 308 s; start-token spike (|x0|/median|x|) {'median': 2.473958730697632, 'max': 3.3772244453430176}\n"}
+,{"stream_name":"stdout","time":3020.880557772,"data":"21:30:23 Qwen3-4B layer 1 done 341 s\n"}
+,{"stream_name":"stdout","time":3137.042306237,"data":"21:32:19 Qwen3-4B layer 2 calibration inverses done 457 s; start-token spike (|x0|/median|x|) {'median': 1.865106225013733, 'max': 2.099430799484253}\n"}
+,{"stream_name":"stdout","time":3175.628278399,"data":"21:32:58 Qwen3-4B layer 2 done 496 s\n"}
+,{"stream_name":"stdout","time":3297.701218177,"data":"21:35:00 Qwen3-4B layer 3 calibration inverses done 618 s; start-token spike (|x0|/median|x|) {'median': 3.7123714685440063, 'max': 4.515823841094971}\n"}
+,{"stream_name":"stdout","time":3342.189586548,"data":"21:35:44 Qwen3-4B layer 3 done 662 s\n"}
+,{"stream_name":"stdout","time":3502.800930113,"data":"21:38:25 Qwen3-4B layer 9 calibration inverses done 823 s; start-token spike (|x0|/median|x|) {'median': 0.3290070593357086, 'max': 0.37928667664527893}\n"}
+,{"stream_name":"stdout","time":3594.656243094,"data":"21:39:57 Qwen3-4B layer 9 done 915 s\n"}
+,{"stream_name":"stdout","time":3596.716873156,"data":"21:39:59 model Qwen3-4B exit code 0 ok 919 s\n"}
+,{"stream_name":"stdout","time":3598.84296794,"data":"21:40:01 devices 2 Tesla T4 matrices on cuda:1 torch 2.11.0+cu130\n"}
+,{"stream_name":"stderr","time":3603.202578826,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":3610.194836051,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stdout","time":4033.289955903,"data":"21:47:15 Mistral-7B layer 0 calibration inverses done 434 s; start-token spike (|x0|/median|x|) {'median': 24.38246726989746, 'max': 26.482784271240234}\n"}
+,{"stream_name":"stdout","time":4114.178035077,"data":"21:48:36 Mistral-7B layer 0 done 515 s\n"}
+,{"stream_name":"stdout","time":4426.131372355,"data":"21:53:48 Mistral-7B layer 1 calibration inverses done 827 s; start-token spike (|x0|/median|x|) {'median': 1146.0901489257812, 'max': 1228.2041015625}\n"}
+,{"stream_name":"stdout","time":4513.855851282,"data":"21:55:16 Mistral-7B layer 1 done 915 s\n"}
+,{"stream_name":"stdout","time":4836.192324972,"data":"22:00:38 Mistral-7B layer 2 calibration inverses done 1237 s; start-token spike (|x0|/median|x|) {'median': 0.009761982131749392, 'max': 0.010353464633226395}\n"}
+,{"stream_name":"stdout","time":4930.305093317,"data":"22:02:12 Mistral-7B layer 2 done 1331 s\n"}
+,{"stream_name":"stdout","time":5263.707733241,"data":"22:07:46 Mistral-7B layer 3 calibration inverses done 1665 s; start-token spike (|x0|/median|x|) {'median': 0.013810685835778713, 'max': 0.015324458479881287}\n"}
+,{"stream_name":"stdout","time":5369.67042093,"data":"22:09:32 Mistral-7B layer 3 done 1771 s\n"}
+,{"stream_name":"stdout","time":5756.559869034,"data":"22:15:59 Mistral-7B layer 8 calibration inverses done 2157 s; start-token spike (|x0|/median|x|) {'median': 0.04278422333300114, 'max': 0.04557264596223831}\n"}
+,{"stream_name":"stdout","time":5944.806015339,"data":"22:19:07 Mistral-7B layer 8 done 2346 s\n"}
+,{"stream_name":"stdout","time":5946.608481694,"data":"22:19:09 model Mistral-7B exit code 0 ok 2350 s\n"}
+,{"stream_name":"stdout","time":5950.746111492,"data":"22:19:13 devices 2 Tesla T4 matrices on cuda:1 torch 2.11.0+cu130\n"}
+,{"stream_name":"stderr","time":5958.216421781,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":5963.584409913,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stdout","time":6395.55889391,"data":"22:26:38 Llama-3.1-8B layer 0 calibration inverses done 445 s; start-token spike (|x0|/median|x|) {'median': 12.979241847991943, 'max': 14.10684585571289}\n"}
+,{"stream_name":"stdout","time":6458.196080468,"data":"22:27:40 Llama-3.1-8B layer 0 done 507 s\n"}
+,{"stream_name":"stdout","time":6770.747050159,"data":"22:32:53 Llama-3.1-8B layer 1 calibration inverses done 820 s; start-token spike (|x0|/median|x|) {'median': 464.1407775878906, 'max': 494.95745849609375}\n"}
+,{"stream_name":"stdout","time":6838.627556273,"data":"22:34:01 Llama-3.1-8B layer 1 done 888 s\n"}
+,{"stream_name":"stdout","time":7160.569152905,"data":"22:39:23 Llama-3.1-8B layer 2 calibration inverses done 1210 s; start-token spike (|x0|/median|x|) {'median': 0.48408767580986023, 'max': 0.5260025858879089}\n"}
+,{"stream_name":"stdout","time":7234.591573891,"data":"22:40:37 Llama-3.1-8B layer 2 done 1284 s\n"}
+,{"stream_name":"stdout","time":7565.603962836,"data":"22:46:08 Llama-3.1-8B layer 3 calibration inverses done 1615 s; start-token spike (|x0|/median|x|) {'median': 0.3796549588441849, 'max': 0.4165956377983093}\n"}
+,{"stream_name":"stdout","time":7647.454893883,"data":"22:47:30 Llama-3.1-8B layer 3 done 1696 s\n"}
+,{"stream_name":"stdout","time":8025.760852299,"data":"22:53:48 Llama-3.1-8B layer 8 calibration inverses done 2075 s; start-token spike (|x0|/median|x|) {'median': 0.2539687603712082, 'max': 0.27042216062545776}\n"}
+,{"stream_name":"stdout","time":8171.601288071,"data":"22:56:14 Llama-3.1-8B layer 8 done 2221 s\n"}
+,{"stream_name":"stdout","time":8173.55525988,"data":"22:56:16 model Llama-3.1-8B exit code 0 ok 2227 s\n"}
+,{"stream_name":"stdout","time":8173.555296373,"data":"22:56:16 ALL DONE\n"}
+,{"stream_name":"stderr","time":8177.257027756,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":8177.257059317,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":8178.067042241,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":8178.067069616,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":8179.029217022,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":8180.270510391,"data":"[NbConvertApp] Writing 390178 bytes to __results__.html\n"}
+]

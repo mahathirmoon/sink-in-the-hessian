@@ -1,0 +1,78 @@
+== E30 first-token identity: mean FLORES damage D (%) with the start token at evaluation (deployment)
+   recovery = (D_omit - D_x) / (D_omit - D_keep); CI = 95% bootstrap of D_x - D_omit over languages and passages
+   Llama-3.2-1B: omit 20.88 | keep 10.78 | RTN 17.90 | first tokens {'alt': 198, 'altP': 13, 'altW': 791, 'altR': 68232}
+     newline      D  12.99  vs omit  -7.90 [-10.07,  -5.95]*  recovery    78%  mean cos to start token 0.922  | no-token D 320.26
+     '.'          D  13.95  vs omit  -6.94 [ -8.83,  -5.22]*  recovery    69%  mean cos to start token 0.908  | no-token D 292.38
+     'The'        D  16.21  vs omit  -4.67 [ -5.96,  -3.40]*  recovery    46%  mean cos to start token 0.862  | no-token D 22.48
+     random word  D  16.05  vs omit  -4.83 [ -6.43,  -3.47]*  recovery    48%  mean cos to start token 0.856  | no-token D 23.36
+     P1 (every ordinary first token between keep and omit): HOLDS
+   Llama-3.2-3B: omit 9.14 | keep 4.63 | RTN 5.31 | first tokens {'alt': 198, 'altP': 13, 'altW': 791, 'altR': 68232}
+     newline      D   5.23  vs omit  -3.92 [ -5.63,  -2.59]*  recovery    87%  mean cos to start token 0.959  | no-token D 23.39
+     '.'          D   8.06  vs omit  -1.09 [ -1.69,  -0.59]*  recovery    24%  mean cos to start token 0.945  | no-token D 174.81
+     'The'        D   9.79  vs omit  +0.64 [ +0.39,  +0.94]*  recovery   -14%  mean cos to start token 0.928  | no-token D 127.98
+     random word  D   8.14  vs omit  -1.01 [ -1.48,  -0.62]*  recovery    22%  mean cos to start token 0.918  | no-token D 11.74
+     P1 (every ordinary first token between keep and omit): FAILS
+   Gemma-2-2B: omit 5.43 | keep 4.42 | RTN 4.13 | first tokens {'alt': 108, 'altP': 235265, 'altW': 651, 'altR': 59192}
+     newline      D   5.37  vs omit  -0.05 [ -0.21,  +0.09]   recovery     5%  mean cos to start token -0.059  | no-token D -0.44
+     '.'          D   5.49  vs omit  +0.07 [ -0.09,  +0.22]   recovery    -7%  mean cos to start token -0.078  | no-token D 0.02
+     'The'        D   5.72  vs omit  +0.30 [ +0.12,  +0.47]*  recovery   -30%  mean cos to start token -0.054  | no-token D -0.81
+     random word  D   5.37  vs omit  -0.05 [ -0.22,  +0.12]   recovery     5%  mean cos to start token -0.062  | no-token D -0.14
+   P2 Spearman(recovery, cosine) over 8 token-model pairs (Llama models): 0.07 -> HOLDS
+   E33 per-layer view (mean cosine over the linears of each layer, first token vs start token):
+     Llama-3.2-1B  newline      0.14 0.99 1.00 0.99 1.00 0.99 1.00 0.99 0.99 0.99 0.99 0.99 0.99 0.85 0.92 0.93
+     Llama-3.2-1B  '.'          0.14 0.99 0.99 0.99 0.99 0.99 0.99 0.99 0.99 0.99 0.99 0.98 0.98 0.81 0.85 0.86
+     Llama-3.2-1B  'The'        0.03 0.50 0.99 0.99 0.99 0.99 0.99 0.99 0.99 0.98 0.98 0.98 0.98 0.79 0.80 0.82
+     Llama-3.2-1B  random word  0.06 0.35 0.99 0.99 0.99 0.99 0.99 0.99 0.99 0.99 0.98 0.98 0.98 0.80 0.80 0.82
+     Llama-3.2-3B  newline      0.20 0.90 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 0.93 0.90 0.94
+     Llama-3.2-3B  '.'          0.17 0.85 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 0.99 0.99 0.99 1.00 0.99 0.85 0.77 0.87
+     Llama-3.2-3B  'The'        0.05 0.59 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 0.99 0.99 0.99 0.99 0.99 0.99 0.83 0.75 0.85
+     Llama-3.2-3B  random word  0.02 0.37 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 0.99 0.99 0.99 0.99 0.99 0.99 0.99 0.99 0.99 0.83 0.75 0.85
+     Gemma-2-2B    newline      -0.09 0.00 0.10 -0.02 -0.02 -0.01 -0.02 -0.08 -0.04 -0.08 -0.03 0.02 -0.04 -0.08 -0.15 -0.09 -0.12 -0.10 -0.17 -0.11 -0.11 -0.04 -0.08 -0.12 -0.05 -0.01
+     Gemma-2-2B    '.'          -0.13 -0.05 0.01 -0.06 -0.02 -0.00 -0.03 -0.06 -0.03 -0.06 -0.06 0.01 -0.05 -0.12 -0.16 -0.13 -0.13 -0.11 -0.18 -0.14 -0.13 -0.05 -0.10 -0.13 -0.07 -0.05
+     Gemma-2-2B    'The'        -0.08 -0.03 0.05 -0.03 -0.01 -0.02 -0.03 -0.02 0.01 -0.05 -0.01 -0.00 -0.02 -0.08 -0.10 -0.08 -0.11 -0.08 -0.17 -0.13 -0.13 -0.04 -0.09 -0.10 -0.04 -0.01
+     Gemma-2-2B    random word  0.08 -0.06 -0.00 -0.02 -0.04 0.00 -0.06 -0.11 -0.04 -0.06 -0.08 -0.05 -0.11 -0.12 -0.13 -0.11 -0.12 -0.09 -0.14 -0.10 -0.07 -0.00 -0.03 -0.05 -0.04 -0.07
+
+== E31 mixed calibration: D with and without the start token at evaluation; WikiText-2 (standard, deployment-matched)
+   Llama-3.2-1B  mid     with token  20.88 (recovery    0%) | without    31.36 | WikiText-2    14.37 /  11.74
+   Llama-3.2-1B  mix0.1  with token  15.36 (recovery   55%) | without    38.10 | WikiText-2    26.27 /  10.94
+   Llama-3.2-1B  mix0.5  with token  13.46 (recovery   73%) | without    39.71 | WikiText-2    29.66 /  11.02
+   Llama-3.2-1B  bos     with token  10.78 (recovery  100%) | without   329.49 | WikiText-2  4134.51 /  10.62
+     mix0.1 - keep, with token: +4.58 [+3.35, +6.03]*
+     mix0.5 - keep, with token: +2.68 [+1.96, +3.49]*
+     P3 (both mixes recover >= 80%): FAILS | P4 (both mixes < 1/10 of keep's no-token damage): FAILS
+   Llama-3.2-3B  mid     with token   9.14 (recovery    0%) | without    84.40 | WikiText-2   137.10 /   8.58
+   Llama-3.2-3B  mix0.1  with token   6.80 (recovery   52%) | without   100.01 | WikiText-2   345.42 /   8.39
+   Llama-3.2-3B  mix0.5  with token   5.07 (recovery   90%) | without   158.69 | WikiText-2   597.40 /   8.20
+   Llama-3.2-3B  bos     with token   4.63 (recovery  100%) | without   358.11 | WikiText-2  3965.28 /   8.16
+     mix0.1 - keep, with token: +2.17 [+1.48, +3.06]*
+     mix0.5 - keep, with token: +0.44 [+0.23, +0.69]*
+     P3 (both mixes recover >= 80%): FAILS | P4 (both mixes < 1/10 of keep's no-token damage): FAILS
+     Belebele mean accuracy (21 languages): base 0.507, mid 0.410, bos 0.444, altR 0.420, mix0.5 0.439
+   Gemma-2-2B    mid     with token   5.43 (recovery    0%) | without     0.78 | WikiText-2    76.09 /   9.27
+   Gemma-2-2B    mix0.1  with token   4.62 (recovery   81%) | without    -0.55 | WikiText-2    78.83 /   9.13
+   Gemma-2-2B    mix0.5  with token   4.41 (recovery  101%) | without     1.10 | WikiText-2    75.99 /   9.04
+   Gemma-2-2B    bos     with token   4.42 (recovery  100%) | without    -1.27 | WikiText-2    65.99 /   9.02
+     mix0.1 - keep, with token: +0.19 [+0.02, +0.37]*
+     mix0.5 - keep, with token: -0.01 [-0.18, +0.17] 
+
+== E32 instruct models: D under three evaluations (start token only / no start token / chat template)
+   Llama-3.2-1B-Instruct, chat prefix 30 tokens
+     mid    start  44.15 | no start  23.56 | chat  20.55 | chrF en-bn 15.4 en-hi 23.0 bn-en 30.2
+     bos    start  23.10 | no start  63.02 | chat   9.44 | chrF en-bn 19.7 en-hi 35.9 bn-en 33.1
+     bos-1  start  11.99 | no start  15.07 | chat  13.00 | chrF en-bn 17.7 en-hi 27.6 bn-en 0.2
+     chat   start  43.09 | no start  64.66 | chat  12.06 | chrF en-bn 17.6 en-hi 30.8 bn-en 17.4
+     best under chat-template evaluation: bos
+     chat - mid   (chat evaluation): -8.49 [-10.46, -6.63]*
+     chat - bos   (chat evaluation): +2.62 [+1.75, +3.66]*
+     chat - bos-1 (chat evaluation): -0.94 [-2.38, +0.41] 
+     keep - delete (start   evaluation): +11.11 [+5.28, +17.50]*
+     keep - delete (nostart evaluation): +47.95 [+36.04, +63.59]*
+     keep - delete (chat    evaluation): -3.56 [-5.20, -2.26]*
+   Qwen2.5-1.5B-Instruct, chat prefix 24 tokens
+     mid    start  10.92 | no start  10.52 | chat   9.25
+     bos    start   7.69 | no start   8.83 | chat   7.55
+     chat   start   8.22 | no start   8.89 | chat   7.33
+     best under chat-template evaluation: chat
+     chat - mid   (chat evaluation): -1.92 [-2.43, -1.48]*
+     chat - bos   (chat evaluation): -0.21 [-0.49, +0.04] 
+     P5 (chat calibration best under chat evaluation): HOLDS

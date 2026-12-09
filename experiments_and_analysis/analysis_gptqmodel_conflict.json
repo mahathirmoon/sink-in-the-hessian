@@ -1,0 +1,254 @@
+{
+ "gptqmodel": {
+  "variants": {
+   "GM1|their-recipe|their-rows|bs8|keep": {
+    "wt2_std": 78.16025289608658,
+    "wt2_bos_each": 10.172430081010068,
+    "D": 12.970980187918034,
+    "bn": 34.40000803148515,
+    "nonlatin": 16.696033711299272,
+    "latin": 8.004242156743045
+   },
+   "GM2|their-recipe|their-rows|bs8|exclude": {
+    "wt2_std": 12.504889542674942,
+    "wt2_bos_each": 12.525541293114832,
+    "D": 41.778475435519965,
+    "bn": 109.13506923270431,
+    "nonlatin": 54.434053015305004,
+    "latin": 24.904371995806578
+   },
+   "GM3|their-recipe|their-rows|bs1|keep": {
+    "wt2_std": 78.16025289608658,
+    "wt2_bos_each": 10.172430081010068,
+    "D": 12.970980187918034,
+    "bn": 34.40000803148515,
+    "nonlatin": 16.696033711299272,
+    "latin": 8.004242156743045
+   },
+   "GM4|their-recipe|their-rows|bs1|exclude": {
+    "wt2_std": 12.504889542674942,
+    "wt2_bos_each": 12.525541293114832,
+    "D": 41.778475435519965,
+    "bn": 109.13506923270431,
+    "nonlatin": 54.434053015305004,
+    "latin": 24.904371995806578
+   },
+   "GM5|their-recipe|our-windows|keep": {
+    "wt2_std": 16.015565609458896,
+    "wt2_bos_each": 10.447686979669164,
+    "D": 15.576503495602115,
+    "bn": 44.450748766624784,
+    "nonlatin": 20.78661667240411,
+    "latin": 8.629685926532789
+   },
+   "GM6|their-recipe|our-windows|exclude": {
+    "wt2_std": 11.567145512790091,
+    "wt2_bos_each": 11.532954298164373,
+    "D": 28.05373849491919,
+    "bn": 75.33557526907009,
+    "nonlatin": 36.05589205688954,
+    "latin": 17.38420041229206
+   },
+   "GM7|e15-config|our-windows|keep": {
+    "wt2_std": 2124.300483899709,
+    "wt2_bos_each": 10.034168553562704,
+    "D": 10.600829406521436,
+    "bn": 26.778703404999106,
+    "nonlatin": 14.046960433130744,
+    "latin": 6.00598803770903
+   },
+   "GM8|e15-config|our-windows|exclude": {
+    "wt2_std": 10.803854630005583,
+    "wt2_bos_each": 10.79534286632594,
+    "D": 18.805671118573372,
+    "bn": 48.827866276784746,
+    "nonlatin": 24.86515743334923,
+    "latin": 10.726356032205564
+   }
+  },
+  "exclude_minus_keep": [
+   {
+    "first": "GM2|their-recipe|their-rows|bs8|exclude",
+    "second": "GM1|their-recipe|their-rows|bs8|keep",
+    "diff": 28.80749524760193,
+    "lo": 18.682889237747812,
+    "hi": 41.79256853305864,
+    "wt2_std_second": 78.16025289608658,
+    "wt2_std_first": 12.504889542674942,
+    "wt2_bos_second": 10.172430081010068,
+    "wt2_bos_first": 12.525541293114832,
+    "bn_diff": 74.73506120121917,
+    "nonlatin_diff": 37.73801930400573,
+    "latin_diff": 16.90012983906353
+   },
+   {
+    "first": "GM4|their-recipe|their-rows|bs1|exclude",
+    "second": "GM3|their-recipe|their-rows|bs1|keep",
+    "diff": 28.80749524760193,
+    "lo": 18.682889237747812,
+    "hi": 41.79256853305864,
+    "wt2_std_second": 78.16025289608658,
+    "wt2_std_first": 12.504889542674942,
+    "wt2_bos_second": 10.172430081010068,
+    "wt2_bos_first": 12.525541293114832,
+    "bn_diff": 74.73506120121917,
+    "nonlatin_diff": 37.73801930400573,
+    "latin_diff": 16.90012983906353
+   },
+   {
+    "first": "GM6|their-recipe|our-windows|exclude",
+    "second": "GM5|their-recipe|our-windows|keep",
+    "diff": 12.477234999317076,
+    "lo": 9.01179178196913,
+    "hi": 16.82617408477033,
+    "wt2_std_second": 16.015565609458896,
+    "wt2_std_first": 11.567145512790091,
+    "wt2_bos_second": 10.447686979669164,
+    "wt2_bos_first": 11.532954298164373,
+    "bn_diff": 30.884826502445307,
+    "nonlatin_diff": 15.269275384485429,
+    "latin_diff": 8.754514485759271
+   },
+   {
+    "first": "GM8|e15-config|our-windows|exclude",
+    "second": "GM7|e15-config|our-windows|keep",
+    "diff": 8.204841712051936,
+    "lo": 5.576017757073216,
+    "hi": 11.531105850036877,
+    "wt2_std_second": 2124.300483899709,
+    "wt2_std_first": 10.803854630005583,
+    "wt2_bos_second": 10.034168553562704,
+    "wt2_bos_first": 10.79534286632594,
+    "bn_diff": 22.04916287178564,
+    "nonlatin_diff": 10.818197000218484,
+    "latin_diff": 4.7203679944965335
+   }
+  ]
+ },
+ "textbook": {
+  "variants": {
+   "rtn|sym": {
+    "wt2_std": 11.749988071391247,
+    "wt2_bos_each": 11.91094769580187,
+    "D": 21.814560860705267,
+    "bn": 54.794296661547115,
+    "nonlatin": 28.363532836752494,
+    "latin": 13.082598225975639
+   },
+   "rtn|asym": {
+    "wt2_std": 11.198064644991852,
+    "wt2_bos_each": 11.347973577565098,
+    "D": 17.889392097584683,
+    "bn": 47.7163227481499,
+    "nonlatin": 23.586760101878625,
+    "latin": 10.292901425192763
+   },
+   "T1|their-rows|bos-kept|sym-act|d0.01": {
+    "wt2_std": 274.77176359898397,
+    "wt2_bos_each": 10.164188481209198,
+    "D": 15.165253473367768,
+    "bn": 40.05286585734553,
+    "nonlatin": 19.765336522209765,
+    "latin": 9.031809408245103
+   },
+   "T2|their-rows|bos-row-deleted|sym-act|d0.01": {
+    "wt2_std": 15.368414596832569,
+    "wt2_bos_each": 15.21576593111879,
+    "D": 60.83813729547083,
+    "bn": 127.92276740746091,
+    "nonlatin": 74.71029618677638,
+    "latin": 42.34192544039678
+   },
+   "T3|their-rows|no-bos|sym-act|d0.01": {
+    "wt2_std": 11.396829864379317,
+    "wt2_bos_each": 32.05144020082443,
+    "D": 59.015498991560946,
+    "bn": 123.68467693509344,
+    "nonlatin": 74.18124620070631,
+    "latin": 38.79450271270044
+   },
+   "T4|anchor|our-windows|start|asym|d0.01": {
+    "wt2_std": 2668.531256095129,
+    "wt2_bos_each": 10.114525363049431,
+    "D": 10.55938970716648,
+    "bn": 26.006773607167453,
+    "nonlatin": 13.998209275137,
+    "latin": 5.974296949872458
+   },
+   "T5|anchor|our-windows|start|sym-act|d0.01": {
+    "wt2_std": 17.81325462342793,
+    "wt2_bos_each": 10.15393619810215,
+    "D": 13.73390707266093,
+    "bn": 37.17570834157789,
+    "nonlatin": 18.365174939154258,
+    "latin": 7.558883250669829
+   },
+   "T6|anchor|our-windows|start-row-deleted|sym-act|d0.01": {
+    "wt2_std": 15.614190349430714,
+    "wt2_bos_each": 15.386785706459337,
+    "D": 67.29240981260914,
+    "bn": 146.56636817385004,
+    "nonlatin": 84.90997299130608,
+    "latin": 43.802325574346554
+   }
+  },
+  "contrasts": [
+   {
+    "first": "T2|their-rows|bos-row-deleted|sym-act|d0.01",
+    "second": "T1|their-rows|bos-kept|sym-act|d0.01",
+    "diff": 45.67288382210306,
+    "lo": 34.83531499433192,
+    "hi": 58.98269641635351,
+    "wt2_std_second": 274.77176359898397,
+    "wt2_std_first": 15.368414596832569,
+    "wt2_bos_second": 10.164188481209198,
+    "wt2_bos_first": 15.21576593111879,
+    "bn_diff": 87.86990155011537,
+    "nonlatin_diff": 54.94495966456661,
+    "latin_diff": 33.310116032151676
+   },
+   {
+    "first": "T3|their-rows|no-bos|sym-act|d0.01",
+    "second": "T1|their-rows|bos-kept|sym-act|d0.01",
+    "diff": 43.85024551819318,
+    "lo": 36.01393819284274,
+    "hi": 51.67720965234623,
+    "wt2_std_second": 274.77176359898397,
+    "wt2_std_first": 11.396829864379317,
+    "wt2_bos_second": 10.164188481209198,
+    "wt2_bos_first": 32.05144020082443,
+    "bn_diff": 83.6318110777479,
+    "nonlatin_diff": 54.41590967849655,
+    "latin_diff": 29.76269330445534
+   },
+   {
+    "first": "T6|anchor|our-windows|start-row-deleted|sym-act|d0.01",
+    "second": "T5|anchor|our-windows|start|sym-act|d0.01",
+    "diff": 53.55850273994821,
+    "lo": 39.4635515092611,
+    "hi": 70.67477565061346,
+    "wt2_std_second": 17.81325462342793,
+    "wt2_std_first": 15.614190349430714,
+    "wt2_bos_second": 10.15393619810215,
+    "wt2_bos_first": 15.386785706459337,
+    "bn_diff": 109.39065983227215,
+    "nonlatin_diff": 66.54479805215182,
+    "latin_diff": 36.243442323676724
+   }
+  ],
+  "anchors": {
+   "T4|anchor|our-windows|start|asym|d0.01": [
+    10.55938970716648,
+    10.78
+   ],
+   "T5|anchor|our-windows|start|sym-act|d0.01": [
+    13.73390707266093,
+    13.69
+   ],
+   "T6|anchor|our-windows|start-row-deleted|sym-act|d0.01": [
+    67.29240981260914,
+    61.96
+   ]
+  }
+ }
+}

@@ -1,0 +1,1 @@
+NOTE 25 Nov: base and RTN are bit-identical to the main grid (E01d), but the asym start-token GPTQ anchor is NOT (mean D 4.55 here vs 4.63 main grid). Likely cause: different GPTQ job batching (1 asym job here vs 4 in the main grid, fp16 model) -> different cuBLAS kernels. Treat comparisons inside this run as valid; do not mix its numbers with the main grid without noting this.

@@ -1,0 +1,88 @@
+
+== Mistral-7B | 300 questions x 21 languages | base answers agree 100.0% (acc 0.427 vs 0.427)
+  EN no start .01  all 21 0.393  Bangla 0.290  non-Latin 0.356  Latin 0.443
+  EN no start .1   all 21 0.389  Bangla 0.263  non-Latin 0.354  Latin 0.436
+  EN start .1      all 21 0.386  Bangla 0.277  non-Latin 0.357  Latin 0.425
+  RTN              all 21 0.385  Bangla 0.267  non-Latin 0.350  Latin 0.430
+  base             all 21 0.427  Bangla 0.283  non-Latin 0.387  Latin 0.480
+  start token alone (start .1 - no start .1)
+     all 21       -0.3 [ -1.9,  +1.4] p=0.7504
+     Bangla       +1.3 [ -2.3,  +5.0] p=0.5410
+     non-Latin    +0.3 [ -1.6,  +2.2] p=0.7480
+     Latin        -1.1 [ -3.0,  +0.9] p=0.2950
+  damping alone (no start .1 - no start .01)
+     all 21       -0.4 [ -1.6,  +0.8] p=0.4822
+     Bangla       -2.7 [ -7.0,  +2.0] p=0.2784
+     non-Latin    -0.3 [ -1.8,  +1.3] p=0.7460
+     Latin        -0.7 [ -2.2,  +0.9] p=0.3936
+  old mixed (start .1 - no start .01)
+     all 21       -0.7 [ -2.8,  +1.5] p=0.5402
+     Bangla       -1.3 [ -6.3,  +3.7] p=0.6648
+     non-Latin    +0.1 [ -2.4,  +2.5] p=0.9644
+     Latin        -1.7 [ -4.1,  +0.7] p=0.1576
+
+== Llama-3.2-3B | 300 questions x 21 languages | base answers agree 100.0% (acc 0.507 vs 0.507)
+  EN no start .01  all 21 0.410  Bangla 0.293  non-Latin 0.384  Latin 0.443
+  EN no start .1   all 21 0.413  Bangla 0.287  non-Latin 0.394  Latin 0.440
+  EN start .1      all 21 0.469  Bangla 0.377  non-Latin 0.452  Latin 0.492
+  RTN              all 21 0.449  Bangla 0.363  non-Latin 0.437  Latin 0.465
+  base             all 21 0.507  Bangla 0.423  non-Latin 0.496  Latin 0.522
+  start token alone (start .1 - no start .1)
+     all 21       +5.6 [ +3.8,  +7.3] p=0.0000 *
+     Bangla       +9.0 [ +4.0, +14.0] p=0.0004 *
+     non-Latin    +5.8 [ +3.6,  +8.1] p=0.0000 *
+     Latin        +5.3 [ +3.1,  +7.3] p=0.0000 *
+  damping alone (no start .1 - no start .01)
+     all 21       +0.4 [ -1.2,  +2.0] p=0.6264
+     Bangla       -0.7 [ -5.3,  +4.0] p=0.8346
+     non-Latin    +0.9 [ -0.9,  +2.9] p=0.3258
+     Latin        -0.4 [ -2.3,  +1.6] p=0.7256
+  old mixed (start .1 - no start .01)
+     all 21       +6.0 [ +3.7,  +8.2] p=0.0000 *
+     Bangla       +8.3 [ +2.7, +14.0] p=0.0062 *
+     non-Latin    +6.8 [ +4.1,  +9.5] p=0.0000 *
+     Latin        +4.9 [ +2.4,  +7.3] p=0.0002 *
+
+== Qwen3-4B | 300 questions x 21 languages | base answers agree 100.0% (acc 0.730 vs 0.730)
+  EN no start .01  all 21 0.700  Bangla 0.617  non-Latin 0.699  Latin 0.702
+  EN no start .1   all 21 0.687  Bangla 0.617  non-Latin 0.684  Latin 0.689
+  EN start .1      all 21 0.692  Bangla 0.647  non-Latin 0.696  Latin 0.687
+  RTN              all 21 0.663  Bangla 0.610  non-Latin 0.661  Latin 0.666
+  base             all 21 0.730  Bangla 0.697  non-Latin 0.735  Latin 0.725
+  start token alone (start .1 - no start .1)
+     all 21       +0.6 [ -0.6,  +1.7] p=0.3474
+     Bangla       +3.0 [ -1.3,  +7.3] p=0.1942
+     non-Latin    +1.2 [ -0.1,  +2.6] p=0.0836
+     Latin        -0.3 [ -1.8,  +1.2] p=0.7310
+  damping alone (no start .1 - no start .01)
+     all 21       -1.4 [ -2.8,  -0.1] p=0.0364 *
+     Bangla       +0.0 [ -5.0,  +5.0] p=1.0000
+     non-Latin    -1.5 [ -3.0,  -0.0] p=0.0476 *
+     Latin        -1.3 [ -3.0,  +0.4] p=0.1316
+  old mixed (start .1 - no start .01)
+     all 21       -0.8 [ -1.8,  +0.1] p=0.0918
+     Bangla       +3.0 [ -1.0,  +7.0] p=0.1576
+     non-Latin    -0.3 [ -1.5,  +0.9] p=0.6172
+     Latin        -1.6 [ -2.9,  -0.2] p=0.0238 *
+
+== Llama-3.1-8B | 300 questions x 21 languages | base answers agree 100.0% (acc 0.608 vs 0.608)
+  EN no start .01  all 21 0.504  Bangla 0.373  non-Latin 0.477  Latin 0.539
+  EN no start .1   all 21 0.517  Bangla 0.403  non-Latin 0.495  Latin 0.546
+  EN start .1      all 21 0.568  Bangla 0.473  non-Latin 0.553  Latin 0.589
+  RTN              all 21 0.560  Bangla 0.430  non-Latin 0.542  Latin 0.584
+  base             all 21 0.608  Bangla 0.480  non-Latin 0.593  Latin 0.629
+  start token alone (start .1 - no start .1)
+     all 21       +5.1 [ +3.5,  +6.7] p=0.0000 *
+     Bangla       +7.0 [ +1.7, +12.7] p=0.0140 *
+     non-Latin    +5.8 [ +4.0,  +7.6] p=0.0000 *
+     Latin        +4.3 [ +2.3,  +6.4] p=0.0000 *
+  damping alone (no start .1 - no start .01)
+     all 21       +1.3 [ -0.0,  +2.7] p=0.0582
+     Bangla       +3.0 [ -1.3,  +7.7] p=0.2254
+     non-Latin    +1.8 [ +0.1,  +3.4] p=0.0334 *
+     Latin        +0.7 [ -1.1,  +2.6] p=0.4370
+  old mixed (start .1 - no start .01)
+     all 21       +6.4 [ +4.9,  +8.0] p=0.0000 *
+     Bangla      +10.0 [ +4.7, +15.3] p=0.0000 *
+     non-Latin    +7.5 [ +5.6,  +9.4] p=0.0000 *
+     Latin        +5.0 [ +3.3,  +6.8] p=0.0000 *

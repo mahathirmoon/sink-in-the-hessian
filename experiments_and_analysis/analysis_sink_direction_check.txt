@@ -1,0 +1,40 @@
+E29 sink-direction check, base Llama-3.2-1B, file 10_Rev7_Dec\E29_Sink_direction_check_Llama-3.2-1B\results_Llama-3.2-1B-x11mech.json
+first tokens of standard windows 1..32: [2532, 315, 510, 279, 17212, 12899, 13, 71860]
+
+Mean relative error over 112 linears (s = start token, s' = first tokens of standard windows, body)
+variant                       s       s'     body |  wt2 std  wt2 S/w   FLORES   Bangla
+rtn|asym                 0.1015   0.0987   0.0801 |
+rtn|sym                  0.1157   0.1124   0.0901 |
+A1|omit|asym             0.0772   0.0627   0.0589 |    13.73    11.65    21.12    52.60
+A2|keep|asym             0.0646   0.0771   0.0572 |  2668.53    10.11    10.56    26.01
+A3|delete|asym           0.1605   0.1508   0.0582 |    10.75    10.76    18.29    49.73
+A4|omit|sym-act          0.0760   0.0575   0.0623 |    10.56    10.79    23.05    65.69
+A5|keep|sym-act          0.0565   0.0770   0.0608 |    17.81    10.15    13.73    37.18
+A6|delete|sym-act        0.2053   0.1946   0.0664 |    15.61    15.39    67.29   146.57
+base: wt2 std 9.29, wt2 S/w 9.36
+
+Geometry of s' at the input of down_proj / q_proj (unquantized model), mean over layers:
+  mlp.down_proj    |s|/median body 23.9   |s'|/median body 40.73   cos(s', s) 0.746
+  self_attn.q_proj |s|/median body 0.3   |s'|/median body 0.35   cos(s', s) 0.855
+
+Frozen predictions (ratio of mean errors, 95% CI over layers, share of linears where first > second):
+  [asym]
+   P1 s'  keep/omit   1.230 [1.081, 1.402], keep larger in 86% of linears -> HOLDS
+   P2 s   keep/omit   0.836 [0.699, 0.949]; keep/delete 0.402 [0.385, 0.421] -> HOLDS
+   P3 body keep/omit  0.971 [0.949, 0.984] -> HOLDS
+   (no prediction) s' delete/omit 2.406 [2.233, 2.547]
+  [sym-act]
+   P1 s'  keep/omit   1.338 [1.113, 1.606], keep larger in 85% of linears -> HOLDS
+   P2 s   keep/omit   0.743 [0.586, 0.887]; keep/delete 0.275 [0.259, 0.291] -> HOLDS
+   P3 body keep/omit  0.976 [0.949, 0.992] -> HOLDS
+   (no prediction) s' delete/omit 3.384 [3.024, 3.699]
+
+Exploratory: per-layer excess s' error (keep minus omit, summed over the 7 linears) and how close s' is to s
+  cos(s', s) at q_proj input:    -0.10  0.25  0.99  0.99  0.99  0.98  0.99  0.98  0.98  0.98  0.97  0.97  0.96  0.96  0.95  0.85
+  cos(s', s) at down_proj input:  0.15  1.00  0.99  0.99  0.99  0.99  0.99  0.99  0.99  0.99  0.98  0.98  0.98 -0.27 -0.14  0.34
+  [asym] excess per layer: 0.352 0.342 0.023 -0.003 0.011 0.010 0.018 0.006 0.005 0.004 -0.003 0.035 0.029 0.156 0.148 0.482
+        layers with cos < 0.9 (0,1,13,14,15) carry 92% of the excess
+        layer-0 MLP output projection, s' error: keep 0.235 | omit 0.050 | delete 0.104 | RTN 0.077
+  [sym-act] excess per layer: 0.695 0.416 -0.041 -0.024 -0.003 0.023 0.022 0.021 0.024 0.037 0.055 0.047 0.059 0.136 0.179 0.534
+        layers with cos < 0.9 (0,1,13,14,15) carry 90% of the excess
+        layer-0 MLP output projection, s' error: keep 0.562 | omit 0.049 | delete 0.121 | RTN 0.094

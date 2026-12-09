@@ -1,0 +1,466 @@
+20:59:18 device cuda Tesla T4 torch 2.11.0+cu130 transformers 5.20.2
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 34328.89 examples/s]
+20:59:27 data en articles 259 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 42725.39 examples/s]
+20:59:31 data ru articles 51 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 46869.55 examples/s]
+20:59:34 data hi articles 52 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 42530.91 examples/s]
+20:59:37 data bn articles 51 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 140507.47 examples/s]
+20:59:40 data sw articles 61 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 98344.98 examples/s]
+20:59:43 data zh articles 13 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 137879.82 examples/s]
+20:59:45 data es articles 15 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 132577.30 examples/s]
+20:59:48 data fr articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 137990.70 examples/s]
+20:59:50 data de articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 61607.46 examples/s]
+20:59:53 data ja articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 53430.62 examples/s]
+20:59:56 data ar articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 98792.82 examples/s]
+20:59:58 data ko articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 130208.46 examples/s]
+21:00:01 data tr articles 15 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 108983.85 examples/s]
+21:00:04 data vi articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 48708.05 examples/s]
+21:00:07 data th articles 15 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 143662.41 examples/s]
+21:00:10 data id articles 15 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 51854.80 examples/s]
+21:00:12 data fa articles 16 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 42360.53 examples/s]
+21:00:15 data ur articles 17 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 35560.69 examples/s]
+21:00:18 data ta articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 42186.31 examples/s]
+21:00:20 data te articles 13 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 108140.88 examples/s]
+21:00:22 data yo articles 14 passages 488 questions 900
+21:00:22 data done 84 s; common questions 900
+
+Generating test split:   0%|          | 0/4358 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 4358/4358 [00:00<00:00, 579120.39 examples/s]
+
+Generating train split:   0%|          | 0/36718 [00:00<?, ? examples/s]
+Generating train split: 100%|██████████| 36718/36718 [00:00<00:00, 777739.67 examples/s]
+
+Generating validation split:   0%|          | 0/3760 [00:00<?, ? examples/s]
+Generating validation split: 100%|██████████| 3760/3760 [00:00<00:00, 623589.68 examples/s]
+21:00:25 Llama-3.2-1B-x2s start token 128000 <|begin_of_text|>
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (289076 > 131072). Running this sequence through the model will result in indexing errors
+21:00:33 Llama-3.2-1B-x2s WikiText-2 windows 141 | FLORES tokens per passage (mean, max): {'en': (104, 278), 'ru': (167, 456), 'hi': (256, 706), 'bn': (595, 1534), 'sw': (198, 537), 'zh': (139, 361), 'es': (163, 443), 'fr': (170, 453), 'de': (170, 458), 'ja': (161, 411), 'ar': (179, 481), 'ko': (159, 415), 'tr': (149, 406), 'vi': (148, 352), 'th': (233, 604), 'id': (165, 424), 'fa': (162, 420), 'ur': (328, 851), 'ta': (805, 2120), 'te': (875, 2259), 'yo': (288, 643)}
+21:00:33 Llama-3.2-1B-x2s jobs [('gptq|EN|0.01|mid|d0', 160, 0.0099), ('sgpt|EN|0.01|mid|d0', 160, 0.0099), ('sgpt|EN|0.01|bos|d0', 160, 0.0099), ('sgpt|BAL21|0.01|mid|d0', 168, 0.0099), ('sgpt|BAL21|0.01|bos|d0', 168, 0.0099)]
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+21:01:38 Llama-3.2-1B-x2s amp check: max relative gap 3.107881730200445e-05 use amp: True
+21:03:12 Llama-3.2-1B-x2s baseline BPB {'en': 0.8229, 'ru': 0.5706, 'hi': 0.5447, 'bn': 0.6421, 'sw': 1.7485, 'zh': 1.2504, 'es': 0.9278, 'fr': 0.847, 'de': 0.9288, 'ja': 0.9478, 'ar': 0.8971, 'ko': 1.1267, 'tr': 1.1378, 'vi': 0.8457, 'th': 0.5164, 'id': 1.052, 'fa': 0.8109, 'ur': 0.9808, 'ta': 0.568, 'te': 0.6891, 'yo': 2.1894} sec 94.1
+21:04:47 Llama-3.2-1B-x2s original weights stored as torch.bfloat16
+21:05:32 Llama-3.2-1B-x2s smoke SparseGPT per-matrix sparsity layer 0 job 1 site down down=0.5000
+time 2.75
+error 0.0033638153690844774
+21:05:35 Llama-3.2-1B-x2s smoke SparseGPT reference check layer 0 site down mask disagreement 0.0009279847145080566 relative difference 0.023881692439317703 loss ratio ours/reference 0.9999357079986952
+21:05:35 Llama-3.2-1B-x2s smoke SparseGPT per-matrix sparsity layer 0 job 2 site down down=0.5000
+21:05:35 Llama-3.2-1B-x2s smoke SparseGPT per-matrix sparsity layer 0 job 3 site down down=0.5000
+21:05:35 Llama-3.2-1B-x2s smoke SparseGPT per-matrix sparsity layer 0 job 4 site down down=0.5000
+21:05:37 Llama-3.2-1B-x2s smoke SparseGPT per-matrix sparsity layer 0 job 1 site mlp gate=0.5000 up=0.5000
+time 0.53
+error 0.0606742724776268
+time 0.50
+error 0.048995424062013626
+21:05:39 Llama-3.2-1B-x2s smoke SparseGPT reference check layer 0 site mlp mask disagreement 1.239776611328125e-05 relative difference 0.0025260590482503176 loss ratio ours/reference 1.0000013213730068
+21:05:39 Llama-3.2-1B-x2s smoke SparseGPT per-matrix sparsity layer 0 job 2 site mlp gate=0.5000 up=0.5000
+21:05:39 Llama-3.2-1B-x2s smoke SparseGPT per-matrix sparsity layer 0 job 3 site mlp gate=0.5000 up=0.5000
+21:05:39 Llama-3.2-1B-x2s smoke SparseGPT per-matrix sparsity layer 0 job 4 site mlp gate=0.5000 up=0.5000
+21:05:40 Llama-3.2-1B-x2s smoke SparseGPT per-matrix sparsity layer 0 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+time 0.53
+error 0.014824983663856983
+time 0.52
+error 0.006109800189733505
+time 0.50
+error 0.00026177498511970043
+21:05:41 Llama-3.2-1B-x2s smoke SparseGPT reference check layer 0 site attn mask disagreement 4.514058673521504e-05 relative difference 0.004413357470184565 loss ratio ours/reference 1.0000131947083644
+21:05:41 Llama-3.2-1B-x2s smoke SparseGPT per-matrix sparsity layer 0 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:05:41 Llama-3.2-1B-x2s smoke SparseGPT per-matrix sparsity layer 0 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:05:41 Llama-3.2-1B-x2s smoke SparseGPT per-matrix sparsity layer 0 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:05:42 Llama-3.2-1B-x2s smoke SparseGPT per-matrix sparsity layer 0 job 1 site o o=0.5000
+time 0.51
+error 0.0018976773135364056
+21:05:42 Llama-3.2-1B-x2s smoke SparseGPT reference check layer 0 site o mask disagreement 5.2928924560546875e-05 relative difference 0.005732585676014423 loss ratio ours/reference 0.9998913402210658
+21:05:42 Llama-3.2-1B-x2s smoke SparseGPT per-matrix sparsity layer 0 job 2 site o o=0.5000
+21:05:42 Llama-3.2-1B-x2s smoke SparseGPT per-matrix sparsity layer 0 job 3 site o o=0.5000
+21:05:42 Llama-3.2-1B-x2s smoke SparseGPT per-matrix sparsity layer 0 job 4 site o o=0.5000
+21:05:49 Llama-3.2-1B-x2s smoke layer 0 {'pass1': 22.2, 'chol': 5.0, 'gptq': 14.7, 'pass2': 6.9} elapsed 410 gpu peak GB 8.91 | RAM used GB 9.1 of 31.3 | /tmp used GB 5645.0
+21:06:20 Llama-3.2-1B-x2s smoke SparseGPT per-matrix sparsity layer 1 job 1 site down down=0.5000
+time 2.61
+error 0.00022900686599314213
+21:06:23 Llama-3.2-1B-x2s smoke SparseGPT reference check layer 1 site down mask disagreement 4.172325134277344e-07 relative difference 0.0004364060005173087 loss ratio ours/reference 1.0000000858383098
+21:06:23 Llama-3.2-1B-x2s smoke SparseGPT per-matrix sparsity layer 1 job 2 site down down=0.5000
+21:06:23 Llama-3.2-1B-x2s smoke SparseGPT per-matrix sparsity layer 1 job 3 site down down=0.5000
+21:06:23 Llama-3.2-1B-x2s smoke SparseGPT per-matrix sparsity layer 1 job 4 site down down=0.5000
+21:06:25 Llama-3.2-1B-x2s smoke SparseGPT per-matrix sparsity layer 1 job 1 site mlp gate=0.5000 up=0.5000
+time 0.55
+error 0.06522390991449356
+time 0.52
+error 0.04882184788584709
+21:06:26 Llama-3.2-1B-x2s smoke SparseGPT reference check layer 1 site mlp mask disagreement 2.8848648071289062e-05 relative difference 0.004095542710274458 loss ratio ours/reference 0.999999264985296
+21:06:26 Llama-3.2-1B-x2s smoke SparseGPT per-matrix sparsity layer 1 job 2 site mlp gate=0.5000 up=0.5000
+21:06:26 Llama-3.2-1B-x2s smoke SparseGPT per-matrix sparsity layer 1 job 3 site mlp gate=0.5000 up=0.5000
+21:06:26 Llama-3.2-1B-x2s smoke SparseGPT per-matrix sparsity layer 1 job 4 site mlp gate=0.5000 up=0.5000
+21:06:27 Llama-3.2-1B-x2s smoke SparseGPT per-matrix sparsity layer 1 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+time 0.51
+error 0.010644444264471531
+time 0.51
+error 0.00597689114511013
+time 0.51
+error 0.00038924498949199915
+21:06:29 Llama-3.2-1B-x2s smoke SparseGPT reference check layer 1 site attn mask disagreement 0.00014257431030273438 relative difference 0.006261091213673353 loss ratio ours/reference 1.000009221976431
+21:06:29 Llama-3.2-1B-x2s smoke SparseGPT per-matrix sparsity layer 1 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:06:29 Llama-3.2-1B-x2s smoke SparseGPT per-matrix sparsity layer 1 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:06:29 Llama-3.2-1B-x2s smoke SparseGPT per-matrix sparsity layer 1 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:06:29 Llama-3.2-1B-x2s smoke SparseGPT per-matrix sparsity layer 1 job 1 site o o=0.5000
+time 0.52
+error 0.002987985033541918
+21:06:30 Llama-3.2-1B-x2s smoke SparseGPT reference check layer 1 site o mask disagreement 6.4849853515625e-05 relative difference 0.006558003835380077 loss ratio ours/reference 0.999968182863688
+21:06:30 Llama-3.2-1B-x2s smoke SparseGPT per-matrix sparsity layer 1 job 2 site o o=0.5000
+21:06:30 Llama-3.2-1B-x2s smoke SparseGPT per-matrix sparsity layer 1 job 3 site o o=0.5000
+21:06:30 Llama-3.2-1B-x2s smoke SparseGPT per-matrix sparsity layer 1 job 4 site o o=0.5000
+21:06:36 Llama-3.2-1B-x2s smoke layer 1 {'pass1': 43.9, 'chol': 9.9, 'gptq': 28.4, 'pass2': 13.8} elapsed 458 gpu peak GB 8.91 | RAM used GB 9.1 of 31.3 | /tmp used GB 5645.3
+21:07:00 Llama-3.2-1B-x2s smoke gptq|EN|0.01|mid|d0 en=  1.05 ru=  5.69 hi= 12.52 bn= 34.88 sw=  9.94 | worst=34.88 mean=11.50 (21 langs) | no-start-token mean 20.71 | WikiText-2 ppl no-start 23.72 start 10.38 (base 9.89 9.82) | 15s
+21:07:15 Llama-3.2-1B-x2s smoke sgpt|EN|0.01|mid|d0 en=  1.54 ru= 10.56 hi= 25.24 bn= 75.49 sw=  8.46 | worst=79.74 mean=22.78 (21 langs) | no-start-token mean 23.58 | WikiText-2 ppl no-start 10.59 start 10.41 (base 9.89 9.82) | 30s
+21:07:30 Llama-3.2-1B-x2s smoke sgpt|EN|0.01|bos|d0 en=  1.31 ru= 10.47 hi= 25.85 bn= 77.59 sw=  9.29 | worst=81.09 mean=23.13 (21 langs) | no-start-token mean 33.18 | WikiText-2 ppl no-start 10.61 start 10.38 (base 9.89 9.82) | 45s
+21:07:45 Llama-3.2-1B-x2s smoke sgpt|BAL21|0.01|mid|d0 en=  2.06 ru=  5.35 hi= 11.57 bn= 22.25 sw=  4.67 | worst=22.27 mean=8.97 (21 langs) | no-start-token mean 8.20 | WikiText-2 ppl no-start 10.57 start 10.40 (base 9.89 9.82) | 60s
+21:08:00 Llama-3.2-1B-x2s smoke sgpt|BAL21|0.01|bos|d0 en=  1.62 ru=  5.25 hi= 10.62 bn= 17.60 sw=  4.25 | worst=18.87 mean=8.03 (21 langs) | no-start-token mean 15.72 | WikiText-2 ppl no-start 10.62 start 10.39 (base 9.89 9.82) | 75s
+21:08:01 Llama-3.2-1B-x2s SMOKE OK 192.1 s
+21:08:01 Llama-3.2-1B-x2s disk for compressed weights: need about 4.7 GB, free 2512.1 GB
+21:08:36 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 0 job 1 site down down=0.5000
+21:08:36 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 0 job 2 site down down=0.5000
+21:08:36 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 0 job 3 site down down=0.5000
+21:08:36 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 0 job 4 site down down=0.5000
+21:08:38 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 0 job 1 site mlp gate=0.5000 up=0.5000
+21:08:38 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 0 job 2 site mlp gate=0.5000 up=0.5000
+21:08:38 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 0 job 3 site mlp gate=0.5000 up=0.5000
+21:08:38 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 0 job 4 site mlp gate=0.5000 up=0.5000
+21:08:39 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 0 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:08:39 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 0 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:08:39 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 0 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:08:39 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 0 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:08:39 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 0 job 1 site o o=0.5000
+21:08:39 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 0 job 2 site o o=0.5000
+21:08:39 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 0 job 3 site o o=0.5000
+21:08:39 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 0 job 4 site o o=0.5000
+21:08:46 Llama-3.2-1B-x2s full layer 0 {'pass1': 22.0, 'chol': 5.0, 'gptq': 7.3, 'pass2': 6.9} elapsed 588 gpu peak GB 8.91 | RAM used GB 9.6 of 31.3 | /tmp used GB 5645.0
+21:09:16 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 1 job 1 site down down=0.5000
+21:09:16 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 1 job 2 site down down=0.5000
+21:09:16 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 1 job 3 site down down=0.5000
+21:09:16 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 1 job 4 site down down=0.5000
+21:09:18 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 1 job 1 site mlp gate=0.5000 up=0.5000
+21:09:18 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 1 job 2 site mlp gate=0.5000 up=0.5000
+21:09:18 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 1 job 3 site mlp gate=0.5000 up=0.5000
+21:09:18 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 1 job 4 site mlp gate=0.5000 up=0.5000
+21:09:19 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 1 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:09:19 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 1 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:09:19 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 1 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:09:19 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 1 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:09:19 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 1 job 1 site o o=0.5000
+21:09:19 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 1 job 2 site o o=0.5000
+21:09:19 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 1 job 3 site o o=0.5000
+21:09:19 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 1 job 4 site o o=0.5000
+21:09:26 Llama-3.2-1B-x2s full layer 1 {'pass1': 42.9, 'chol': 9.6, 'gptq': 14.7, 'pass2': 13.8} elapsed 628 gpu peak GB 8.91 | RAM used GB 9.6 of 31.3 | /tmp used GB 5645.3
+21:09:57 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 2 job 1 site down down=0.5000
+21:09:57 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 2 job 2 site down down=0.5000
+21:09:57 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 2 job 3 site down down=0.5000
+21:09:57 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 2 job 4 site down down=0.5000
+21:09:59 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 2 job 1 site mlp gate=0.5000 up=0.5000
+21:09:59 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 2 job 2 site mlp gate=0.5000 up=0.5000
+21:09:59 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 2 job 3 site mlp gate=0.5000 up=0.5000
+21:09:59 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 2 job 4 site mlp gate=0.5000 up=0.5000
+21:10:00 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 2 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:10:00 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 2 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:10:00 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 2 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:10:00 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 2 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:10:00 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 2 job 1 site o o=0.5000
+21:10:00 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 2 job 2 site o o=0.5000
+21:10:00 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 2 job 3 site o o=0.5000
+21:10:00 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 2 job 4 site o o=0.5000
+21:10:07 Llama-3.2-1B-x2s full layer 2 {'pass1': 64.8, 'chol': 14.5, 'gptq': 22.0, 'pass2': 20.8} elapsed 669 gpu peak GB 8.91 | RAM used GB 9.7 of 31.3 | /tmp used GB 5645.6
+21:10:37 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 3 job 1 site down down=0.5000
+21:10:37 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 3 job 2 site down down=0.5000
+21:10:37 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 3 job 3 site down down=0.5000
+21:10:37 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 3 job 4 site down down=0.5000
+21:10:39 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 3 job 1 site mlp gate=0.5000 up=0.5000
+21:10:39 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 3 job 2 site mlp gate=0.5000 up=0.5000
+21:10:39 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 3 job 3 site mlp gate=0.5000 up=0.5000
+21:10:39 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 3 job 4 site mlp gate=0.5000 up=0.5000
+21:10:40 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 3 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:10:40 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 3 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:10:40 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 3 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:10:40 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 3 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:10:41 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 3 job 1 site o o=0.5000
+21:10:41 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 3 job 2 site o o=0.5000
+21:10:41 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 3 job 3 site o o=0.5000
+21:10:41 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 3 job 4 site o o=0.5000
+21:10:48 Llama-3.2-1B-x2s full layer 3 {'pass1': 85.9, 'chol': 19.3, 'gptq': 29.2, 'pass2': 27.7} elapsed 709 gpu peak GB 8.91 | RAM used GB 9.7 of 31.3 | /tmp used GB 5645.9
+21:11:18 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 4 job 1 site down down=0.5000
+21:11:18 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 4 job 2 site down down=0.5000
+21:11:18 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 4 job 3 site down down=0.5000
+21:11:18 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 4 job 4 site down down=0.5000
+21:11:20 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 4 job 1 site mlp gate=0.5000 up=0.5000
+21:11:20 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 4 job 2 site mlp gate=0.5000 up=0.5000
+21:11:20 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 4 job 3 site mlp gate=0.5000 up=0.5000
+21:11:20 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 4 job 4 site mlp gate=0.5000 up=0.5000
+21:11:21 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 4 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:11:21 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 4 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:11:21 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 4 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:11:21 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 4 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:11:21 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 4 job 1 site o o=0.5000
+21:11:21 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 4 job 2 site o o=0.5000
+21:11:21 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 4 job 3 site o o=0.5000
+21:11:21 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 4 job 4 site o o=0.5000
+21:11:28 Llama-3.2-1B-x2s full layer 4 {'pass1': 107.5, 'chol': 24.2, 'gptq': 36.5, 'pass2': 34.6} elapsed 750 gpu peak GB 8.91 | RAM used GB 9.7 of 31.3 | /tmp used GB 5646.2
+21:11:59 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 5 job 1 site down down=0.5000
+21:11:59 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 5 job 2 site down down=0.5000
+21:11:59 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 5 job 3 site down down=0.5000
+21:11:59 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 5 job 4 site down down=0.5000
+21:12:00 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 5 job 1 site mlp gate=0.5000 up=0.5000
+21:12:01 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 5 job 2 site mlp gate=0.5000 up=0.5000
+21:12:01 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 5 job 3 site mlp gate=0.5000 up=0.5000
+21:12:01 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 5 job 4 site mlp gate=0.5000 up=0.5000
+21:12:02 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 5 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:12:02 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 5 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:12:02 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 5 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:12:02 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 5 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:12:02 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 5 job 1 site o o=0.5000
+21:12:02 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 5 job 2 site o o=0.5000
+21:12:02 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 5 job 3 site o o=0.5000
+21:12:02 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 5 job 4 site o o=0.5000
+21:12:09 Llama-3.2-1B-x2s full layer 5 {'pass1': 129.0, 'chol': 29.0, 'gptq': 43.9, 'pass2': 41.5} elapsed 790 gpu peak GB 8.91 | RAM used GB 9.6 of 31.3 | /tmp used GB 5646.4
+21:12:39 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 6 job 1 site down down=0.5000
+21:12:39 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 6 job 2 site down down=0.5000
+21:12:39 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 6 job 3 site down down=0.5000
+21:12:39 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 6 job 4 site down down=0.5000
+21:12:41 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 6 job 1 site mlp gate=0.5000 up=0.5000
+21:12:41 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 6 job 2 site mlp gate=0.5000 up=0.5000
+21:12:41 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 6 job 3 site mlp gate=0.5000 up=0.5000
+21:12:41 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 6 job 4 site mlp gate=0.5000 up=0.5000
+21:12:42 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 6 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:12:42 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 6 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:12:42 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 6 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:12:42 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 6 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:12:43 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 6 job 1 site o o=0.5000
+21:12:43 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 6 job 2 site o o=0.5000
+21:12:43 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 6 job 3 site o o=0.5000
+21:12:43 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 6 job 4 site o o=0.5000
+21:12:50 Llama-3.2-1B-x2s full layer 6 {'pass1': 150.5, 'chol': 33.8, 'gptq': 51.2, 'pass2': 48.4} elapsed 831 gpu peak GB 8.91 | RAM used GB 9.7 of 31.3 | /tmp used GB 5646.7
+21:13:20 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 7 job 1 site down down=0.5000
+21:13:20 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 7 job 2 site down down=0.5000
+21:13:20 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 7 job 3 site down down=0.5000
+21:13:20 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 7 job 4 site down down=0.5000
+21:13:22 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 7 job 1 site mlp gate=0.5000 up=0.5000
+21:13:22 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 7 job 2 site mlp gate=0.5000 up=0.5000
+21:13:22 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 7 job 3 site mlp gate=0.5000 up=0.5000
+21:13:22 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 7 job 4 site mlp gate=0.5000 up=0.5000
+21:13:23 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 7 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:13:23 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 7 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:13:23 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 7 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:13:23 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 7 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:13:23 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 7 job 1 site o o=0.5000
+21:13:23 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 7 job 2 site o o=0.5000
+21:13:23 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 7 job 3 site o o=0.5000
+21:13:23 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 7 job 4 site o o=0.5000
+21:13:30 Llama-3.2-1B-x2s full layer 7 {'pass1': 171.9, 'chol': 38.7, 'gptq': 58.5, 'pass2': 55.3} elapsed 871 gpu peak GB 8.91 | RAM used GB 9.6 of 31.3 | /tmp used GB 5647.0
+21:14:01 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 8 job 1 site down down=0.5000
+21:14:01 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 8 job 2 site down down=0.5000
+21:14:01 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 8 job 3 site down down=0.5000
+21:14:01 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 8 job 4 site down down=0.5000
+21:14:02 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 8 job 1 site mlp gate=0.5000 up=0.5000
+21:14:02 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 8 job 2 site mlp gate=0.5000 up=0.5000
+21:14:03 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 8 job 3 site mlp gate=0.5000 up=0.5000
+21:14:03 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 8 job 4 site mlp gate=0.5000 up=0.5000
+21:14:04 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 8 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:14:04 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 8 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:14:04 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 8 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:14:04 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 8 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:14:04 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 8 job 1 site o o=0.5000
+21:14:04 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 8 job 2 site o o=0.5000
+21:14:04 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 8 job 3 site o o=0.5000
+21:14:04 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 8 job 4 site o o=0.5000
+21:14:11 Llama-3.2-1B-x2s full layer 8 {'pass1': 193.6, 'chol': 43.5, 'gptq': 65.8, 'pass2': 62.2} elapsed 912 gpu peak GB 8.91 | RAM used GB 9.7 of 31.3 | /tmp used GB 5647.3
+21:14:41 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 9 job 1 site down down=0.5000
+21:14:41 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 9 job 2 site down down=0.5000
+21:14:41 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 9 job 3 site down down=0.5000
+21:14:41 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 9 job 4 site down down=0.5000
+21:14:43 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 9 job 1 site mlp gate=0.5000 up=0.5000
+21:14:43 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 9 job 2 site mlp gate=0.5000 up=0.5000
+21:14:43 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 9 job 3 site mlp gate=0.5000 up=0.5000
+21:14:43 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 9 job 4 site mlp gate=0.5000 up=0.5000
+21:14:44 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 9 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:14:44 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 9 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:14:44 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 9 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:14:44 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 9 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:14:44 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 9 job 1 site o o=0.5000
+21:14:44 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 9 job 2 site o o=0.5000
+21:14:44 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 9 job 3 site o o=0.5000
+21:14:44 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 9 job 4 site o o=0.5000
+21:14:51 Llama-3.2-1B-x2s full layer 9 {'pass1': 215.0, 'chol': 48.3, 'gptq': 73.1, 'pass2': 69.1} elapsed 953 gpu peak GB 8.91 | RAM used GB 9.7 of 31.3 | /tmp used GB 5647.6
+21:15:22 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 10 job 1 site down down=0.5000
+21:15:22 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 10 job 2 site down down=0.5000
+21:15:22 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 10 job 3 site down down=0.5000
+21:15:22 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 10 job 4 site down down=0.5000
+21:15:24 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 10 job 1 site mlp gate=0.5000 up=0.5000
+21:15:24 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 10 job 2 site mlp gate=0.5000 up=0.5000
+21:15:24 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 10 job 3 site mlp gate=0.5000 up=0.5000
+21:15:24 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 10 job 4 site mlp gate=0.5000 up=0.5000
+21:15:25 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 10 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:15:25 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 10 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:15:25 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 10 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:15:25 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 10 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:15:25 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 10 job 1 site o o=0.5000
+21:15:25 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 10 job 2 site o o=0.5000
+21:15:25 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 10 job 3 site o o=0.5000
+21:15:25 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 10 job 4 site o o=0.5000
+21:15:32 Llama-3.2-1B-x2s full layer 10 {'pass1': 236.6, 'chol': 53.2, 'gptq': 80.3, 'pass2': 76.0} elapsed 993 gpu peak GB 8.91 | RAM used GB 9.8 of 31.3 | /tmp used GB 5647.9
+21:16:02 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 11 job 1 site down down=0.5000
+21:16:02 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 11 job 2 site down down=0.5000
+21:16:02 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 11 job 3 site down down=0.5000
+21:16:02 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 11 job 4 site down down=0.5000
+21:16:04 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 11 job 1 site mlp gate=0.5000 up=0.5000
+21:16:04 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 11 job 2 site mlp gate=0.5000 up=0.5000
+21:16:04 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 11 job 3 site mlp gate=0.5000 up=0.5000
+21:16:04 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 11 job 4 site mlp gate=0.5000 up=0.5000
+21:16:05 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 11 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:16:05 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 11 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:16:05 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 11 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:16:05 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 11 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:16:06 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 11 job 1 site o o=0.5000
+21:16:06 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 11 job 2 site o o=0.5000
+21:16:06 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 11 job 3 site o o=0.5000
+21:16:06 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 11 job 4 site o o=0.5000
+21:16:13 Llama-3.2-1B-x2s full layer 11 {'pass1': 257.9, 'chol': 58.0, 'gptq': 87.6, 'pass2': 82.9} elapsed 1034 gpu peak GB 8.91 | RAM used GB 9.7 of 31.3 | /tmp used GB 5648.2
+21:16:43 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 12 job 1 site down down=0.5000
+21:16:43 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 12 job 2 site down down=0.5000
+21:16:43 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 12 job 3 site down down=0.5000
+21:16:43 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 12 job 4 site down down=0.5000
+21:16:45 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 12 job 1 site mlp gate=0.5000 up=0.5000
+21:16:45 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 12 job 2 site mlp gate=0.5000 up=0.5000
+21:16:45 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 12 job 3 site mlp gate=0.5000 up=0.5000
+21:16:45 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 12 job 4 site mlp gate=0.5000 up=0.5000
+21:16:46 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 12 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:16:46 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 12 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:16:46 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 12 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:16:46 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 12 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:16:46 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 12 job 1 site o o=0.5000
+21:16:46 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 12 job 2 site o o=0.5000
+21:16:46 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 12 job 3 site o o=0.5000
+21:16:46 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 12 job 4 site o o=0.5000
+21:16:53 Llama-3.2-1B-x2s full layer 12 {'pass1': 279.5, 'chol': 62.8, 'gptq': 94.9, 'pass2': 89.9} elapsed 1075 gpu peak GB 8.91 | RAM used GB 9.6 of 31.3 | /tmp used GB 5648.4
+21:17:24 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 13 job 1 site down down=0.5000
+21:17:24 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 13 job 2 site down down=0.5000
+21:17:24 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 13 job 3 site down down=0.5000
+21:17:24 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 13 job 4 site down down=0.5000
+21:17:25 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 13 job 1 site mlp gate=0.5000 up=0.5000
+21:17:25 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 13 job 2 site mlp gate=0.5000 up=0.5000
+21:17:25 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 13 job 3 site mlp gate=0.5000 up=0.5000
+21:17:26 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 13 job 4 site mlp gate=0.5000 up=0.5000
+21:17:26 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 13 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:17:26 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 13 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:17:26 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 13 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:17:26 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 13 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:17:27 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 13 job 1 site o o=0.5000
+21:17:27 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 13 job 2 site o o=0.5000
+21:17:27 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 13 job 3 site o o=0.5000
+21:17:27 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 13 job 4 site o o=0.5000
+21:17:34 Llama-3.2-1B-x2s full layer 13 {'pass1': 301.1, 'chol': 67.6, 'gptq': 102.1, 'pass2': 96.8} elapsed 1115 gpu peak GB 8.91 | RAM used GB 9.7 of 31.3 | /tmp used GB 5648.7
+21:18:04 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 14 job 1 site down down=0.5000
+21:18:04 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 14 job 2 site down down=0.5000
+21:18:04 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 14 job 3 site down down=0.5000
+21:18:04 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 14 job 4 site down down=0.5000
+21:18:06 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 14 job 1 site mlp gate=0.5000 up=0.5000
+21:18:06 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 14 job 2 site mlp gate=0.5000 up=0.5000
+21:18:06 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 14 job 3 site mlp gate=0.5000 up=0.5000
+21:18:06 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 14 job 4 site mlp gate=0.5000 up=0.5000
+21:18:07 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 14 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:18:07 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 14 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:18:07 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 14 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:18:07 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 14 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:18:07 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 14 job 1 site o o=0.5000
+21:18:07 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 14 job 2 site o o=0.5000
+21:18:07 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 14 job 3 site o o=0.5000
+21:18:07 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 14 job 4 site o o=0.5000
+21:18:14 Llama-3.2-1B-x2s full layer 14 {'pass1': 322.7, 'chol': 72.5, 'gptq': 109.3, 'pass2': 103.7} elapsed 1156 gpu peak GB 8.91 | RAM used GB 9.6 of 31.3 | /tmp used GB 5649.0
+21:18:45 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 15 job 1 site down down=0.5000
+21:18:45 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 15 job 2 site down down=0.5000
+21:18:45 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 15 job 3 site down down=0.5000
+21:18:45 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 15 job 4 site down down=0.5000
+21:18:47 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 15 job 1 site mlp gate=0.5000 up=0.5000
+21:18:47 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 15 job 2 site mlp gate=0.5000 up=0.5000
+21:18:47 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 15 job 3 site mlp gate=0.5000 up=0.5000
+21:18:47 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 15 job 4 site mlp gate=0.5000 up=0.5000
+21:18:48 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 15 job 1 site attn q=0.5000 k=0.5000 v=0.5000
+21:18:48 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 15 job 2 site attn q=0.5000 k=0.5000 v=0.5000
+21:18:48 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 15 job 3 site attn q=0.5000 k=0.5000 v=0.5000
+21:18:48 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 15 job 4 site attn q=0.5000 k=0.5000 v=0.5000
+21:18:48 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 15 job 1 site o o=0.5000
+21:18:48 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 15 job 2 site o o=0.5000
+21:18:48 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 15 job 3 site o o=0.5000
+21:18:48 Llama-3.2-1B-x2s full SparseGPT per-matrix sparsity layer 15 job 4 site o o=0.5000
+21:18:55 Llama-3.2-1B-x2s full layer 15 {'pass1': 344.4, 'chol': 77.3, 'gptq': 116.6, 'pass2': 110.6} elapsed 1197 gpu peak GB 8.91 | RAM used GB 9.7 of 31.3 | /tmp used GB 5649.3
+21:31:31 Llama-3.2-1B-x2s full gptq|EN|0.01|mid|d0 en=  3.71 ru= 13.68 hi= 20.00 bn= 55.07 sw= 18.31 | worst=62.03 mean=20.88 (21 langs) | no-start-token mean 31.36 | WikiText-2 ppl no-start 14.37 start 11.74 (base 9.76 9.81) | 475s
+21:39:15 Llama-3.2-1B-x2s full sgpt|EN|0.01|mid|d0 en= 15.38 ru= 60.06 hi= 84.70 bn=132.44 sw= 52.07 | worst=146.73 mean=68.84 (21 langs) | no-start-token mean 68.07 | WikiText-2 ppl no-start 17.09 start 16.69 (base 9.76 9.81) | 939s
+21:47:01 Llama-3.2-1B-x2s full sgpt|EN|0.01|bos|d0 en= 15.52 ru= 63.54 hi= 89.11 bn=129.74 sw= 52.13 | worst=142.92 mean=69.67 (21 langs) | no-start-token mean 79.75 | WikiText-2 ppl no-start 17.80 start 16.94 (base 9.76 9.81) | 1405s
+21:54:44 Llama-3.2-1B-x2s full sgpt|BAL21|0.01|mid|d0 en= 19.00 ru= 28.71 hi= 31.87 bn= 62.57 sw= 27.02 | worst=64.90 mean=30.68 (21 langs) | no-start-token mean 29.49 | WikiText-2 ppl no-start 19.13 start 18.67 (base 9.76 9.81) | 1867s
+22:02:28 Llama-3.2-1B-x2s full sgpt|BAL21|0.01|bos|d0 en= 19.19 ru= 27.56 hi= 29.19 bn= 59.00 sw= 25.09 | worst=62.73 mean=29.51 (21 langs) | no-start-token mean 37.13 | WikiText-2 ppl no-start 20.25 start 19.42 (base 9.76 9.81) | 2332s
+22:02:31 Llama-3.2-1B-x2s DONE; total elapsed 3812
+22:02:32 ALL DONE 3813 s
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __script__.ipynb to html
+[NbConvertApp] Writing 615321 bytes to __results__.html

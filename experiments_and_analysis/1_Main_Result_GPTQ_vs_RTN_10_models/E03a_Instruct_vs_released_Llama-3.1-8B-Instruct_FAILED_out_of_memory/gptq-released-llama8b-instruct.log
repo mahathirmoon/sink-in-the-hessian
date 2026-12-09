@@ -1,0 +1,233 @@
+[{"stream_name":"stdout","time":54.732964037,"data":"14:03:44 device cuda Tesla T4 torch 2.11.0+cu130 transformers 5.20.2\n"}
+,{"stream_name":"stderr","time":55.034887465,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":66.601074423,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 22747.74 examples/s]\n"}
+,{"stream_name":"stdout","time":66.685913284,"data":"14:03:56 data en articles 259 passages 488 questions 900\n"}
+,{"stream_name":"stderr","time":70.141681113,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 43053.34 examples/s]\n"}
+,{"stream_name":"stdout","time":70.223867227,"data":"14:03:59 data ru articles 51 passages 488 questions 900\n"}
+,{"stream_name":"stderr","time":73.488332459,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 46143.09 examples/s]\n"}
+,{"stream_name":"stdout","time":73.571339471,"data":"14:04:03 data hi articles 52 passages 488 questions 900\n"}
+,{"stream_name":"stderr","time":78.101636434,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 30122.36 examples/s]\n"}
+,{"stream_name":"stdout","time":78.201358076,"data":"14:04:07 data bn articles 51 passages 488 questions 900\n"}
+,{"stream_name":"stderr","time":81.283531484,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 152729.96 examples/s]\n"}
+,{"stream_name":"stdout","time":81.36014418,"data":"14:04:10 data sw articles 61 passages 488 questions 900\n"}
+,{"stream_name":"stderr","time":84.168831675,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 75175.72 examples/s]\n"}
+,{"stream_name":"stdout","time":84.251433265,"data":"14:04:13 data zh articles 13 passages 488 questions 900\n"}
+,{"stream_name":"stderr","time":87.230554623,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 82096.38 examples/s]\n"}
+,{"stream_name":"stdout","time":87.353055829,"data":"14:04:16 data es articles 15 passages 488 questions 900\n"}
+,{"stream_name":"stderr","time":90.444161612,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 126296.42 examples/s]\n"}
+,{"stream_name":"stdout","time":90.531142352,"data":"14:04:20 data fr articles 14 passages 488 questions 900\n"}
+,{"stream_name":"stderr","time":93.534972888,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 103619.92 examples/s]\n"}
+,{"stream_name":"stdout","time":93.614429569,"data":"14:04:23 data de articles 14 passages 488 questions 900\n"}
+,{"stream_name":"stderr","time":97.155578727,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 99273.47 examples/s]\n"}
+,{"stream_name":"stdout","time":97.234302333,"data":"14:04:26 data ja articles 14 passages 488 questions 900\n"}
+,{"stream_name":"stderr","time":100.631321592,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 49682.46 examples/s]\n"}
+,{"stream_name":"stdout","time":100.729518505,"data":"14:04:30 data ar articles 14 passages 488 questions 900\n"}
+,{"stream_name":"stderr","time":103.827641677,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 91694.36 examples/s]\n"}
+,{"stream_name":"stdout","time":103.914729756,"data":"14:04:33 data ko articles 14 passages 488 questions 900\n"}
+,{"stream_name":"stderr","time":107.396211236,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 129939.54 examples/s]\n"}
+,{"stream_name":"stdout","time":107.475053548,"data":"14:04:37 data tr articles 15 passages 488 questions 900\n"}
+,{"stream_name":"stderr","time":110.791856816,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 105120.40 examples/s]\n"}
+,{"stream_name":"stdout","time":110.878580863,"data":"14:04:40 data vi articles 14 passages 488 questions 900\n"}
+,{"stream_name":"stderr","time":113.940188738,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 43537.48 examples/s]\n"}
+,{"stream_name":"stdout","time":114.03020975,"data":"14:04:43 data th articles 15 passages 488 questions 900\n"}
+,{"stream_name":"stderr","time":117.017923366,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 126114.98 examples/s]\n"}
+,{"stream_name":"stdout","time":117.093650956,"data":"14:04:46 data id articles 15 passages 488 questions 900\n"}
+,{"stream_name":"stderr","time":120.276190405,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 42620.71 examples/s]\n"}
+,{"stream_name":"stdout","time":120.382970167,"data":"14:04:49 data fa articles 16 passages 488 questions 900\n"}
+,{"stream_name":"stderr","time":123.553540172,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 45750.50 examples/s]\n"}
+,{"stream_name":"stdout","time":123.636119605,"data":"14:04:53 data ur articles 17 passages 488 questions 900\n"}
+,{"stream_name":"stderr","time":126.756448362,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 34822.27 examples/s]\n"}
+,{"stream_name":"stdout","time":126.840438663,"data":"14:04:56 data ta articles 14 passages 488 questions 900\n"}
+,{"stream_name":"stderr","time":129.978642041,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 24465.78 examples/s]\n"}
+,{"stream_name":"stdout","time":130.092991326,"data":"14:04:59 data te articles 13 passages 488 questions 900\n"}
+,{"stream_name":"stderr","time":132.397949986,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 107079.50 examples/s]\n"}
+,{"stream_name":"stdout","time":132.478471262,"data":"14:05:02 data yo articles 14 passages 488 questions 900\n"}
+,{"stream_name":"stdout","time":132.486659914,"data":"14:05:02 data done 115 s; common questions 900\n"}
+,{"stream_name":"stderr","time":134.775375206,"data":"\rGenerating test split:   0%|          | 0/4358 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 4358/4358 [00:00\u003c00:00, 624296.49 examples/s]\n"}
+,{"stream_name":"stderr","time":134.821704598,"data":"\rGenerating train split:   0%|          | 0/36718 [00:00\u003c?, ? examples/s]\rGenerating train split: 100%|██████████| 36718/36718 [00:00\u003c00:00, 802539.12 examples/s]\n"}
+,{"stream_name":"stderr","time":134.828543049,"data":"\rGenerating validation split:   0%|          | 0/3760 [00:00\u003c?, ? examples/s]\rGenerating validation split: 100%|██████████| 3760/3760 [00:00\u003c00:00, 609302.75 examples/s]\n"}
+,{"stream_name":"stdout","time":136.571279754,"data":"14:05:06 Llama-3.1-8B-Instruct start token 128000 \u003c|begin_of_text|\u003e\n"}
+,{"stream_name":"stderr","time":139.791406889,"data":"[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (289076 \u003e 131072). Running this sequence through the model will result in indexing errors\n"}
+,{"stream_name":"stdout","time":144.661758668,"data":"14:05:14 Llama-3.1-8B-Instruct jobs [('EN|0.01|mid|d0', 160, 0.0099), ('BAL21|0.1|bos|d0', 168, 0.0909)]\n"}
+,{"stream_name":"stderr","time":144.832292661,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stdout","time":272.474271523,"data":"14:07:22 Llama-3.1-8B-Instruct loaded; GPU GB 1.96 | disk free GB 951.8\n"}
+,{"stream_name":"stdout","time":302.357149887,"data":"14:07:51 Llama-3.1-8B-Instruct released checkpoint config {'bits': 4, 'group_size': 128, 'damp_percent': 0.1, 'desc_act': True, 'static_groups': False, 'sym': True, 'true_sequential': True, 'model_name_or_path': None, 'model_file_base_name': None, 'is_marlin_format': False, 'quant_method': 'gptq'}\n"}
+,{"stream_name":"stdout","time":303.49362227,"data":"14:07:53 Llama-3.1-8B-Instruct zero-point offset check (relative weight error per linear): {0: [0.4287465512752533, 0.4497537910938263, 0.4246765971183777, 0.45989546179771423, 0.4140472710132599, 0.4099259674549103, 0.4250662624835968], 1: [0.17090390622615814, 0.1874411404132843, 0.12666849792003632, 0.1491325944662094, 0.12966051697731018, 0.12790776789188385, 0.14056822657585144]} -\u003e offset 1\n"}
+,{"stream_name":"stdout","time":303.834824624,"data":"14:07:53 Llama-3.1-8B-Instruct layer 0 q RTN relative weight error 0.1432\n"}
+,{"stream_name":"stdout","time":303.84061674,"data":"14:07:53 Llama-3.1-8B-Instruct layer 0 k RTN relative weight error 0.1529\n"}
+,{"stream_name":"stdout","time":303.846208501,"data":"14:07:53 Llama-3.1-8B-Instruct layer 0 v RTN relative weight error 0.1370\n"}
+,{"stream_name":"stdout","time":303.867915878,"data":"14:07:53 Llama-3.1-8B-Instruct layer 0 o RTN relative weight error 0.1186\n"}
+,{"stream_name":"stdout","time":303.943405223,"data":"14:07:53 Llama-3.1-8B-Instruct layer 0 gate RTN relative weight error 0.1169\n"}
+,{"stream_name":"stdout","time":304.018067465,"data":"14:07:53 Llama-3.1-8B-Instruct layer 0 up RTN relative weight error 0.1147\n"}
+,{"stream_name":"stdout","time":304.092620098,"data":"14:07:53 Llama-3.1-8B-Instruct layer 0 down RTN relative weight error 0.1171\n"}
+,{"stream_name":"stdout","time":305.673302736,"data":"14:07:55 Llama-3.1-8B-Instruct base mode: 16 of 32 layers resident on the GPU\n"}
+,{"stream_name":"stdout","time":800.928815774,"data":"14:16:10 Llama-3.1-8B-Instruct baseline BPB {'en': 0.7726, 'ru': 0.5106, 'hi': 0.4736, 'bn': 0.5269, 'sw': 1.3383, 'zh': 1.1017, 'es': 0.841, 'fr': 0.7436, 'de': 0.7981, 'ja': 0.8287, 'ar': 0.7797, 'ko': 0.9956, 'tr': 0.9872, 'vi': 0.7621, 'th': 0.4403, 'id': 0.9275, 'fa': 0.7048, 'ur': 0.8138, 'ta': 0.4503, 'te': 0.5251, 'yo': 1.8595} sec 495.3\n"}
+,{"stream_name":"stdout","time":4039.471236975,"data":"15:10:09 Llama-3.1-8B-Instruct baseline Belebele accuracy {'en': 0.91, 'ru': 0.867, 'hi': 0.71, 'bn': 0.68, 'sw': 0.607, 'zh': 0.883, 'es': 0.837, 'fr': 0.87, 'de': 0.833, 'ja': 0.807, 'ar': 0.797, 'ko': 0.827, 'tr': 0.77, 'vi': 0.833, 'th': 0.777, 'id': 0.83, 'fa': 0.777, 'ur': 0.68, 'ta': 0.577, 'te': 0.627, 'yo': 0.343} sec 2331.3\n"}
+,{"stream_name":"stdout","time":4041.475577133,"data":"15:10:11 Llama-3.1-8B-Instruct base mode: 16 of 32 layers resident on the GPU\n"}
+,{"stream_name":"stdout","time":4150.908371874,"data":"15:12:00 Llama-3.1-8B-Instruct smoke layer 0 {'pass1': 24.3, 'chol': 11.1, 'gptq': 7.8, 'pass2': 9.0} elapsed 4133 gpu peak GB 13.38\n"}
+,{"stream_name":"stdout","time":4202.774746214,"data":"15:12:52 Llama-3.1-8B-Instruct smoke layer 1 {'pass1': 48.6, 'chol': 22.1, 'gptq': 15.4, 'pass2': 17.9} elapsed 4185 gpu peak GB 13.38\n"}
+,{"stream_name":"stdout","time":4204.777044691,"data":"15:12:54 Llama-3.1-8B-Instruct base mode: 16 of 32 layers resident on the GPU\n"}
+,{"stream_name":"stderr","time":4485.735839089,"data":"[transformers] Both `max_new_tokens` (=200) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":5070.312934508,"data":"[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.\n"}
+,{"stream_name":"stdout","time":5070.317978933,"data":"15:27:19 Llama-3.1-8B-Instruct smoke released               en= -0.42 ru=  1.26 hi=  1.07 bn=  1.03 sw=  0.30 | worst=1.77 mean=0.77 (21 langs) | no-start mean 4.29 | WikiText-2 no-start 7.81 start 7.83 (base 7.80 7.79) | Belebele mean acc 0.595 | chrF mean 43.6 | 810s\n"}
+,{"stream_name":"stderr","time":5292.8996245,"data":"[transformers] Both `max_new_tokens` (=200) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stdout","time":5872.458361785,"data":"15:40:42 Llama-3.1-8B-Instruct smoke rtn                    en= -0.25 ru=  0.83 hi=  1.60 bn=  2.57 sw=  1.34 | worst=2.75 mean=1.34 (21 langs) | no-start mean 0.83 | WikiText-2 no-start 7.91 start 7.90 (base 7.80 7.79) | Belebele mean acc 0.500 | chrF mean 28.1 | 1612s\n"}
+,{"stream_name":"stderr","time":6095.19463289,"data":"[transformers] Both `max_new_tokens` (=200) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stdout","time":6217.230757471,"data":"15:46:26 Llama-3.1-8B-Instruct smoke gptq|EN|0.01|mid|d0    en=  0.73 ru=  2.55 hi=  3.09 bn=  6.32 sw=  5.89 | worst=7.67 mean=3.64 (21 langs) | no-start mean 2.29 | WikiText-2 no-start 7.82 start 7.97 (base 7.80 7.79) | Belebele mean acc 0.452 | chrF mean 54.4 | 1957s\n"}
+,{"stream_name":"stderr","time":6440.028626037,"data":"[transformers] Both `max_new_tokens` (=200) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stdout","time":6671.526561374,"data":"15:54:01 Llama-3.1-8B-Instruct smoke gptq|BAL21|0.1|bos|d0  en= -0.19 ru=  0.58 hi=  0.90 bn=  0.31 sw= -0.12 | worst=0.95 mean=0.38 (21 langs) | no-start mean 146.91 | WikiText-2 no-start 164.13 start 7.81 (base 7.80 7.79) | Belebele mean acc 0.595 | chrF mean 33.4 | 2411s\n"}
+,{"stream_name":"stdout","time":6672.036045671,"data":"15:54:01 Llama-3.1-8B-Instruct SMOKE OK 2632.2 s\n"}
+,{"stream_name":"stdout","time":6725.253167028,"data":"15:54:54 Llama-3.1-8B-Instruct full layer 0 {'pass1': 22.9, 'chol': 10.5, 'gptq': 7.6, 'pass2': 8.8} elapsed 6708 gpu peak GB 13.38\n"}
+,{"stream_name":"stdout","time":6775.572485569,"data":"15:55:45 Llama-3.1-8B-Instruct full layer 1 {'pass1': 46.2, 'chol': 21.1, 'gptq': 15.1, 'pass2': 17.5} elapsed 6758 gpu peak GB 13.38\n"}
+,{"stream_name":"stdout","time":6826.614252943,"data":"15:56:36 Llama-3.1-8B-Instruct full layer 2 {'pass1': 70.0, 'chol': 31.8, 'gptq': 22.7, 'pass2': 26.3} elapsed 6809 gpu peak GB 13.38\n"}
+,{"stream_name":"stdout","time":6877.951838803,"data":"15:57:27 Llama-3.1-8B-Instruct full layer 3 {'pass1': 94.0, 'chol': 42.6, 'gptq': 30.4, 'pass2': 35.2} elapsed 6861 gpu peak GB 13.38\n"}
+,{"stream_name":"stdout","time":6929.679665355,"data":"15:58:19 Llama-3.1-8B-Instruct full layer 4 {'pass1': 118.1, 'chol': 53.5, 'gptq': 37.9, 'pass2': 44.1} elapsed 6912 gpu peak GB 13.38\n"}
+,{"stream_name":"stdout","time":6981.547571079,"data":"15:59:11 Llama-3.1-8B-Instruct full layer 5 {'pass1': 142.4, 'chol': 64.5, 'gptq': 45.5, 'pass2': 53.1} elapsed 6964 gpu peak GB 13.38\n"}
+,{"stream_name":"stdout","time":7033.357032214,"data":"16:00:02 Llama-3.1-8B-Instruct full layer 6 {'pass1': 166.7, 'chol': 75.4, 'gptq': 53.1, 'pass2': 62.0} elapsed 7016 gpu peak GB 13.38\n"}
+,{"stream_name":"stdout","time":7085.372165818,"data":"16:00:54 Llama-3.1-8B-Instruct full layer 7 {'pass1': 191.0, 'chol': 86.3, 'gptq': 60.8, 'pass2': 71.0} elapsed 7068 gpu peak GB 13.38\n"}
+,{"stream_name":"stdout","time":7137.514369073,"data":"16:01:47 Llama-3.1-8B-Instruct full layer 8 {'pass1': 215.4, 'chol': 97.4, 'gptq': 68.4, 'pass2': 79.9} elapsed 7120 gpu peak GB 13.38\n"}
+,{"stream_name":"stdout","time":7189.534839441,"data":"16:02:39 Llama-3.1-8B-Instruct full layer 9 {'pass1': 239.8, 'chol': 108.5, 'gptq': 76.0, 'pass2': 88.9} elapsed 7172 gpu peak GB 13.38\n"}
+,{"stream_name":"stdout","time":7241.535819433,"data":"16:03:31 Llama-3.1-8B-Instruct full layer 10 {'pass1': 264.1, 'chol': 119.5, 'gptq': 83.6, 'pass2': 97.9} elapsed 7224 gpu peak GB 13.38\n"}
+,{"stream_name":"stdout","time":7293.670212077,"data":"16:04:23 Llama-3.1-8B-Instruct full layer 11 {'pass1': 288.5, 'chol': 130.5, 'gptq': 91.2, 'pass2': 106.9} elapsed 7276 gpu peak GB 13.38\n"}
+,{"stream_name":"stdout","time":7345.714155968,"data":"16:05:15 Llama-3.1-8B-Instruct full layer 12 {'pass1': 312.8, 'chol': 141.5, 'gptq': 98.8, 'pass2': 115.9} elapsed 7328 gpu peak GB 13.38\n"}
+,{"stream_name":"stdout","time":7397.895859377,"data":"16:06:07 Llama-3.1-8B-Instruct full layer 13 {'pass1': 337.2, 'chol': 152.6, 'gptq': 106.4, 'pass2': 124.9} elapsed 7380 gpu peak GB 13.38\n"}
+,{"stream_name":"stdout","time":7448.80311278,"data":"16:06:58 Llama-3.1-8B-Instruct full layer 14 {'pass1': 361.5, 'chol': 163.6, 'gptq': 114.1, 'pass2': 132.6} elapsed 7431 gpu peak GB 13.38\n"}
+,{"stream_name":"stdout","time":7500.870603791,"data":"16:07:50 Llama-3.1-8B-Instruct full layer 15 {'pass1': 385.9, 'chol': 174.7, 'gptq': 121.7, 'pass2': 141.6} elapsed 7483 gpu peak GB 13.38\n"}
+,{"stream_name":"stdout","time":7552.949736226,"data":"16:08:42 Llama-3.1-8B-Instruct full layer 16 {'pass1': 410.2, 'chol': 185.7, 'gptq': 129.3, 'pass2': 150.7} elapsed 7536 gpu peak GB 13.38\n"}
+,{"stream_name":"stdout","time":7605.157282446,"data":"16:09:34 Llama-3.1-8B-Instruct full layer 17 {'pass1': 434.6, 'chol': 196.7, 'gptq': 136.9, 'pass2': 159.7} elapsed 7588 gpu peak GB 13.38\n"}
+,{"stream_name":"stdout","time":7657.130356803,"data":"16:10:26 Llama-3.1-8B-Instruct full layer 18 {'pass1': 458.9, 'chol': 207.7, 'gptq': 144.5, 'pass2': 168.6} elapsed 7640 gpu peak GB 13.38\n"}
+,{"stream_name":"stdout","time":7709.192310423,"data":"16:11:18 Llama-3.1-8B-Instruct full layer 19 {'pass1': 483.2, 'chol': 218.8, 'gptq': 152.1, 'pass2': 177.6} elapsed 7692 gpu peak GB 13.38\n"}
+,{"stream_name":"stdout","time":7761.302492482,"data":"16:12:10 Llama-3.1-8B-Instruct full layer 20 {'pass1': 507.6, 'chol': 229.9, 'gptq': 159.8, 'pass2': 186.5} elapsed 7744 gpu peak GB 13.38\n"}
+,{"stream_name":"stdout","time":7813.277960335,"data":"16:13:02 Llama-3.1-8B-Instruct full layer 21 {'pass1': 532.0, 'chol': 240.8, 'gptq': 167.4, 'pass2': 195.5} elapsed 7796 gpu peak GB 13.38\n"}
+,{"stream_name":"stdout","time":7865.340089746,"data":"16:13:54 Llama-3.1-8B-Instruct full layer 22 {'pass1': 556.4, 'chol': 251.8, 'gptq': 175.0, 'pass2': 204.5} elapsed 7848 gpu peak GB 13.38\n"}
+,{"stream_name":"stdout","time":7917.575343201,"data":"16:14:47 Llama-3.1-8B-Instruct full layer 23 {'pass1': 580.8, 'chol': 262.9, 'gptq': 182.6, 'pass2': 213.5} elapsed 7900 gpu peak GB 13.38\n"}
+,{"stream_name":"stdout","time":7969.472905626,"data":"16:15:39 Llama-3.1-8B-Instruct full layer 24 {'pass1': 605.1, 'chol': 273.9, 'gptq': 190.1, 'pass2': 222.5} elapsed 7952 gpu peak GB 13.38\n"}
+,{"stream_name":"stdout","time":8021.602259091,"data":"16:16:31 Llama-3.1-8B-Instruct full layer 25 {'pass1': 629.4, 'chol': 284.9, 'gptq': 197.7, 'pass2': 231.5} elapsed 8004 gpu peak GB 13.38\n"}
+,{"stream_name":"stdout","time":8073.683230253,"data":"16:17:23 Llama-3.1-8B-Instruct full layer 26 {'pass1': 653.9, 'chol': 295.9, 'gptq': 205.3, 'pass2': 240.4} elapsed 8056 gpu peak GB 13.38\n"}
+,{"stream_name":"stdout","time":8125.299925073,"data":"16:18:14 Llama-3.1-8B-Instruct full layer 27 {'pass1': 678.3, 'chol': 306.9, 'gptq': 213.0, 'pass2': 248.9} elapsed 8108 gpu peak GB 13.38\n"}
+,{"stream_name":"stdout","time":8176.886680843,"data":"16:19:06 Llama-3.1-8B-Instruct full layer 28 {'pass1': 702.7, 'chol': 317.9, 'gptq': 220.7, 'pass2': 257.3} elapsed 8159 gpu peak GB 13.38\n"}
+,{"stream_name":"stdout","time":8229.253014998,"data":"16:19:58 Llama-3.1-8B-Instruct full layer 29 {'pass1': 727.1, 'chol': 329.0, 'gptq': 228.3, 'pass2': 266.4} elapsed 8212 gpu peak GB 13.38\n"}
+,{"stream_name":"stdout","time":8281.344602333,"data":"16:20:50 Llama-3.1-8B-Instruct full layer 30 {'pass1': 751.6, 'chol': 340.0, 'gptq': 235.8, 'pass2': 275.3} elapsed 8264 gpu peak GB 13.38\n"}
+,{"stream_name":"stdout","time":8333.617161956,"data":"16:21:43 Llama-3.1-8B-Instruct full layer 31 {'pass1': 776.0, 'chol': 351.0, 'gptq': 243.5, 'pass2': 284.4} elapsed 8316 gpu peak GB 13.38\n"}
+,{"stream_name":"stderr","time":12264.282735369,"data":"[transformers] Both `max_new_tokens` (=200) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":12506.852051279,"data":"[transformers] Both `max_new_tokens` (=200) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":12773.645985628,"data":"[transformers] Both `max_new_tokens` (=200) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":13018.670782072,"data":"[transformers] Both `max_new_tokens` (=200) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":13314.903887304,"data":"[transformers] Both `max_new_tokens` (=200) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":13621.901637127,"data":"[transformers] Both `max_new_tokens` (=200) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":13937.582081678,"data":"[transformers] Both `max_new_tokens` (=200) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":14187.576850382,"data":"[transformers] Both `max_new_tokens` (=200) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":14442.325550939,"data":"[transformers] Both `max_new_tokens` (=200) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":14701.136169418,"data":"[transformers] Both `max_new_tokens` (=200) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":14930.810727163,"data":"[transformers] Both `max_new_tokens` (=200) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":15189.410444416,"data":"[transformers] Both `max_new_tokens` (=200) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":15411.113191864,"data":"[transformers] Both `max_new_tokens` (=200) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":15673.894307188,"data":"[transformers] Both `max_new_tokens` (=200) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":15924.9984929,"data":"[transformers] Both `max_new_tokens` (=200) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":16179.130985281,"data":"[transformers] Both `max_new_tokens` (=200) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":16439.065242272,"data":"[transformers] Both `max_new_tokens` (=200) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":16684.829236454,"data":"[transformers] Both `max_new_tokens` (=200) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":16946.099031397,"data":"[transformers] Both `max_new_tokens` (=200) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":17209.558550217,"data":"[transformers] Both `max_new_tokens` (=200) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":17420.025005319,"data":"[transformers] Both `max_new_tokens` (=200) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":17651.873635582,"data":"[transformers] Both `max_new_tokens` (=200) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":17872.763623501,"data":"[transformers] Both `max_new_tokens` (=200) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":18120.226438912,"data":"[transformers] Both `max_new_tokens` (=200) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":18379.446993344,"data":"[transformers] Both `max_new_tokens` (=200) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":18646.435038716,"data":"[transformers] Both `max_new_tokens` (=200) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":18917.54193197,"data":"[transformers] Both `max_new_tokens` (=200) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":19180.124908648,"data":"[transformers] Both `max_new_tokens` (=200) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":19422.871191028,"data":"[transformers] Both `max_new_tokens` (=200) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":19681.550739151,"data":"[transformers] Both `max_new_tokens` (=200) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":19942.323034223,"data":"[transformers] Both `max_new_tokens` (=200) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":20219.010098808,"data":"[transformers] Both `max_new_tokens` (=200) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":20536.668197639,"data":"[transformers] Both `max_new_tokens` (=200) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stdout","time":20555.077279331,"data":"19:45:24 MODEL FAILED Llama-3.1-8B-Instruct\n"}
+,{"stream_name":"stderr","time":20555.121678007,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":20555.129831638,"data":"  File \"/kaggle/src/script.py\", line 886, in main\n"}
+,{"stream_name":"stderr","time":20555.129873457,"data":"    run_model(mc, cfg, texts_cal, passages, links, bq, qkeys, core, extra, dev, t_start)\n"}
+,{"stream_name":"stderr","time":20555.129879896,"data":"    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":20555.129884197,"data":"  File \"/kaggle/src/script.py\", line 830, in run_model\n"}
+,{"stream_name":"stderr","time":20555.129888792,"data":"    pipeline(len(layers), enc, base, encq, bbase, \"full\")\n"}
+,{"stream_name":"stderr","time":20555.129893593,"data":"    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":20555.129898141,"data":"  File \"/kaggle/src/script.py\", line 798, in pipeline\n"}
+,{"stream_name":"stderr","time":20555.129902949,"data":"    hyp = translate(model, tok, src, dev)\n"}
+,{"stream_name":"stderr","time":20555.129907498,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py\", line 124, in decorate_context\n"}
+,{"stream_name":"stderr","time":20555.129912274,"data":"    return func(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":20555.129916866,"data":"  File \"/kaggle/src/script.py\", line 441, in translate\n"}
+,{"stream_name":"stderr","time":20555.129921099,"data":"    g = model.generate(**e, max_new_tokens=max_new, do_sample=False, pad_token_id=tok.pad_token_id)\n"}
+,{"stream_name":"stderr","time":20555.12992637,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py\", line 124, in decorate_context\n"}
+,{"stream_name":"stderr","time":20555.129930872,"data":"    return func(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":20555.129947399,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/generation/utils.py\", line 2989, in generate\n"}
+,{"stream_name":"stderr","time":20555.129951146,"data":"    result = decoding_method(\n"}
+,{"stream_name":"stderr","time":20555.129954552,"data":"        self,\n"}
+,{"stream_name":"stderr","time":20555.129957854,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stderr","time":20555.129962078,"data":"        **model_kwargs,\n"}
+,{"stream_name":"stderr","time":20555.129965739,"data":"    )\n"}
+,{"stream_name":"stderr","time":20555.129968936,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/generation/utils.py\", line 3189, in _sample\n"}
+,{"stream_name":"stderr","time":20555.129972553,"data":"    outputs = self._prefill(\n"}
+,{"stream_name":"stderr","time":20555.129976187,"data":"        input_ids,\n"}
+,{"stream_name":"stderr","time":20555.129979321,"data":"    ...\u003c2 lines\u003e...\n"}
+,{"stream_name":"stderr","time":20555.129982494,"data":"        is_first_iteration=not generation_config.is_assistant,\n"}
+,{"stream_name":"stderr","time":20555.129985797,"data":"    )\n"}
+,{"stream_name":"stderr","time":20555.129988879,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/generation/utils.py\", line 4300, in _prefill\n"}
+,{"stream_name":"stderr","time":20555.12999252,"data":"    return self(**model_inputs, return_dict=True)\n"}
+,{"stream_name":"stderr","time":20555.12999619,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1779, in _wrapped_call_impl\n"}
+,{"stream_name":"stderr","time":20555.129999961,"data":"    return self._call_impl(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":20555.130003141,"data":"           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":20555.130006403,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1790, in _call_impl\n"}
+,{"stream_name":"stderr","time":20555.130010191,"data":"    return forward_call(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":20555.130013433,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/generic.py\", line 943, in wrapper\n"}
+,{"stream_name":"stderr","time":20555.130017082,"data":"    output = func(self, *args, **kwargs)\n"}
+,{"stream_name":"stderr","time":20555.130021244,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/llama/modeling_llama.py\", line 456, in forward\n"}
+,{"stream_name":"stderr","time":20555.130024847,"data":"    outputs: BaseModelOutputWithPast = self.model(\n"}
+,{"stream_name":"stderr","time":20555.130028076,"data":"                                       ~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":20555.130031191,"data":"        input_ids=input_ids,\n"}
+,{"stream_name":"stderr","time":20555.130034506,"data":"        ^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":20555.130037869,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stderr","time":20555.130041444,"data":"        **kwargs,\n"}
+,{"stream_name":"stderr","time":20555.130044875,"data":"        ^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":20555.130047955,"data":"    )\n"}
+,{"stream_name":"stderr","time":20555.130051002,"data":"    ^\n"}
+,{"stream_name":"stderr","time":20555.130054504,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1779, in _wrapped_call_impl\n"}
+,{"stream_name":"stderr","time":20555.130058293,"data":"    return self._call_impl(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":20555.130061622,"data":"           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":20555.13006891,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1790, in _call_impl\n"}
+,{"stream_name":"stderr","time":20555.130072737,"data":"    return forward_call(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":20555.130076533,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/generic.py\", line 1081, in wrapper\n"}
+,{"stream_name":"stderr","time":20555.130079833,"data":"    output = func(self, *args, **kwargs)\n"}
+,{"stream_name":"stderr","time":20555.130083369,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/output_capturing.py\", line 287, in wrapper\n"}
+,{"stream_name":"stderr","time":20555.1300867,"data":"    outputs = func(self, *args, **kwargs)\n"}
+,{"stream_name":"stderr","time":20555.130090374,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/llama/modeling_llama.py\", line 392, in forward\n"}
+,{"stream_name":"stderr","time":20555.130093692,"data":"    hidden_states = decoder_layer(\n"}
+,{"stream_name":"stderr","time":20555.130096879,"data":"        hidden_states,\n"}
+,{"stream_name":"stderr","time":20555.130099857,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stderr","time":20555.130102909,"data":"        **kwargs,\n"}
+,{"stream_name":"stderr","time":20555.130106564,"data":"    )\n"}
+,{"stream_name":"stderr","time":20555.130110323,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/modeling_layers.py\", line 111, in __call__\n"}
+,{"stream_name":"stderr","time":20555.130113736,"data":"    return super().__call__(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":20555.130117697,"data":"           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":20555.130121036,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1779, in _wrapped_call_impl\n"}
+,{"stream_name":"stderr","time":20555.130125166,"data":"    return self._call_impl(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":20555.130128495,"data":"           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":20555.130131883,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1790, in _call_impl\n"}
+,{"stream_name":"stderr","time":20555.130135656,"data":"    return forward_call(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":20555.130151556,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/llama/modeling_llama.py\", line 311, in forward\n"}
+,{"stream_name":"stderr","time":20555.130155279,"data":"    hidden_states = self.mlp(hidden_states)\n"}
+,{"stream_name":"stderr","time":20555.130158718,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1779, in _wrapped_call_impl\n"}
+,{"stream_name":"stderr","time":20555.130162033,"data":"    return self._call_impl(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":20555.130166064,"data":"           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":20555.130169584,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1790, in _call_impl\n"}
+,{"stream_name":"stderr","time":20555.130173176,"data":"    return forward_call(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":20555.130176351,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/llama/modeling_llama.py\", line 164, in forward\n"}
+,{"stream_name":"stderr","time":20555.13018057,"data":"    down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))\n"}
+,{"stream_name":"stderr","time":20555.130184293,"data":"                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~\n"}
+,{"stream_name":"stderr","time":20555.130192835,"data":"torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 596.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 478.81 MiB is free. Including non-PyTorch memory, this process has 14.09 GiB memory in use. Of the allocated memory 13.50 GiB is allocated by PyTorch, and 460.37 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n"}
+,{"stream_name":"stdout","time":20556.601831333,"data":"19:45:26 ALL DONE 20539 s\n"}
+,{"stream_name":"stderr","time":20569.833932942,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":20569.833969189,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":20570.404050843,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":20570.404081171,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":20572.49514498,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":20574.213503837,"data":"[NbConvertApp] Writing 539997 bytes to __results__.html\n"}
+]

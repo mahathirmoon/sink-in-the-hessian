@@ -1,0 +1,65 @@
+== Start-token effect with calibration language AND damping held fixed (mean D over 21 languages; lower is better)
+   effect = D(start token) - D(no start token); negative = the start token helps; [95% two-level bootstrap CI]; * = CI excludes 0
+   model          cell         no-start   start    effect CI                
+   Qwen3-0.6B     English 0.01   14.28   13.95     -0.33 [ -0.54, -0.12]*
+   Qwen3-0.6B     English 0.1    12.78   12.55     -0.23 [ -0.46, -0.01]*
+   Qwen3-0.6B     21-language 0.01    6.97    6.26     -0.71 [ -0.87, -0.55]*
+   Qwen3-0.6B     21-language 0.1    7.30    6.75     -0.55 [ -0.73, -0.38]*
+   Llama-3.2-1B   English 0.01   20.88   10.78    -10.10 [-13.47, -7.27]*
+   Llama-3.2-1B   English 0.1    16.42    9.21     -7.21 [ -9.91, -4.98]*
+   Llama-3.2-1B   21-language 0.01   15.75    4.30    -11.45 [-15.73, -7.90]*
+   Llama-3.2-1B   21-language 0.1   13.24    4.40     -8.84 [-13.01, -5.39]*
+   Qwen3-1.7B     English 0.01    8.54    8.10     -0.43 [ -0.66, -0.21]*
+   Qwen3-1.7B     English 0.1     7.46    7.30     -0.15 [ -0.33, +0.03]
+   Qwen3-1.7B     21-language 0.01    4.06    3.81     -0.26 [ -0.42, -0.09]*
+   Qwen3-1.7B     21-language 0.1    4.07    3.68     -0.40 [ -0.57, -0.23]*
+   Gemma-2-2B     English 0.01    5.43    4.42     -1.00 [ -1.23, -0.80]*
+   Gemma-2-2B     English 0.1     4.47    3.68     -0.79 [ -0.97, -0.60]*
+   Gemma-2-2B     21-language 0.01    3.69    1.81     -1.88 [ -2.11, -1.66]*
+   Gemma-2-2B     21-language 0.1    3.36    1.75     -1.61 [ -1.81, -1.41]*
+   Llama-3.2-3B   English 0.01    9.14    4.63     -4.51 [ -6.26, -3.06]*
+   Llama-3.2-3B   English 0.1     8.04    4.21     -3.84 [ -5.30, -2.61]*
+   Llama-3.2-3B   21-language 0.01    6.24    2.03     -4.21 [ -5.60, -3.02]*
+   Llama-3.2-3B   21-language 0.1    5.06    2.18     -2.88 [ -3.83, -2.07]*
+   Qwen3-4B       English 0.01    4.10    4.08     -0.02 [ -0.17, +0.12]
+   Qwen3-4B       English 0.1     3.47    3.43     -0.05 [ -0.16, +0.07]
+   Qwen3-4B       21-language 0.01    1.86    1.74     -0.12 [ -0.23, -0.02]*
+   Qwen3-4B       21-language 0.1    1.81    1.76     -0.05 [ -0.12, +0.03]
+   Mistral-7B     English 0.01    5.63    3.10     -2.53 [ -3.50, -1.70]*
+   Mistral-7B     English 0.1     3.28    3.11     -0.17 [ -0.33, -0.03]*
+   Mistral-7B     21-language 0.01    1.73    1.69     -0.04 [ -0.15, +0.07]
+   Mistral-7B     21-language 0.1    2.08    1.68     -0.40 [ -0.56, -0.27]*
+   Llama-3.1-8B   English 0.01    9.24    4.88     -4.36 [ -5.73, -3.07]*
+   Llama-3.1-8B   English 0.1     8.04    4.42     -3.62 [ -4.79, -2.59]*
+   Llama-3.1-8B   21-language 0.01    5.50    2.27     -3.23 [ -4.17, -2.39]*
+   Llama-3.1-8B   21-language 0.1    5.26    2.36     -2.90 [ -3.76, -2.12]*
+
+   start token lowers damage in 32 / 32 cells; significantly in 27; significantly raises it in 0
+
+== Damping effect with format fixed: D(0.1) - D(0.01)
+   Qwen3-0.6B     English      no-start  -1.50 | start token  -1.40
+   Qwen3-0.6B     21-language  no-start  +0.33 | start token  +0.49
+   Llama-3.2-1B   English      no-start  -4.47 | start token  -1.57
+   Llama-3.2-1B   21-language  no-start  -2.50 | start token  +0.10
+   Qwen3-1.7B     English      no-start  -1.08 | start token  -0.80
+   Qwen3-1.7B     21-language  no-start  +0.01 | start token  -0.13
+   Gemma-2-2B     English      no-start  -0.95 | start token  -0.74
+   Gemma-2-2B     21-language  no-start  -0.33 | start token  -0.05
+   Llama-3.2-3B   English      no-start  -1.10 | start token  -0.43
+   Llama-3.2-3B   21-language  no-start  -1.18 | start token  +0.15
+   Qwen3-4B       English      no-start  -0.63 | start token  -0.65
+   Qwen3-4B       21-language  no-start  -0.05 | start token  +0.02
+   Mistral-7B     English      no-start  -2.35 | start token  +0.01
+   Mistral-7B     21-language  no-start  +0.36 | start token  -0.01
+   Llama-3.1-8B   English      no-start  -1.20 | start token  -0.46
+   Llama-3.1-8B   21-language  no-start  -0.24 | start token  +0.10
+
+== Single-damping headline (damping 0.01 everywhere): RTN vs standard vs English+start vs 21-language+start
+   Qwen3-0.6B     RTN  12.53 | standard  14.28 | English+start  13.95 | 21-language+start   6.26
+   Llama-3.2-1B   RTN  17.90 | standard  20.88 | English+start  10.78 | 21-language+start   4.30
+   Qwen3-1.7B     RTN   7.70 | standard   8.54 | English+start   8.10 | 21-language+start   3.81
+   Gemma-2-2B     RTN   4.13 | standard   5.43 | English+start   4.42 | 21-language+start   1.81
+   Llama-3.2-3B   RTN   5.31 | standard   9.14 | English+start   4.63 | 21-language+start   2.03
+   Qwen3-4B       RTN   5.17 | standard   4.10 | English+start   4.08 | 21-language+start   1.74
+   Mistral-7B     RTN   2.83 | standard   5.63 | English+start   3.10 | 21-language+start   1.69
+   Llama-3.1-8B   RTN   5.19 | standard   9.24 | English+start   4.88 | 21-language+start   2.27

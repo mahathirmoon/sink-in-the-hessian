@@ -1,0 +1,116 @@
+[{"stream_name":"stdout","time":32.50467895,"data":"17:43:33 device cuda Tesla T4 torch 2.11.0+cu130 transformers 5.20.2\n"}
+,{"stream_name":"stderr","time":32.916688379,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":45.315819764,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 34937.01 examples/s]\n"}
+,{"stream_name":"stdout","time":45.398680699,"data":"17:43:46 data en articles 259 passages 488 questions 900\n"}
+,{"stream_name":"stderr","time":49.951113379,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 42756.36 examples/s]\n"}
+,{"stream_name":"stdout","time":50.037564075,"data":"17:43:50 data ru articles 51 passages 488 questions 900\n"}
+,{"stream_name":"stderr","time":54.766813568,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 46287.93 examples/s]\n"}
+,{"stream_name":"stdout","time":54.854510193,"data":"17:43:55 data hi articles 52 passages 488 questions 900\n"}
+,{"stream_name":"stderr","time":60.155170316,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 41070.97 examples/s]\n"}
+,{"stream_name":"stdout","time":60.245616992,"data":"17:44:01 data bn articles 51 passages 488 questions 900\n"}
+,{"stream_name":"stderr","time":64.161930852,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 146092.09 examples/s]\n"}
+,{"stream_name":"stdout","time":64.241668962,"data":"17:44:05 data sw articles 61 passages 488 questions 900\n"}
+,{"stream_name":"stderr","time":68.18602068,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 112414.34 examples/s]\n"}
+,{"stream_name":"stdout","time":68.270898306,"data":"17:44:09 data zh articles 13 passages 488 questions 900\n"}
+,{"stream_name":"stderr","time":72.321120992,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 131112.97 examples/s]\n"}
+,{"stream_name":"stdout","time":72.40510657,"data":"17:44:13 data es articles 15 passages 488 questions 900\n"}
+,{"stream_name":"stderr","time":76.316395761,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 127078.73 examples/s]\n"}
+,{"stream_name":"stdout","time":76.404055761,"data":"17:44:17 data fr articles 14 passages 488 questions 900\n"}
+,{"stream_name":"stderr","time":80.374322675,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 137468.08 examples/s]\n"}
+,{"stream_name":"stdout","time":80.455606039,"data":"17:44:21 data de articles 14 passages 488 questions 900\n"}
+,{"stream_name":"stderr","time":84.570555093,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 92052.13 examples/s]\n"}
+,{"stream_name":"stdout","time":84.655199228,"data":"17:44:25 data ja articles 14 passages 488 questions 900\n"}
+,{"stream_name":"stderr","time":88.799873654,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 55231.01 examples/s]\n"}
+,{"stream_name":"stdout","time":88.884963211,"data":"17:44:29 data ar articles 14 passages 488 questions 900\n"}
+,{"stream_name":"stderr","time":92.735286188,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 99391.09 examples/s]\n"}
+,{"stream_name":"stdout","time":92.820457333,"data":"17:44:33 data ko articles 14 passages 488 questions 900\n"}
+,{"stream_name":"stderr","time":96.846893296,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 131638.78 examples/s]\n"}
+,{"stream_name":"stdout","time":96.930999876,"data":"17:44:37 data tr articles 15 passages 488 questions 900\n"}
+,{"stream_name":"stderr","time":100.734700596,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 106580.65 examples/s]\n"}
+,{"stream_name":"stdout","time":100.820610495,"data":"17:44:41 data vi articles 14 passages 488 questions 900\n"}
+,{"stream_name":"stderr","time":104.692738525,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 46957.00 examples/s]\n"}
+,{"stream_name":"stdout","time":104.778343998,"data":"17:44:45 data th articles 15 passages 488 questions 900\n"}
+,{"stream_name":"stderr","time":108.775178157,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 152810.33 examples/s]\n"}
+,{"stream_name":"stdout","time":108.852932442,"data":"17:44:49 data id articles 15 passages 488 questions 900\n"}
+,{"stream_name":"stderr","time":112.977472643,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 51060.11 examples/s]\n"}
+,{"stream_name":"stdout","time":113.06807631,"data":"17:44:53 data fa articles 16 passages 488 questions 900\n"}
+,{"stream_name":"stderr","time":116.888691629,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 46659.83 examples/s]\n"}
+,{"stream_name":"stdout","time":116.973949304,"data":"17:44:57 data ur articles 17 passages 488 questions 900\n"}
+,{"stream_name":"stderr","time":121.179016255,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 35522.20 examples/s]\n"}
+,{"stream_name":"stdout","time":121.267824472,"data":"17:45:02 data ta articles 14 passages 488 questions 900\n"}
+,{"stream_name":"stderr","time":125.178083298,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 43730.65 examples/s]\n"}
+,{"stream_name":"stdout","time":125.265549406,"data":"17:45:06 data te articles 13 passages 488 questions 900\n"}
+,{"stream_name":"stderr","time":128.66960624,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 113629.14 examples/s]\n"}
+,{"stream_name":"stdout","time":128.752209664,"data":"17:45:09 data yo articles 14 passages 488 questions 900\n"}
+,{"stream_name":"stdout","time":128.759964648,"data":"17:45:09 data done 120 s; common questions 900\n"}
+,{"stream_name":"stderr","time":132.228618751,"data":"\rGenerating test split:   0%|          | 0/4358 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 4358/4358 [00:00\u003c00:00, 572966.49 examples/s]\n"}
+,{"stream_name":"stderr","time":132.27402573,"data":"\rGenerating train split:   0%|          | 0/36718 [00:00\u003c?, ? examples/s]\rGenerating train split: 100%|██████████| 36718/36718 [00:00\u003c00:00, 816728.74 examples/s]\n"}
+,{"stream_name":"stderr","time":132.280693634,"data":"\rGenerating validation split:   0%|          | 0/3760 [00:00\u003c?, ? examples/s]\rGenerating validation split: 100%|██████████| 3760/3760 [00:00\u003c00:00, 612354.70 examples/s]\n"}
+,{"stream_name":"stdout","time":134.225727795,"data":"17:45:14 Llama-3.1-8B-C start token 128000 \u003c|begin_of_text|\u003e\n"}
+,{"stream_name":"stderr","time":139.959798586,"data":"[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (289076 \u003e 131072). Running this sequence through the model will result in indexing errors\n"}
+,{"stream_name":"stdout","time":144.759560884,"data":"17:45:25 Llama-3.1-8B-C jobs [('EN|0.01|mid|d1', 160, 0.0099), ('EN|0.01|mid|d2', 160, 0.0099), ('BAL21|0.1|bos|d1', 168, 0.0909), ('BAL21|0.1|bos|d2', 168, 0.0909)]\n"}
+,{"stream_name":"stderr","time":144.993501747,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stdout","time":272.40184398,"data":"17:47:33 Llama-3.1-8B-C loaded; GPU GB 1.96 | disk free GB 951.8\n"}
+,{"stream_name":"stdout","time":272.742095457,"data":"17:47:33 Llama-3.1-8B-C layer 0 q RTN relative weight error 0.1230\n"}
+,{"stream_name":"stdout","time":272.748343437,"data":"17:47:33 Llama-3.1-8B-C layer 0 k RTN relative weight error 0.1289\n"}
+,{"stream_name":"stdout","time":272.754222318,"data":"17:47:33 Llama-3.1-8B-C layer 0 v RTN relative weight error 0.1218\n"}
+,{"stream_name":"stdout","time":272.776961168,"data":"17:47:33 Llama-3.1-8B-C layer 0 o RTN relative weight error 0.1058\n"}
+,{"stream_name":"stdout","time":272.857743914,"data":"17:47:33 Llama-3.1-8B-C layer 0 gate RTN relative weight error 0.1044\n"}
+,{"stream_name":"stdout","time":272.936811476,"data":"17:47:33 Llama-3.1-8B-C layer 0 up RTN relative weight error 0.1032\n"}
+,{"stream_name":"stdout","time":273.013714535,"data":"17:47:33 Llama-3.1-8B-C layer 0 down RTN relative weight error 0.1044\n"}
+,{"stream_name":"stdout","time":274.603731373,"data":"17:47:35 Llama-3.1-8B-C base mode: 16 of 32 layers resident on the GPU\n"}
+,{"stream_name":"stdout","time":804.373867096,"data":"17:56:25 Llama-3.1-8B-C baseline BPB {'en': 0.7272, 'ru': 0.4829, 'hi': 0.4587, 'bn': 0.5072, 'sw': 1.3363, 'zh': 1.075, 'es': 0.8084, 'fr': 0.7171, 'de': 0.7692, 'ja': 0.7983, 'ar': 0.7415, 'ko': 0.9524, 'tr': 0.9283, 'vi': 0.7262, 'th': 0.4224, 'id': 0.8854, 'fa': 0.6784, 'ur': 0.7846, 'ta': 0.4439, 'te': 0.5196, 'yo': 1.7376} sec 529.8\n"}
+,{"stream_name":"stdout","time":1757.955828432,"data":"18:12:18 Llama-3.1-8B-C base mode: 16 of 32 layers resident on the GPU\n"}
+,{"stream_name":"stdout","time":1925.917471835,"data":"18:15:06 Llama-3.1-8B-C smoke layer 0 {'pass1': 51.3, 'chol': 23.3, 'gptq': 12.5, 'pass2': 18.7} elapsed 1917 gpu peak GB 13.25\n"}
+,{"stream_name":"stdout","time":2031.578962817,"data":"18:16:52 Llama-3.1-8B-C smoke layer 1 {'pass1': 102.8, 'chol': 46.3, 'gptq': 25.0, 'pass2': 37.3} elapsed 2023 gpu peak GB 13.25\n"}
+,{"stream_name":"stdout","time":2033.769328838,"data":"18:16:54 Llama-3.1-8B-C base mode: 16 of 32 layers resident on the GPU\n"}
+,{"stream_name":"stdout","time":2251.920921959,"data":"18:20:32 Llama-3.1-8B-C smoke gptq|EN|0.01|mid|d1    en=  1.91 ru=  2.30 hi=  4.81 bn= 13.17 sw=  5.84 | worst=17.20 mean=4.76 (21 langs) | no-start mean 26.33 | WikiText-2 no-start 6.52 start 6.92 (base 6.45 6.54) | 160s\n"}
+,{"stream_name":"stdout","time":2412.419836782,"data":"18:23:13 Llama-3.1-8B-C smoke gptq|EN|0.01|mid|d2    en=  0.69 ru=  2.49 hi=  3.78 bn=  9.44 sw=  4.74 | worst=12.53 mean=4.05 (21 langs) | no-start mean 16.87 | WikiText-2 no-start 15.13 start 6.93 (base 6.45 6.54) | 320s\n"}
+,{"stream_name":"stdout","time":2572.888953558,"data":"18:25:53 Llama-3.1-8B-C smoke gptq|BAL21|0.1|bos|d1  en=  0.05 ru=  0.38 hi= -0.02 bn=  0.71 sw=  0.48 | worst=1.17 mean=0.28 (21 langs) | no-start mean 349.94 | WikiText-2 no-start 1260.78 start 6.59 (base 6.45 6.54) | 481s\n"}
+,{"stream_name":"stdout","time":2733.494264534,"data":"18:28:34 Llama-3.1-8B-C smoke gptq|BAL21|0.1|bos|d2  en= -0.04 ru=  0.74 hi= -0.18 bn=  0.68 sw=  0.16 | worst=1.10 mean=0.30 (21 langs) | no-start mean 371.03 | WikiText-2 no-start 1780.19 start 6.59 (base 6.45 6.54) | 641s\n"}
+,{"stream_name":"stdout","time":2734.057412075,"data":"18:28:34 Llama-3.1-8B-C SMOKE OK 977.7 s\n"}
+,{"stream_name":"stdout","time":2846.756837459,"data":"18:30:27 Llama-3.1-8B-C full layer 0 {'pass1': 51.4, 'chol': 23.3, 'gptq': 12.5, 'pass2': 18.4} elapsed 2838 gpu peak GB 13.25\n"}
+,{"stream_name":"stdout","time":2952.837766016,"data":"18:32:13 Llama-3.1-8B-C full layer 1 {'pass1': 103.0, 'chol': 46.7, 'gptq': 25.0, 'pass2': 36.9} elapsed 2944 gpu peak GB 13.25\n"}
+,{"stream_name":"stdout","time":3058.710517355,"data":"18:33:59 Llama-3.1-8B-C full layer 2 {'pass1': 154.6, 'chol': 69.8, 'gptq': 37.6, 'pass2': 55.4} elapsed 3050 gpu peak GB 13.25\n"}
+,{"stream_name":"stdout","time":3164.363829837,"data":"18:35:45 Llama-3.1-8B-C full layer 3 {'pass1': 206.1, 'chol': 93.2, 'gptq': 50.1, 'pass2': 73.5} elapsed 3155 gpu peak GB 13.25\n"}
+,{"stream_name":"stdout","time":3270.455151759,"data":"18:37:31 Llama-3.1-8B-C full layer 4 {'pass1': 257.6, 'chol': 116.6, 'gptq': 62.6, 'pass2': 92.1} elapsed 3262 gpu peak GB 13.25\n"}
+,{"stream_name":"stdout","time":3376.436960415,"data":"18:39:17 Llama-3.1-8B-C full layer 5 {'pass1': 309.0, 'chol': 139.9, 'gptq': 75.3, 'pass2': 110.6} elapsed 3368 gpu peak GB 13.25\n"}
+,{"stream_name":"stdout","time":3482.396994453,"data":"18:41:03 Llama-3.1-8B-C full layer 6 {'pass1': 360.5, 'chol': 163.3, 'gptq': 87.8, 'pass2': 129.1} elapsed 3473 gpu peak GB 13.25\n"}
+,{"stream_name":"stdout","time":3588.380156098,"data":"18:42:49 Llama-3.1-8B-C full layer 7 {'pass1': 411.8, 'chol': 186.6, 'gptq': 100.4, 'pass2': 147.6} elapsed 3579 gpu peak GB 13.25\n"}
+,{"stream_name":"stdout","time":3694.737590271,"data":"18:44:35 Llama-3.1-8B-C full layer 8 {'pass1': 463.2, 'chol': 210.2, 'gptq': 113.0, 'pass2': 166.4} elapsed 3686 gpu peak GB 13.25\n"}
+,{"stream_name":"stdout","time":3800.992019031,"data":"18:46:21 Llama-3.1-8B-C full layer 9 {'pass1': 514.9, 'chol': 233.6, 'gptq': 125.6, 'pass2': 184.8} elapsed 3792 gpu peak GB 13.25\n"}
+,{"stream_name":"stdout","time":3907.204196048,"data":"18:48:07 Llama-3.1-8B-C full layer 10 {'pass1': 566.3, 'chol': 257.1, 'gptq': 138.1, 'pass2': 203.6} elapsed 3898 gpu peak GB 13.25\n"}
+,{"stream_name":"stdout","time":4013.490016961,"data":"18:49:54 Llama-3.1-8B-C full layer 11 {'pass1': 617.6, 'chol': 280.7, 'gptq': 150.7, 'pass2': 222.2} elapsed 4005 gpu peak GB 13.25\n"}
+,{"stream_name":"stdout","time":4119.784465183,"data":"18:51:40 Llama-3.1-8B-C full layer 12 {'pass1': 669.2, 'chol': 304.1, 'gptq': 163.2, 'pass2': 240.9} elapsed 4111 gpu peak GB 13.25\n"}
+,{"stream_name":"stdout","time":4226.106006026,"data":"18:53:26 Llama-3.1-8B-C full layer 13 {'pass1': 720.9, 'chol': 327.5, 'gptq': 175.7, 'pass2': 259.5} elapsed 4217 gpu peak GB 13.25\n"}
+,{"stream_name":"stdout","time":4332.106617102,"data":"18:55:12 Llama-3.1-8B-C full layer 14 {'pass1': 772.3, 'chol': 350.8, 'gptq': 188.3, 'pass2': 278.1} elapsed 4323 gpu peak GB 13.25\n"}
+,{"stream_name":"stdout","time":4438.29066556,"data":"18:56:59 Llama-3.1-8B-C full layer 15 {'pass1': 823.8, 'chol': 374.2, 'gptq': 200.9, 'pass2': 296.7} elapsed 4429 gpu peak GB 13.25\n"}
+,{"stream_name":"stdout","time":4544.58708328,"data":"18:58:45 Llama-3.1-8B-C full layer 16 {'pass1': 875.3, 'chol': 397.7, 'gptq': 213.5, 'pass2': 315.2} elapsed 4536 gpu peak GB 13.25\n"}
+,{"stream_name":"stdout","time":4650.931680829,"data":"19:00:31 Llama-3.1-8B-C full layer 17 {'pass1': 926.8, 'chol': 421.3, 'gptq': 226.1, 'pass2': 333.8} elapsed 4642 gpu peak GB 13.25\n"}
+,{"stream_name":"stdout","time":4757.02241355,"data":"19:02:17 Llama-3.1-8B-C full layer 18 {'pass1': 978.2, 'chol': 444.6, 'gptq': 238.8, 'pass2': 352.5} elapsed 4748 gpu peak GB 13.25\n"}
+,{"stream_name":"stdout","time":4863.276380527,"data":"19:04:04 Llama-3.1-8B-C full layer 19 {'pass1': 1029.8, 'chol': 468.1, 'gptq': 251.4, 'pass2': 371.0} elapsed 4854 gpu peak GB 13.25\n"}
+,{"stream_name":"stdout","time":4969.507477529,"data":"19:05:50 Llama-3.1-8B-C full layer 20 {'pass1': 1081.4, 'chol': 491.4, 'gptq': 263.9, 'pass2': 389.5} elapsed 4961 gpu peak GB 13.25\n"}
+,{"stream_name":"stdout","time":5075.599574695,"data":"19:07:36 Llama-3.1-8B-C full layer 21 {'pass1': 1132.9, 'chol': 514.7, 'gptq': 276.5, 'pass2': 408.2} elapsed 5067 gpu peak GB 13.25\n"}
+,{"stream_name":"stdout","time":5181.717020656,"data":"19:09:22 Llama-3.1-8B-C full layer 22 {'pass1': 1184.3, 'chol': 538.2, 'gptq': 289.0, 'pass2': 426.7} elapsed 5173 gpu peak GB 13.25\n"}
+,{"stream_name":"stdout","time":5287.815426005,"data":"19:11:08 Llama-3.1-8B-C full layer 23 {'pass1': 1235.8, 'chol': 561.5, 'gptq': 301.6, 'pass2': 445.3} elapsed 5279 gpu peak GB 13.25\n"}
+,{"stream_name":"stdout","time":5393.873900836,"data":"19:12:54 Llama-3.1-8B-C full layer 24 {'pass1': 1287.3, 'chol': 584.9, 'gptq': 314.2, 'pass2': 463.9} elapsed 5385 gpu peak GB 13.25\n"}
+,{"stream_name":"stdout","time":5500.017207287,"data":"19:14:40 Llama-3.1-8B-C full layer 25 {'pass1': 1338.8, 'chol': 608.3, 'gptq': 326.7, 'pass2': 482.5} elapsed 5491 gpu peak GB 13.25\n"}
+,{"stream_name":"stdout","time":5605.792933874,"data":"19:16:26 Llama-3.1-8B-C full layer 26 {'pass1': 1390.4, 'chol': 631.7, 'gptq': 339.3, 'pass2': 500.7} elapsed 5597 gpu peak GB 13.25\n"}
+,{"stream_name":"stdout","time":5713.324977932,"data":"19:18:14 Llama-3.1-8B-C full layer 27 {'pass1': 1442.0, 'chol': 655.6, 'gptq': 352.1, 'pass2': 519.7} elapsed 5704 gpu peak GB 13.25\n"}
+,{"stream_name":"stdout","time":5819.984454043,"data":"19:20:00 Llama-3.1-8B-C full layer 28 {'pass1': 1493.4, 'chol': 679.4, 'gptq': 364.7, 'pass2': 538.4} elapsed 5811 gpu peak GB 13.25\n"}
+,{"stream_name":"stdout","time":5926.279258709,"data":"19:21:47 Llama-3.1-8B-C full layer 29 {'pass1': 1545.0, 'chol': 702.8, 'gptq': 377.3, 'pass2': 557.1} elapsed 5917 gpu peak GB 13.25\n"}
+,{"stream_name":"stdout","time":6032.927491631,"data":"19:23:33 Llama-3.1-8B-C full layer 30 {'pass1': 1596.7, 'chol': 726.4, 'gptq': 389.9, 'pass2': 575.7} elapsed 6024 gpu peak GB 13.25\n"}
+,{"stream_name":"stdout","time":6139.567973965,"data":"19:25:20 Llama-3.1-8B-C full layer 31 {'pass1': 1648.5, 'chol': 750.0, 'gptq': 402.5, 'pass2': 594.3} elapsed 6131 gpu peak GB 13.25\n"}
+,{"stream_name":"stdout","time":7647.485418851,"data":"19:50:28 Llama-3.1-8B-C full gptq|EN|0.01|mid|d1    en=  3.18 ru=  5.47 hi= 10.38 bn= 22.12 sw= 13.80 | worst=29.90 mean=10.21 (21 langs) | no-start mean 25.51 | WikiText-2 no-start 8.24 start 6.79 (base 6.17 6.24) | 1507s\n"}
+,{"stream_name":"stdout","time":9152.997322931,"data":"20:15:33 Llama-3.1-8B-C full gptq|EN|0.01|mid|d2    en=  3.07 ru=  5.09 hi=  8.90 bn= 20.46 sw= 13.01 | worst=25.43 mean=9.85 (21 langs) | no-start mean 21.45 | WikiText-2 no-start 10.67 start 6.77 (base 6.17 6.24) | 3012s\n"}
+,{"stream_name":"stdout","time":10653.073199173,"data":"20:40:33 Llama-3.1-8B-C full gptq|BAL21|0.1|bos|d1  en=  1.81 ru=  1.77 hi=  2.07 bn=  3.13 sw=  3.12 | worst=4.29 mean=2.25 (21 langs) | no-start mean 388.35 | WikiText-2 no-start 17451.37 start 6.60 (base 6.17 6.24) | 4512s\n"}
+,{"stream_name":"stdout","time":12150.805266886,"data":"21:05:31 Llama-3.1-8B-C full gptq|BAL21|0.1|bos|d2  en=  1.91 ru=  1.79 hi=  2.34 bn=  3.04 sw=  3.21 | worst=4.19 mean=2.37 (21 langs) | no-start mean 389.85 | WikiText-2 no-start 57647.38 start 6.57 (base 6.17 6.24) | 6010s\n"}
+,{"stream_name":"stdout","time":12151.619877973,"data":"21:05:32 Llama-3.1-8B-C DONE; total elapsed 12143\n"}
+,{"stream_name":"stdout","time":12153.114916243,"data":"21:05:33 ALL DONE 12144 s\n"}
+,{"stream_name":"stderr","time":12162.792489527,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":12162.792531005,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":12163.149147179,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":12163.149192556,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":12164.883721785,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":12166.117273103,"data":"[NbConvertApp] Writing 539876 bytes to __results__.html\n"}
+]

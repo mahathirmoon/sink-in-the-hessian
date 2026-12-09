@@ -1,0 +1,12 @@
+{
+ "written": "2026-11-18T00:45 local, BEFORE any Mistral-7B or Gemma-2-2B GPTQ/RTN harm result exists (runs s4/s5/s6 and r3 not yet started)",
+ "basis": "G3 kappa-bar (attention input, layers 1, L/4, L/2, damp 0.01, deployment with BOS, mean over 20 non-English languages)",
+ "kbar_EN_mid": {"Qwen3-0.6B": 2.12, "Llama-3.2-1B": 2.22, "Qwen3-1.7B": 2.11, "Gemma-2-2B": 3.10, "Llama-3.2-3B": 2.21, "Qwen3-4B": 2.14, "Mistral-7B": 1.47, "Llama-3.1-8B": 2.02},
+ "kbar_BAL21_mid_vs_bos": {"Gemma-2-2B": [3.81, 1.17], "others": "change <= 0.06"},
+ "predictions": [
+  "P1: Mistral-7B English-mid GPTQ is less harmful (vs RTN) than Llama-3.1-8B English-mid GPTQ (lowest kappa-bar of all models).",
+  "P2: Gemma-2-2B English-mid GPTQ is harmful vs RTN in many languages (highest kappa-bar).",
+  "P3: For Gemma-2-2B, BOS-format calibration reduces harm much more than for Qwen (kappa-bar drops 3.81 -> 1.17 for BAL21, 3.10 -> 2.21 for EN).",
+  "P4: For Gemma-2-2B, BAL21-mid is NOT better than EN-mid (kappa-bar 3.81 vs 3.10); BAL21-bos is the best condition."
+ ]
+}

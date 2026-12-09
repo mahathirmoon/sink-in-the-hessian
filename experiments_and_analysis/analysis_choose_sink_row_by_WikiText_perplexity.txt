@@ -1,0 +1,59 @@
+== Part 1. Keep or drop the sink row: does English WikiText-2 perplexity (with start token) pick the same as FLORES?
+   dFLORES = D(sink removed) - D(sink kept) over 21 languages; >0 means keeping is better.  [95% CI]  * = CI excludes 0
+   model                    setting                   dFLORES                 CI  dBangla      dWT   dWT-nb  WikiText agrees?
+   Gemma-2-2B               asymmetric                  +0.14 [ -0.00, +0.28]     +0.28   +0.079   -1.865  yes
+   Llama-3.1-8B             asymmetric                  +4.15 [ +3.07, +5.54]*    +7.78   +0.207 -9474.445  yes
+   Llama-3.2-1B             asymmetric                  +7.72 [ +4.77,+11.64]*   +21.58   +0.738 -4123.182  yes
+   Llama-3.2-1B             asymmetric + act-order     +25.23 [+18.72,+33.67]*   +62.05   +2.547 -826.052  yes
+   Llama-3.2-1B             symmetric                  +10.33 [ +6.92,+14.75]*   +28.17   +0.918 -4364.672  yes
+   Llama-3.2-1B             symmetric + act-order      +48.28 [+35.93,+64.10]*  +105.76   +5.668   -3.243  yes
+   Llama-3.2-1B-Instruct    asymmetric                 -11.11 [-17.65, -5.28]*   -25.38  -14.490  -38.349  yes
+   Llama-3.2-1B-Instruct    asymmetric + act-order     -10.39 [-16.02, -5.31]*   -18.94   -0.987  -44.482  yes
+   Llama-3.2-1B-Instruct    symmetric                  -39.42 [-48.44,-30.65]*   -86.92  -25.574 -277.222  yes
+   Llama-3.2-1B-Instruct    symmetric + act-order       -5.50 [ -9.77, -1.73]*   -14.23   -2.080  -38.705  yes
+   Llama-3.2-3B             asymmetric                  +3.09 [ +2.20, +4.26]*    +5.67   +0.287 -3956.806  yes
+   Llama-3.2-3B             asymmetric + act-order      +6.34 [ +4.64, +8.58]*   +12.69   +0.553 -720.054  yes
+   Llama-3.2-3B             symmetric                   +4.60 [ +3.22, +6.39]*    +9.60   +0.425 -1422.128  yes
+   Llama-3.2-3B             symmetric + act-order       +7.71 [ +5.42,+10.83]*   +16.63   +0.614 -135.286  yes
+   Qwen2.5-1.5B-Instruct    asymmetric                  +2.60 [ +2.12, +3.12]*    +4.04   +0.180   +0.184  yes
+   Qwen2.5-1.5B-Instruct    asymmetric + act-order      +1.15 [ +0.44, +1.77]*    -0.84   +0.164   +0.242  yes
+   Qwen2.5-1.5B-Instruct    symmetric                   +4.12 [ +3.48, +4.88]*    +5.70   +0.439   +0.487  yes
+   Qwen2.5-1.5B-Instruct    symmetric + act-order       +2.19 [ +1.43, +2.99]*    +0.57   +0.416   +0.451  yes
+   Qwen3-0.6B               asymmetric                  +4.82 [ +3.69, +6.08]*    +9.54   +1.053   +1.045  yes
+   Qwen3-1.7B               asymmetric                  +3.39 [ +2.78, +4.08]*    +5.62   +0.516   +0.427  yes
+   Qwen3-1.7B               asymmetric + act-order      +1.62 [ +1.28, +1.99]*    +2.82   +0.188   +0.085  yes
+   Qwen3-1.7B               symmetric                   +3.10 [ +2.67, +3.55]*    +4.45   +0.562   +0.333  yes
+   Qwen3-1.7B               symmetric + act-order       +2.88 [ +2.26, +3.55]*    +5.22   +0.479   +0.152  yes
+
+   WikiText picks the FLORES-better option in 23 / 23 cases; in 22 / 22 cases where FLORES difference is significant.
+   WikiText picks the Bangla-better option in 22 / 23 cases.
+   Keeping the sink row is FLORES-better in 19 / 23 cases (significant in 18).
+
+== Part 2. Pick the calibration format by WikiText among ALL formats tried for that model x setting
+   regret = D(format WikiText picks) - D(best format on FLORES); compared with always using 'start token, sink row kept'
+   model                    setting                  WikiText picks                     FLORES best                         regret keep-regret
+   Gemma-2-2B               asymmetric               start token, sink row kept         start token, sink row kept            0.00       0.00
+   Llama-3.1-8B             asymmetric               body + sink row                    start token, sink row kept            0.13       0.00
+   Llama-3.2-1B             asymmetric               body + sink row                    start token, sink row kept            0.42       0.00
+   Llama-3.2-1B             asymmetric + act-order   body + sink row                    start token, sink row kept            0.63       0.00
+   Llama-3.2-1B             symmetric                start token, sink row kept         start token, sink row kept            0.00       0.00
+   Llama-3.2-1B             symmetric + act-order    start token, sink row kept         start token, sink row kept            0.00       0.00
+   Llama-3.2-1B-Instruct    asymmetric               start token, sink row removed      start token, sink row removed         0.00      11.11
+   Llama-3.2-1B-Instruct    asymmetric + act-order   start token, sink row removed      start token, sink row removed         0.00      10.39
+   Llama-3.2-1B-Instruct    symmetric                start token, sink row removed      start token, sink row removed         0.00      39.42
+   Llama-3.2-1B-Instruct    symmetric + act-order    start token, sink row removed      body + sink row                       1.16       6.65
+   Llama-3.2-3B             asymmetric               start token, sink row kept         start token, sink row kept            0.00       0.00
+   Llama-3.2-3B             asymmetric + act-order   start token, sink row kept         start token, sink row kept            0.00       0.00
+   Llama-3.2-3B             symmetric                body + sink row                    start token, sink row kept            0.10       0.00
+   Llama-3.2-3B             symmetric + act-order    start token, sink row kept         start token, sink row kept            0.00       0.00
+   Qwen2.5-1.5B-Instruct    asymmetric               start token, sink row kept         start token, sink row kept            0.00       0.00
+   Qwen2.5-1.5B-Instruct    asymmetric + act-order   start token, sink row kept         body + sink row x 1/4                 0.47       0.47
+   Qwen2.5-1.5B-Instruct    symmetric                body + sink row                    start token, sink row kept            0.55       0.00
+   Qwen2.5-1.5B-Instruct    symmetric + act-order    body + sink row x 1/4              no start token                        1.36       1.76
+   Qwen3-0.6B               asymmetric               start token, sink row kept         start token, sink row kept            0.00       0.00
+   Qwen3-1.7B               asymmetric               start token, sink row kept         start token, sink row kept            0.00       0.00
+   Qwen3-1.7B               asymmetric + act-order   body + sink row                    start token, sink row kept            0.04       0.00
+   Qwen3-1.7B               symmetric                body + sink row                    body + sink row                       0.00       0.07
+   Qwen3-1.7B               symmetric + act-order    start token, sink row kept         start token, sink row kept            0.00       0.00
+
+   mean regret: WikiText choice 0.21 | always keep sink row 3.04  (D points, 23 model x setting cells)

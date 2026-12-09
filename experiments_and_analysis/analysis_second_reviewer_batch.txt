@@ -1,0 +1,73 @@
+== 1. Sink-row weight and cap (mean D %, 21 FLORES languages; lower is better)
+   model                  setting              full removed    x1/4    x1/2     cap     RTN  cap - removed [95% CI]
+   Llama-3.2-1B-Instruct  asymmetric          23.10   11.99   16.01   19.44   11.67   13.14   -0.32 [-0.60, -0.05]*
+   Llama-3.2-1B-Instruct  asym + act-order    23.21   12.82   19.48   19.29   11.01   13.14   -1.81 [-3.12, -0.59]*
+   Llama-3.2-1B-Instruct  symmetric           54.46   15.04   30.40   41.43   13.74   18.41   -1.29 [-1.69, -0.98]*
+   Llama-3.2-1B-Instruct  sym + act-order     19.03   13.53   15.89   10.51   12.11   18.41   -1.42 [-1.97, -0.90]*
+   Llama-3.2-1B           asymmetric          10.78   18.50   11.69   10.85   14.41   17.90   -4.09 [-5.60, -2.93]*
+   Llama-3.2-1B           asym + act-order    10.29   35.52   11.22   10.60   13.15   17.90  -22.37 [-29.13, -16.90]*
+   Qwen3-1.7B             asymmetric           8.10   11.50    9.74     nan    8.70    7.70   -2.80 [-3.41, -2.27]*
+   Qwen3-1.7B             asym + act-order     7.38    9.00    7.67     nan    7.52    7.70   -1.48 [-1.84, -1.16]*
+   OLMo-2-1B              asymmetric           9.23    8.91    8.87     nan    8.56    8.66   -0.34 [-0.61, -0.10]*
+   OLMo-2-1B              asym + act-order     8.15    8.38    8.26     nan    8.15    8.66   -0.23 [-0.46, +0.00]
+   cap better than removal in 10 / 10 cells (significantly in 9); cap better than full row in 6 / 10
+
+== 2a. Three-way choice by English WikiText perplexity (with start token) among full / cap / removed
+   Llama-3.2-1B-Instruct  asymmetric        picks cap      best cap      OK (loss 0.00)
+   Llama-3.2-1B-Instruct  asym + act-order  picks cap      best cap      OK (loss 0.00)
+   Llama-3.2-1B-Instruct  symmetric         picks cap      best cap      OK (loss 0.00)
+   Llama-3.2-1B-Instruct  sym + act-order   picks cap      best cap      OK (loss 0.00)
+   Llama-3.2-1B           asymmetric        picks full     best full     OK (loss 0.00)
+   Llama-3.2-1B           asym + act-order  picks full     best full     OK (loss 0.00)
+   Qwen3-1.7B             asymmetric        picks full     best full     OK (loss 0.00)
+   Qwen3-1.7B             asym + act-order  picks full     best full     OK (loss 0.00)
+   OLMo-2-1B              asymmetric        picks removed  best cap      MISS (loss 0.34)
+   OLMo-2-1B              asym + act-order  picks full     best cap      MISS (loss 0.00)
+   best option chosen in 8 / 10 cells; mean loss 0.03 D
+
+== 2b. Frozen keep/remove rule on held-out models (rule fixed before the runs)
+   OLMo-2-1B        asymmetric        keep   9.23 remove   8.91 diff  -0.32 [-0.59, -0.08]* | rule remove truth remove CORRECT | held-out wiki agrees | Bangla disagrees
+   OLMo-2-1B        asym + act-order  keep   8.15 remove   8.38 diff  +0.23 [-0.07, +0.55]  | rule keep   truth keep   CORRECT | held-out wiki agrees | Bangla disagrees
+   SmolLM2-1.7B     asymmetric        keep  10.69 remove  10.69 diff  +0.00 [-0.32, +0.36]  | rule keep   truth keep   CORRECT | held-out wiki agrees | Bangla disagrees
+   SmolLM2-1.7B     asym + act-order  keep  13.15 remove  13.24 diff  +0.09 [-0.23, +0.43]  | rule keep   truth keep   CORRECT | held-out wiki disagrees | Bangla agrees
+   Granite-3.3-2B   asymmetric        keep   5.97 remove   4.08 diff  -1.89 [-2.86, -0.81]* | rule remove truth remove CORRECT | held-out wiki agrees | Bangla agrees
+   Granite-3.3-2B   asym + act-order  keep   8.49 remove  83.62 diff +75.13 [+63.11, +88.92]* | rule keep   truth keep   CORRECT | held-out wiki agrees | Bangla agrees
+   significant cells: 3 / 3 correct; all cells: 6 / 6 correct (non-significant cells are near-ties)
+
+== 3. Bangla->English translation: share of outputs written mainly in Bengali script (Llama-3.2-1B-Instruct, 30 passages)
+   base                           Bengali-script outputs    0% | chrF bn->en  34.8 en->bn  24.9 en->hi  38.5
+   rtn                            Bengali-script outputs   30% | chrF bn->en  13.9 en->bn  14.1 en->hi  26.3
+   gptq|EN|0.01|bos|d0            Bengali-script outputs    7% | chrF bn->en  30.8 en->bn  19.6 en->hi  32.9
+   gptq|EN|0.01|bos-1|d0          Bengali-script outputs  100% | chrF bn->en   0.2 en->bn  17.0 en->hi  31.9
+   gptq|EN|0.01|bosA0.25|d0       Bengali-script outputs   47% | chrF bn->en  19.0 en->bn  18.5 en->hi  28.2
+   gptq|EN|0.01|bosA0.5|d0        Bengali-script outputs    3% | chrF bn->en  33.0 en->bn  18.3 en->hi  33.2
+   gptq|EN|0.01|bosC4|d0          Bengali-script outputs   17% | chrF bn->en  21.0 en->bn  17.1 en->hi  27.2
+   gptq_act|EN|0.01|bos|d0        Bengali-script outputs   33% | chrF bn->en  26.4 en->bn  21.3 en->hi  31.1
+   gptq_act|EN|0.01|bos-1|d0      Bengali-script outputs    7% | chrF bn->en  32.2 en->bn  17.6 en->hi  31.1
+   gptq_act|EN|0.01|bosA0.25|d0   Bengali-script outputs   80% | chrF bn->en   7.9 en->bn  20.1 en->hi  30.4
+   gptq_act|EN|0.01|bosA0.5|d0    Bengali-script outputs    3% | chrF bn->en  39.1 en->bn  20.2 en->hi  29.3
+   gptq_act|EN|0.01|bosC4|d0      Bengali-script outputs   70% | chrF bn->en   7.5 en->bn  15.9 en->hi  23.2
+   rtn_sym                        Bengali-script outputs   97% | chrF bn->en   1.1 en->bn  14.0 en->hi  24.3
+   gptq_sym|EN|0.01|bos|d0        Bengali-script outputs   80% | chrF bn->en   2.8 en->bn   3.3 en->hi   6.6
+   gptq_sym|EN|0.01|bos-1|d0      Bengali-script outputs  100% | chrF bn->en   0.2 en->bn  14.4 en->hi  20.8
+   gptq_sym|EN|0.01|bosA0.25|d0   Bengali-script outputs   80% | chrF bn->en   6.5 en->bn  13.9 en->hi  30.1
+   gptq_sym|EN|0.01|bosA0.5|d0    Bengali-script outputs   67% | chrF bn->en  10.9 en->bn  15.2 en->hi  28.1
+   gptq_sym|EN|0.01|bosC4|d0      Bengali-script outputs   63% | chrF bn->en  10.2 en->bn  14.7 en->hi  22.5
+   gptq_sym_act|EN|0.01|bos|d0    Bengali-script outputs   73% | chrF bn->en   8.4 en->bn  19.9 en->hi  31.7
+   gptq_sym_act|EN|0.01|bos-1|d0  Bengali-script outputs   13% | chrF bn->en  25.6 en->bn  17.1 en->hi  29.9
+   gptq_sym_act|EN|0.01|bosA0.25|d0 Bengali-script outputs   53% | chrF bn->en  16.9 en->bn  18.8 en->hi  31.2
+   gptq_sym_act|EN|0.01|bosA0.5|d0 Bengali-script outputs    7% | chrF bn->en  27.3 en->bn  19.5 en->hi  27.5
+   gptq_sym_act|EN|0.01|bosC4|d0  Bengali-script outputs   20% | chrF bn->en  20.1 en->bn  17.2 en->hi  23.0
+
+== 4a. Sink strength at layer 1 down_proj (no quantization)
+   Llama-3.2-1B             n*kappa   7.62e+05 | sink share of trace 0.9952 | start rows max |diff| 0.0e+00 | alpha* 1.3e-06
+   Llama-3.2-1B-Instruct    n*kappa        291 | sink share of trace 0.9935 | start rows max |diff| 0.0e+00 | alpha* 3.4e-03
+   Qwen3-1.7B               n*kappa   5.21e+04 | sink share of trace 0.3116 | start rows max |diff| 0.0e+00 | alpha* 1.9e-05
+   Qwen2.5-1.5B-Instruct    n*kappa   8.74e+05 | sink share of trace 0.9964 | start rows max |diff| 0.0e+00 | alpha* 1.1e-06
+
+== 4b. Language coverage (English calibration, layer-1 attention input) vs per-language damage of standard GPTQ;
+       partial Spearman controls for tokens per byte (a tokenization confound)
+   Llama-3.2-1B             rho(coverage, damage) +0.89 | rho(tokens/byte, damage) +0.39 | partial rho given tokens/byte +0.89 | Bangla rank 3/21
+   Qwen3-1.7B               rho(coverage, damage) +0.66 | rho(tokens/byte, damage) +0.47 | partial rho given tokens/byte +0.63 | Bangla rank 3/21
+   Llama-3.2-1B-Instruct    rho(coverage, damage) +0.71 | rho(tokens/byte, damage) +0.13 | partial rho given tokens/byte +0.70 | Bangla rank 3/21
+   Qwen2.5-1.5B-Instruct    rho(coverage, damage) +0.84 | rho(tokens/byte, damage) +0.44 | partial rho given tokens/byte +0.86 | Bangla rank 3/21

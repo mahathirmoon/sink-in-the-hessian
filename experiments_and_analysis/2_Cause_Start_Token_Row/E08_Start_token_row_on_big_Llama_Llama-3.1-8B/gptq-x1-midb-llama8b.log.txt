@@ -1,0 +1,165 @@
+15:24:36 device cuda Tesla T4 torch 2.11.0+cu130 transformers 5.20.2
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 25100.23 examples/s]
+15:24:48 data en articles 259 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 41466.18 examples/s]
+15:24:52 data ru articles 51 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 41227.96 examples/s]
+15:24:55 data hi articles 52 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 43387.86 examples/s]
+15:25:00 data bn articles 51 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 143041.82 examples/s]
+15:25:03 data sw articles 61 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 65978.15 examples/s]
+15:25:06 data zh articles 13 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 93583.40 examples/s]
+15:25:10 data es articles 15 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 140748.46 examples/s]
+15:25:13 data fr articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 97718.71 examples/s]
+15:25:16 data de articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 94896.14 examples/s]
+15:25:20 data ja articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 47273.97 examples/s]
+15:25:23 data ar articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 94850.84 examples/s]
+15:25:27 data ko articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 138573.24 examples/s]
+15:25:31 data tr articles 15 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 101371.55 examples/s]
+15:25:34 data vi articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 49666.78 examples/s]
+15:25:38 data th articles 15 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 150783.85 examples/s]
+15:25:42 data id articles 15 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 40236.13 examples/s]
+15:25:45 data fa articles 16 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 48907.46 examples/s]
+15:25:48 data ur articles 17 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 35927.57 examples/s]
+15:25:52 data ta articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 41251.39 examples/s]
+15:25:56 data te articles 13 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 111415.65 examples/s]
+15:25:59 data yo articles 14 passages 488 questions 900
+15:25:59 data done 119 s; common questions 900
+
+Generating test split:   0%|          | 0/4358 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 4358/4358 [00:00<00:00, 551812.13 examples/s]
+
+Generating train split:   0%|          | 0/36718 [00:00<?, ? examples/s]
+Generating train split: 100%|██████████| 36718/36718 [00:00<00:00, 775772.99 examples/s]
+
+Generating validation split:   0%|          | 0/3760 [00:00<?, ? examples/s]
+Generating validation split: 100%|██████████| 3760/3760 [00:00<00:00, 543644.49 examples/s]
+15:26:03 Llama-3.1-8B-x1 start token 128000 <|begin_of_text|>
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (289076 > 131072). Running this sequence through the model will result in indexing errors
+15:26:11 Llama-3.1-8B-x1 alt start token 198 'Ċ'
+15:26:11 Llama-3.1-8B-x1 row weight per job (None = all rows, weight 1) [('EN|0.01|mid|d0', 160, None), ('EN|0.01|midB|d0', 161, 81920), ('EN|0.01|bos-1|d0', 160, 81760)]
+15:26:11 Llama-3.1-8B-x1 jobs [('EN|0.01|mid|d0', 160, 0.0099), ('EN|0.01|midB|d0', 161, 0.0099), ('EN|0.01|bos-1|d0', 160, 0.0099)]
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+15:28:18 Llama-3.1-8B-x1 loaded; GPU GB 1.96 | disk free GB 2499.5
+15:28:18 Llama-3.1-8B-x1 layer 0 q RTN relative weight error 0.1230
+15:28:18 Llama-3.1-8B-x1 layer 0 k RTN relative weight error 0.1289
+15:28:18 Llama-3.1-8B-x1 layer 0 v RTN relative weight error 0.1218
+15:28:18 Llama-3.1-8B-x1 layer 0 o RTN relative weight error 0.1058
+15:28:18 Llama-3.1-8B-x1 layer 0 gate RTN relative weight error 0.1044
+15:28:18 Llama-3.1-8B-x1 layer 0 up RTN relative weight error 0.1032
+15:28:18 Llama-3.1-8B-x1 layer 0 down RTN relative weight error 0.1044
+15:28:20 Llama-3.1-8B-x1 base mode: 16 of 32 layers resident on the GPU
+15:36:52 Llama-3.1-8B-x1 baseline BPB {'en': 0.7272, 'ru': 0.4829, 'hi': 0.4587, 'bn': 0.5072, 'sw': 1.3363, 'zh': 1.075, 'es': 0.8084, 'fr': 0.7171, 'de': 0.7692, 'ja': 0.7983, 'ar': 0.7415, 'ko': 0.9524, 'tr': 0.9283, 'vi': 0.7262, 'th': 0.4224, 'id': 0.8854, 'fa': 0.6784, 'ur': 0.7846, 'ta': 0.4439, 'te': 0.5196, 'yo': 1.7376} sec 512.3
+15:52:13 Llama-3.1-8B-x1 base mode: 16 of 32 layers resident on the GPU
+15:53:13 Llama-3.1-8B-x1 smoke premise: start-token rows at layer 0 identical across windows, max |diff| 0.0 EN|0.01|bos-1|d0
+15:54:31 Llama-3.1-8B-x1 smoke layer 0 {'pass1': 37.7, 'chol': 16.8, 'gptq': 9.9, 'pass2': 13.4} elapsed 1831 gpu peak GB 13.25
+15:55:48 Llama-3.1-8B-x1 smoke layer 1 {'pass1': 75.5, 'chol': 33.2, 'gptq': 19.8, 'pass2': 26.4} elapsed 1908 gpu peak GB 13.25
+15:55:50 Llama-3.1-8B-x1 base mode: 16 of 32 layers resident on the GPU
+15:59:27 Llama-3.1-8B-x1 smoke gptq|EN|0.01|mid|d0    en=  0.91 ru=  2.74 hi=  4.55 bn=  8.54 sw=  7.65 | worst=10.83 mean=3.97 (21 langs) | no-start mean 28.35 | WikiText-2 no-start 9.14 start 6.94 (base 6.45 6.54) | 160s
+16:02:07 Llama-3.1-8B-x1 smoke gptq|EN|0.01|midB|d0   en=  0.15 ru=  0.63 hi=  0.55 bn=  2.45 sw=  0.29 | worst=2.76 mean=0.80 (21 langs) | no-start mean 3.16 | WikiText-2 no-start 6.83 start 6.55 (base 6.45 6.54) | 320s
+16:04:46 Llama-3.1-8B-x1 smoke gptq|EN|0.01|bos-1|d0  en=  0.13 ru=  1.69 hi=  2.40 bn=  5.97 sw=  3.23 | worst=9.31 mean=2.68 (21 langs) | no-start mean 2.32 | WikiText-2 no-start 6.69 start 6.74 (base 6.45 6.54) | 478s
+16:04:46 Llama-3.1-8B-x1 SMOKE OK 755.0 s
+16:04:51 Llama-3.1-8B-x1 full premise: start-token rows at layer 0 identical across windows, max |diff| 0.0 EN|0.01|bos-1|d0
+16:06:08 Llama-3.1-8B-x1 full layer 0 {'pass1': 37.6, 'chol': 16.4, 'gptq': 9.8, 'pass2': 13.2} elapsed 2529 gpu peak GB 13.25
+16:07:26 Llama-3.1-8B-x1 full layer 1 {'pass1': 75.4, 'chol': 32.9, 'gptq': 19.6, 'pass2': 26.6} elapsed 2606 gpu peak GB 13.25
+16:08:43 Llama-3.1-8B-x1 full layer 2 {'pass1': 113.1, 'chol': 49.4, 'gptq': 29.4, 'pass2': 39.9} elapsed 2684 gpu peak GB 13.25
+16:10:01 Llama-3.1-8B-x1 full layer 3 {'pass1': 150.9, 'chol': 65.8, 'gptq': 39.2, 'pass2': 53.4} elapsed 2761 gpu peak GB 13.25
+16:11:19 Llama-3.1-8B-x1 full layer 4 {'pass1': 188.6, 'chol': 82.2, 'gptq': 49.1, 'pass2': 66.8} elapsed 2839 gpu peak GB 13.25
+16:12:36 Llama-3.1-8B-x1 full layer 5 {'pass1': 226.3, 'chol': 98.7, 'gptq': 58.9, 'pass2': 80.2} elapsed 2916 gpu peak GB 13.25
+16:13:54 Llama-3.1-8B-x1 full layer 6 {'pass1': 264.2, 'chol': 115.2, 'gptq': 68.7, 'pass2': 93.7} elapsed 2994 gpu peak GB 13.25
+16:15:11 Llama-3.1-8B-x1 full layer 7 {'pass1': 301.9, 'chol': 131.6, 'gptq': 78.5, 'pass2': 107.2} elapsed 3072 gpu peak GB 13.25
+16:16:29 Llama-3.1-8B-x1 full layer 8 {'pass1': 339.7, 'chol': 148.2, 'gptq': 88.3, 'pass2': 120.5} elapsed 3149 gpu peak GB 13.25
+16:17:46 Llama-3.1-8B-x1 full layer 9 {'pass1': 377.4, 'chol': 164.7, 'gptq': 98.1, 'pass2': 134.0} elapsed 3227 gpu peak GB 13.25
+16:19:04 Llama-3.1-8B-x1 full layer 10 {'pass1': 415.1, 'chol': 181.2, 'gptq': 107.9, 'pass2': 147.5} elapsed 3304 gpu peak GB 13.25
+16:20:21 Llama-3.1-8B-x1 full layer 11 {'pass1': 452.7, 'chol': 197.8, 'gptq': 117.7, 'pass2': 160.8} elapsed 3382 gpu peak GB 13.25
+16:21:39 Llama-3.1-8B-x1 full layer 12 {'pass1': 490.4, 'chol': 214.4, 'gptq': 127.5, 'pass2': 174.3} elapsed 3459 gpu peak GB 13.25
+16:22:56 Llama-3.1-8B-x1 full layer 13 {'pass1': 528.1, 'chol': 230.9, 'gptq': 137.2, 'pass2': 187.2} elapsed 3536 gpu peak GB 13.25
+16:24:12 Llama-3.1-8B-x1 full layer 14 {'pass1': 566.0, 'chol': 247.4, 'gptq': 147.0, 'pass2': 198.7} elapsed 3612 gpu peak GB 13.25
+16:25:29 Llama-3.1-8B-x1 full layer 15 {'pass1': 603.5, 'chol': 263.9, 'gptq': 156.8, 'pass2': 212.1} elapsed 3689 gpu peak GB 13.25
+16:26:46 Llama-3.1-8B-x1 full layer 16 {'pass1': 641.1, 'chol': 280.6, 'gptq': 166.7, 'pass2': 224.3} elapsed 3766 gpu peak GB 13.25
+16:28:03 Llama-3.1-8B-x1 full layer 17 {'pass1': 678.7, 'chol': 297.2, 'gptq': 176.5, 'pass2': 237.9} elapsed 3844 gpu peak GB 13.25
+16:29:21 Llama-3.1-8B-x1 full layer 18 {'pass1': 716.4, 'chol': 313.7, 'gptq': 186.4, 'pass2': 251.3} elapsed 3921 gpu peak GB 13.25
+16:30:39 Llama-3.1-8B-x1 full layer 19 {'pass1': 754.0, 'chol': 330.4, 'gptq': 196.4, 'pass2': 264.9} elapsed 3999 gpu peak GB 13.25
+16:31:57 Llama-3.1-8B-x1 full layer 20 {'pass1': 791.6, 'chol': 347.3, 'gptq': 206.4, 'pass2': 278.6} elapsed 4078 gpu peak GB 13.25
+16:33:16 Llama-3.1-8B-x1 full layer 21 {'pass1': 829.3, 'chol': 364.2, 'gptq': 216.5, 'pass2': 292.2} elapsed 4156 gpu peak GB 13.25
+16:34:34 Llama-3.1-8B-x1 full layer 22 {'pass1': 867.2, 'chol': 381.0, 'gptq': 226.5, 'pass2': 305.9} elapsed 4234 gpu peak GB 13.25
+16:35:52 Llama-3.1-8B-x1 full layer 23 {'pass1': 904.9, 'chol': 397.7, 'gptq': 236.4, 'pass2': 319.4} elapsed 4312 gpu peak GB 13.25
+16:37:11 Llama-3.1-8B-x1 full layer 24 {'pass1': 942.6, 'chol': 414.7, 'gptq': 246.3, 'pass2': 333.0} elapsed 4391 gpu peak GB 13.25
+16:38:28 Llama-3.1-8B-x1 full layer 25 {'pass1': 980.4, 'chol': 431.3, 'gptq': 256.1, 'pass2': 346.3} elapsed 4468 gpu peak GB 13.25
+16:39:46 Llama-3.1-8B-x1 full layer 26 {'pass1': 1018.2, 'chol': 448.0, 'gptq': 266.1, 'pass2': 359.9} elapsed 4546 gpu peak GB 13.25
+16:41:04 Llama-3.1-8B-x1 full layer 27 {'pass1': 1056.0, 'chol': 464.9, 'gptq': 276.0, 'pass2': 373.3} elapsed 4624 gpu peak GB 13.25
+16:42:22 Llama-3.1-8B-x1 full layer 28 {'pass1': 1093.6, 'chol': 481.4, 'gptq': 285.7, 'pass2': 386.6} elapsed 4702 gpu peak GB 13.25
+16:43:39 Llama-3.1-8B-x1 full layer 29 {'pass1': 1131.4, 'chol': 497.8, 'gptq': 295.5, 'pass2': 400.0} elapsed 4779 gpu peak GB 13.25
+16:44:57 Llama-3.1-8B-x1 full layer 30 {'pass1': 1169.4, 'chol': 514.5, 'gptq': 305.4, 'pass2': 413.5} elapsed 4857 gpu peak GB 13.25
+16:46:15 Llama-3.1-8B-x1 full layer 31 {'pass1': 1207.2, 'chol': 531.3, 'gptq': 315.2, 'pass2': 427.2} elapsed 4936 gpu peak GB 13.25
+17:09:46 Llama-3.1-8B-x1 full gptq|EN|0.01|mid|d0    en=  3.16 ru=  5.39 hi=  8.97 bn= 16.26 sw= 13.46 | worst=22.29 mean=9.24 (21 langs) | no-start mean 27.52 | WikiText-2 no-start 10.19 start 6.82 (base 6.17 6.24) | 1409s
+17:33:17 Llama-3.1-8B-x1 full gptq|EN|0.01|midB|d0   en=  1.89 ru=  3.96 hi=  4.91 bn=  8.10 sw=  6.46 | worst=11.26 mean=5.01 (21 langs) | no-start mean 8.13 | WikiText-2 no-start 6.66 start 6.55 (base 6.17 6.24) | 2820s
+17:56:47 Llama-3.1-8B-x1 full gptq|EN|0.01|bos-1|d0  en=  3.16 ru=  5.88 hi=  8.19 bn= 15.59 sw= 11.03 | worst=22.90 mean=9.03 (21 langs) | no-start mean 8.52 | WikiText-2 no-start 6.71 start 6.77 (base 6.17 6.24) | 4231s
+17:56:48 Llama-3.1-8B-x1 DONE; total elapsed 9168
+17:56:50 ALL DONE 9170 s
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __script__.ipynb to html
+[NbConvertApp] Writing 552292 bytes to __results__.html

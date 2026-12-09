@@ -1,0 +1,4 @@
+native (six models of Table 4): non-Latin +4.11 (n=12) vs Latin +1.72 (n=9), gap 2.39
+   Mann-Whitney p: two-sided_exact 0.00046, two-sided_asymptotic 0.00122, greater_exact 0.00023, greater_asymptotic 0.00061
+Qwen (four models of Table 4): non-Latin +1.95 (n=12) vs Latin -1.14 (n=9), gap 3.09
+   Mann-Whitney p: two-sided_exact 0.00003, two-sided_asymptotic 0.00025, greater_exact 0.00001, greater_asymptotic 0.00013

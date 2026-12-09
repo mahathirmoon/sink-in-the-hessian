@@ -1,0 +1,160 @@
+03:14:21 device cuda Tesla T4 torch 2.11.0+cu130 transformers 5.20.2
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 42931.42 examples/s]
+03:14:27 data en articles 258 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 46210.30 examples/s]
+03:14:31 data ru articles 50 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 35122.29 examples/s]
+03:14:34 data hi articles 50 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 43532.96 examples/s]
+03:14:37 data bn articles 51 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 152921.76 examples/s]
+03:14:40 data sw articles 61 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 106800.78 examples/s]
+03:14:43 data zh articles 13 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 102200.39 examples/s]
+03:14:45 data es articles 15 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 125095.23 examples/s]
+03:14:48 data fr articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 149677.78 examples/s]
+03:14:50 data de articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 102436.12 examples/s]
+03:14:53 data ja articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 48155.04 examples/s]
+03:14:56 data ar articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 98777.31 examples/s]
+03:14:58 data ko articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 128488.84 examples/s]
+03:15:01 data tr articles 15 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 112220.51 examples/s]
+03:15:03 data vi articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 47743.32 examples/s]
+03:15:06 data th articles 15 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 160810.84 examples/s]
+03:15:09 data id articles 15 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 52684.17 examples/s]
+03:15:11 data fa articles 15 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 47419.46 examples/s]
+03:15:16 data ur articles 17 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 31004.36 examples/s]
+03:15:19 data ta articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 44215.21 examples/s]
+03:15:22 data te articles 13 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 121195.42 examples/s]
+03:15:24 data yo articles 14 passages 488 questions 900
+03:15:24 data done 86 s; common questions 900
+
+Generating test split:   0%|          | 0/4358 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 4358/4358 [00:00<00:00, 485995.50 examples/s]
+
+Generating train split:   0%|          | 0/36718 [00:00<?, ? examples/s]
+Generating train split: 100%|██████████| 36718/36718 [00:00<00:00, 788753.33 examples/s]
+
+Generating validation split:   0%|          | 0/3760 [00:00<?, ? examples/s]
+Generating validation split: 100%|██████████| 3760/3760 [00:00<00:00, 632011.50 examples/s]
+03:15:26 Qwen2.5-7B-Instruct start token 151643 <|endoftext|>
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+03:15:34 Qwen2.5-7B-Instruct jobs [('EN|0.01|mid|d0', 160, 0.0099), ('BAL21|0.1|bos|d0', 168, 0.0909)]
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+03:17:32 Qwen2.5-7B-Instruct loaded; GPU GB 2.03 | disk free GB 2500.3
+03:17:59 Qwen2.5-7B-Instruct released checkpoint config {'batch_size': 1, 'bits': 4, 'block_name_to_quantize': None, 'cache_block_outputs': True, 'damp_percent': 0.01, 'dataset': None, 'desc_act': False, 'exllama_config': {'version': 1}, 'group_size': 128, 'max_input_length': None, 'model_seqlen': None, 'module_name_preceding_first_block': None, 'modules_in_block_to_quantize': None, 'pad_token_id': None, 'quant_method': 'gptq', 'sym': True, 'tokenizer': None, 'true_sequential': True, 'use_cuda_fp16': False, 'use_exllama': True}
+03:18:00 Qwen2.5-7B-Instruct zero-point offset check (relative weight error per linear): {0: [0.4266430735588074, 0.4226973056793213, 0.4248175621032715, 0.4299318790435791, 0.7126322984695435, 0.4398670196533203, 0.4673214256763458], 1: [0.16638439893722534, 0.1628401130437851, 0.16321423649787903, 0.15381377935409546, 0.34003373980522156, 0.18338313698768616, 0.14655029773712158]} -> offset 1
+03:18:00 Qwen2.5-7B-Instruct layer 0 q RTN relative weight error 0.1135
+03:18:00 Qwen2.5-7B-Instruct layer 0 k RTN relative weight error 0.1128
+03:18:00 Qwen2.5-7B-Instruct layer 0 v RTN relative weight error 0.1134
+03:18:00 Qwen2.5-7B-Instruct layer 0 o RTN relative weight error 0.1163
+03:18:00 Qwen2.5-7B-Instruct layer 0 gate RTN relative weight error 0.1144
+03:18:00 Qwen2.5-7B-Instruct layer 0 up RTN relative weight error 0.1153
+03:18:01 Qwen2.5-7B-Instruct layer 0 down RTN relative weight error 0.1237
+03:18:02 Qwen2.5-7B-Instruct base mode: 15 of 28 layers resident on the GPU
+03:26:02 Qwen2.5-7B-Instruct baseline BPB {'en': 0.7842, 'ru': 0.5124, 'hi': 0.6181, 'bn': 0.6243, 'sw': 1.9709, 'zh': 1.0079, 'es': 0.8565, 'fr': 0.762, 'de': 0.8776, 'ja': 0.8277, 'ar': 0.7774, 'ko': 1.0053, 'tr': 1.1912, 'vi': 0.7781, 'th': 0.4377, 'id': 0.9651, 'fa': 0.8474, 'ur': 1.0947, 'ta': 0.6615, 'te': 0.8226, 'yo': 2.2223} sec 479.9
+04:15:26 Qwen2.5-7B-Instruct baseline Belebele accuracy {'en': 0.91, 'ru': 0.823, 'hi': 0.673, 'bn': 0.683, 'sw': 0.373, 'zh': 0.883, 'es': 0.853, 'fr': 0.873, 'de': 0.847, 'ja': 0.807, 'ar': 0.813, 'ko': 0.813, 'tr': 0.743, 'vi': 0.813, 'th': 0.767, 'id': 0.82, 'fa': 0.743, 'ur': 0.603, 'ta': 0.51, 'te': 0.437, 'yo': 0.307} sec 2135.2
+04:15:28 Qwen2.5-7B-Instruct base mode: 15 of 28 layers resident on the GPU
+04:17:33 Qwen2.5-7B-Instruct smoke layer 0 {'pass1': 34.7, 'chol': 21.8, 'gptq': 9.2, 'pass2': 7.9} elapsed 3815 gpu peak GB 13.0
+04:18:46 Qwen2.5-7B-Instruct smoke layer 1 {'pass1': 69.4, 'chol': 43.4, 'gptq': 18.4, 'pass2': 15.6} elapsed 3888 gpu peak GB 13.0
+04:18:48 Qwen2.5-7B-Instruct base mode: 14 of 28 layers resident on the GPU
+04:23:08 Qwen2.5-7B-Instruct smoke rtn                    en=  1.37 ru=  0.51 hi=  0.20 bn=  0.85 sw=  0.50 | worst=1.37 mean=0.55 (21 langs) | no-start mean 0.45 | WikiText-2 no-start 5.94 start 6.06 (base 5.77 5.91) | Belebele mean acc 0.476 | 208s
+04:26:36 Qwen2.5-7B-Instruct smoke gptq|EN|0.01|mid|d0    en=  0.18 ru= -0.04 hi=  0.03 bn=  0.38 sw=  0.26 | worst=0.97 mean=0.08 (21 langs) | no-start mean -0.00 | WikiText-2 no-start 5.80 start 5.94 (base 5.77 5.91) | Belebele mean acc 0.452 | 416s
+04:30:04 Qwen2.5-7B-Instruct smoke gptq|BAL21|0.1|bos|d0  en=  0.35 ru=  0.08 hi=  0.26 bn=  0.01 sw= -0.02 | worst=0.35 mean=0.06 (21 langs) | no-start mean 0.06 | WikiText-2 no-start 5.81 start 5.95 (base 5.77 5.91) | Belebele mean acc 0.476 | 624s
+04:30:05 Qwen2.5-7B-Instruct SMOKE OK 878.7 s
+04:31:21 Qwen2.5-7B-Instruct full layer 0 {'pass1': 34.8, 'chol': 21.5, 'gptq': 9.1, 'pass2': 7.8} elapsed 4643 gpu peak GB 13.0
+04:32:35 Qwen2.5-7B-Instruct full layer 1 {'pass1': 69.8, 'chol': 43.2, 'gptq': 18.3, 'pass2': 15.5} elapsed 4716 gpu peak GB 13.0
+04:33:48 Qwen2.5-7B-Instruct full layer 2 {'pass1': 104.8, 'chol': 64.9, 'gptq': 27.4, 'pass2': 23.3} elapsed 4790 gpu peak GB 13.0
+04:35:02 Qwen2.5-7B-Instruct full layer 3 {'pass1': 139.7, 'chol': 86.5, 'gptq': 36.6, 'pass2': 31.2} elapsed 4864 gpu peak GB 13.0
+04:36:16 Qwen2.5-7B-Instruct full layer 4 {'pass1': 174.7, 'chol': 108.1, 'gptq': 45.8, 'pass2': 39.0} elapsed 4937 gpu peak GB 13.0
+04:37:30 Qwen2.5-7B-Instruct full layer 5 {'pass1': 209.8, 'chol': 129.8, 'gptq': 55.0, 'pass2': 46.9} elapsed 5011 gpu peak GB 13.0
+04:38:43 Qwen2.5-7B-Instruct full layer 6 {'pass1': 244.6, 'chol': 151.5, 'gptq': 64.1, 'pass2': 54.7} elapsed 5085 gpu peak GB 13.0
+04:39:57 Qwen2.5-7B-Instruct full layer 7 {'pass1': 279.4, 'chol': 173.1, 'gptq': 73.3, 'pass2': 62.5} elapsed 5158 gpu peak GB 13.0
+04:41:10 Qwen2.5-7B-Instruct full layer 8 {'pass1': 314.3, 'chol': 194.7, 'gptq': 82.5, 'pass2': 70.3} elapsed 5232 gpu peak GB 13.0
+04:42:24 Qwen2.5-7B-Instruct full layer 9 {'pass1': 349.3, 'chol': 216.2, 'gptq': 91.7, 'pass2': 78.2} elapsed 5306 gpu peak GB 13.0
+04:43:38 Qwen2.5-7B-Instruct full layer 10 {'pass1': 384.1, 'chol': 237.9, 'gptq': 100.8, 'pass2': 86.0} elapsed 5379 gpu peak GB 13.0
+04:44:51 Qwen2.5-7B-Instruct full layer 11 {'pass1': 419.1, 'chol': 259.5, 'gptq': 110.0, 'pass2': 93.9} elapsed 5453 gpu peak GB 13.0
+04:46:05 Qwen2.5-7B-Instruct full layer 12 {'pass1': 454.0, 'chol': 281.1, 'gptq': 119.2, 'pass2': 101.7} elapsed 5527 gpu peak GB 13.0
+04:47:19 Qwen2.5-7B-Instruct full layer 13 {'pass1': 488.9, 'chol': 302.7, 'gptq': 128.3, 'pass2': 109.6} elapsed 5600 gpu peak GB 13.0
+04:48:32 Qwen2.5-7B-Instruct full layer 14 {'pass1': 523.8, 'chol': 324.3, 'gptq': 137.6, 'pass2': 117.4} elapsed 5674 gpu peak GB 13.0
+04:49:46 Qwen2.5-7B-Instruct full layer 15 {'pass1': 558.8, 'chol': 345.9, 'gptq': 146.8, 'pass2': 125.3} elapsed 5748 gpu peak GB 13.0
+04:51:00 Qwen2.5-7B-Instruct full layer 16 {'pass1': 593.5, 'chol': 367.6, 'gptq': 155.9, 'pass2': 133.1} elapsed 5821 gpu peak GB 13.0
+04:52:13 Qwen2.5-7B-Instruct full layer 17 {'pass1': 628.2, 'chol': 389.2, 'gptq': 165.1, 'pass2': 141.0} elapsed 5895 gpu peak GB 13.0
+04:53:27 Qwen2.5-7B-Instruct full layer 18 {'pass1': 663.1, 'chol': 410.9, 'gptq': 174.3, 'pass2': 148.8} elapsed 5968 gpu peak GB 13.0
+04:54:41 Qwen2.5-7B-Instruct full layer 19 {'pass1': 698.0, 'chol': 432.6, 'gptq': 183.7, 'pass2': 156.7} elapsed 6042 gpu peak GB 13.0
+04:55:54 Qwen2.5-7B-Instruct full layer 20 {'pass1': 733.0, 'chol': 454.2, 'gptq': 192.9, 'pass2': 164.5} elapsed 6116 gpu peak GB 13.0
+04:57:09 Qwen2.5-7B-Instruct full layer 21 {'pass1': 767.9, 'chol': 476.2, 'gptq': 202.1, 'pass2': 172.4} elapsed 6190 gpu peak GB 13.0
+04:58:22 Qwen2.5-7B-Instruct full layer 22 {'pass1': 802.9, 'chol': 497.9, 'gptq': 211.3, 'pass2': 180.2} elapsed 6264 gpu peak GB 13.0
+04:59:36 Qwen2.5-7B-Instruct full layer 23 {'pass1': 837.8, 'chol': 519.5, 'gptq': 220.6, 'pass2': 188.1} elapsed 6338 gpu peak GB 13.0
+05:00:50 Qwen2.5-7B-Instruct full layer 24 {'pass1': 872.8, 'chol': 541.3, 'gptq': 229.8, 'pass2': 196.0} elapsed 6412 gpu peak GB 13.0
+05:02:04 Qwen2.5-7B-Instruct full layer 25 {'pass1': 907.8, 'chol': 562.9, 'gptq': 239.1, 'pass2': 203.9} elapsed 6486 gpu peak GB 13.0
+05:03:18 Qwen2.5-7B-Instruct full layer 26 {'pass1': 942.6, 'chol': 584.5, 'gptq': 248.2, 'pass2': 211.8} elapsed 6559 gpu peak GB 13.0
+05:04:31 Qwen2.5-7B-Instruct full layer 27 {'pass1': 977.3, 'chol': 606.2, 'gptq': 257.4, 'pass2': 219.6} elapsed 6633 gpu peak GB 13.0
+06:03:07 Qwen2.5-7B-Instruct full rtn                    en=  3.24 ru=  4.05 hi=  4.99 bn=  5.58 sw=  4.31 | worst=7.34 mean=4.64 (21 langs) | no-start mean 5.37 | WikiText-2 no-start 7.57 start 7.72 (base 7.09 7.25) | Belebele mean acc 0.701 | 3514s
+07:01:50 Qwen2.5-7B-Instruct full gptq|EN|0.01|mid|d0    en=  1.56 ru=  4.69 hi=  4.47 bn=  6.22 sw=  4.15 | worst=13.09 mean=5.64 (21 langs) | no-start mean 5.86 | WikiText-2 no-start 7.41 start 7.57 (base 7.09 7.25) | Belebele mean acc 0.694 | 7037s
+08:00:35 Qwen2.5-7B-Instruct full gptq|BAL21|0.1|bos|d0  en=  2.17 ru=  1.35 hi=  1.59 bn=  1.70 sw=  1.89 | worst=2.17 mean=1.54 (21 langs) | no-start mean 1.71 | WikiText-2 no-start 7.45 start 7.61 (base 7.09 7.25) | Belebele mean acc 0.712 | 10562s
+08:00:36 Qwen2.5-7B-Instruct DONE; total elapsed 17197
+08:00:37 ALL DONE 17199 s
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __script__.ipynb to html
+[NbConvertApp] Writing 540246 bytes to __results__.html

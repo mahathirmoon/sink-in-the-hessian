@@ -1,0 +1,266 @@
+15:24:11 device cuda Tesla T4 torch 2.11.0+cu130 transformers 5.20.2
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 39239.44 examples/s]
+15:24:19 data en articles 258 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 45675.77 examples/s]
+15:24:23 data ru articles 50 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 47901.45 examples/s]
+15:24:27 data hi articles 50 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 42594.26 examples/s]
+15:24:30 data bn articles 51 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 143482.22 examples/s]
+15:24:33 data sw articles 61 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 100534.61 examples/s]
+15:24:36 data zh articles 13 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 99378.01 examples/s]
+15:24:40 data es articles 15 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 124406.74 examples/s]
+15:24:43 data fr articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 137824.44 examples/s]
+15:24:46 data de articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 89479.55 examples/s]
+15:24:49 data ja articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 15981.01 examples/s]
+15:24:52 data ar articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 99571.99 examples/s]
+15:24:55 data ko articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 133851.27 examples/s]
+15:24:58 data tr articles 15 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 109728.32 examples/s]
+15:25:01 data vi articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 35977.22 examples/s]
+15:25:04 data th articles 15 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 144675.52 examples/s]
+15:25:07 data id articles 15 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 39544.86 examples/s]
+15:25:10 data fa articles 15 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 48330.75 examples/s]
+15:25:13 data ur articles 17 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 18557.95 examples/s]
+15:25:16 data ta articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 44773.20 examples/s]
+15:25:19 data te articles 13 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 121347.36 examples/s]
+15:25:22 data yo articles 14 passages 488 questions 900
+15:25:22 data done 95 s; common questions 900
+
+Generating test split:   0%|          | 0/4358 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 4358/4358 [00:00<00:00, 472380.85 examples/s]
+
+Generating train split:   0%|          | 0/36718 [00:00<?, ? examples/s]
+Generating train split: 100%|██████████| 36718/36718 [00:00<00:00, 855976.60 examples/s]
+
+Generating validation split:   0%|          | 0/3760 [00:00<?, ? examples/s]
+Generating validation split: 100%|██████████| 3760/3760 [00:00<00:00, 639339.32 examples/s]
+15:25:25 Qwen3-1.7B-x2 start token 151643 <|endoftext|>
+15:25:28 Qwen3-1.7B-x2 C4 token-matched windows 160 x 512
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+15:25:35 Qwen3-1.7B-x2 WikiText-2 windows 146 | FLORES tokens per passage (mean, max): {'en': (106, 279), 'ru': (184, 490), 'hi': (456, 1273), 'bn': (524, 1328), 'sw': (202, 544), 'zh': (117, 294), 'es': (164, 442), 'fr': (171, 452), 'de': (171, 457), 'ja': (153, 381), 'ar': (179, 475), 'ko': (177, 459), 'tr': (177, 478), 'vi': (155, 361), 'th': (279, 726), 'id': (168, 428), 'fa': (283, 689), 'ur': (345, 904), 'ta': (658, 1747), 'te': (755, 1967), 'yo': (292, 663)}
+15:25:36 Qwen3-1.7B-x2 jobs [('gptq|EN|0.01|mid|d0', 160, 0.0099), ('gptq|C4S|0.01|mid|d0', 160, 0.0099), ('gptq|C4S|0.01|bos|d0', 160, 0.0099), ('sgpt|EN|0.01|mid|d0', 160, 0.0099), ('awq|EN|mid|d0', 160, 0.0), ('wanda|EN|mid|d0', 160, 0.0), ('sgpt|EN|0.01|bos|d0', 160, 0.0099), ('awq|EN|bos|d0', 160, 0.0), ('wanda|EN|bos|d0', 160, 0.0), ('sgpt|BAL21|0.01|mid|d0', 168, 0.0099), ('awq|BAL21|mid|d0', 168, 0.0), ('wanda|BAL21|mid|d0', 168, 0.0), ('sgpt|BAL21|0.01|bos|d0', 168, 0.0099), ('awq|BAL21|bos|d0', 168, 0.0), ('wanda|BAL21|bos|d0', 168, 0.0)]
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+15:27:09 Qwen3-1.7B-x2 amp check: max relative gap 5.402889189309772e-05 use amp: True
+15:29:20 Qwen3-1.7B-x2 baseline BPB {'en': 0.8451, 'ru': 0.565, 'hi': 0.5788, 'bn': 0.6126, 'sw': 2.1174, 'zh': 1.0723, 'es': 0.9209, 'fr': 0.8301, 'de': 0.9187, 'ja': 0.8983, 'ar': 0.8413, 'ko': 1.0743, 'tr': 1.1527, 'vi': 0.8178, 'th': 0.4728, 'id': 1.0192, 'fa': 0.8606, 'ur': 0.9757, 'ta': 0.5327, 'te': 0.6355, 'yo': 2.4505} sec 130.2
+15:31:31 Qwen3-1.7B-x2 original weights stored as torch.bfloat16
+time 1.87
+error 0.028658023104071617
+15:32:50 Qwen3-1.7B-x2 smoke SparseGPT reference check layer 0 site down mask disagreement 0.00040705999708734453 relative difference 0.017114488407969475 loss ratio ours/reference 1.0000003400643172
+time 0.55
+error 0.1516280174255371
+15:32:52 Qwen3-1.7B-x2 smoke SparseGPT reference check layer 0 site mlp mask disagreement 0.0004309018549975008 relative difference 0.017292777076363564 loss ratio ours/reference 1.0000522385479071
+time 0.53
+error 0.0441846027970314
+15:32:53 Qwen3-1.7B-x2 smoke SparseGPT reference check layer 0 site attn mask disagreement 3.910064697265625e-05 relative difference 0.0046869912184774876 loss ratio ours/reference 0.9999889082260411
+time 0.55
+error 0.02656685933470726
+15:32:54 Qwen3-1.7B-x2 smoke SparseGPT reference check layer 0 site o mask disagreement 0.00019741058349609375 relative difference 0.01074138842523098 loss ratio ours/reference 1.0000316082358185
+15:33:05 Qwen3-1.7B-x2 smoke AWQ layer 0 job part-mode mix | best ratio, loss / RTN loss: {'attn': (0.35, 0.653), 'mlp': (0.2, 0.783), 'down': (0.2, 0.918)}
+15:33:14 Qwen3-1.7B-x2 smoke AWQ layer 0 job part-mode mix | best ratio, loss / RTN loss: {'attn': (0.35, 0.654), 'mlp': (0.2, 0.784), 'down': (0.2, 0.917)}
+15:33:27 Qwen3-1.7B-x2 smoke AWQ layer 0 job part-mode bal | best ratio, loss / RTN loss: {'attn': (0.4, 0.675), 'mlp': (0.2, 0.869), 'down': (0.35, 0.876)}
+15:33:40 Qwen3-1.7B-x2 smoke AWQ layer 0 job part-mode bal | best ratio, loss / RTN loss: {'attn': (0.35, 0.677), 'mlp': (0.2, 0.869), 'down': (0.35, 0.876)}
+15:33:57 Qwen3-1.7B-x2 smoke layer 0 {'pass1': 44.8, 'chol': 3.4, 'gptq': 56.8, 'pass2': 17.6} elapsed 611 gpu peak GB 10.37 | RAM used GB 17.1 of 31.3 | /tmp used GB 5646.2
+time 1.80
+error 0.008173909969627857
+15:34:51 Qwen3-1.7B-x2 smoke SparseGPT reference check layer 1 site down mask disagreement 0.00011324882507324219 relative difference 0.010523083619773388 loss ratio ours/reference 1.0000131752031116
+time 0.54
+error 0.045586202293634415
+15:34:53 Qwen3-1.7B-x2 smoke SparseGPT reference check layer 1 site mlp mask disagreement 4.756450653076172e-05 relative difference 0.004575592465698719 loss ratio ours/reference 1.0000076178188586
+time 0.54
+error 0.03471146151423454
+15:34:54 Qwen3-1.7B-x2 smoke SparseGPT reference check layer 1 site attn mask disagreement 0.00010609626770019531 relative difference 0.007676641456782818 loss ratio ours/reference 0.9999835012425626
+time 0.53
+error 0.02845606952905655
+15:34:55 Qwen3-1.7B-x2 smoke SparseGPT reference check layer 1 site o mask disagreement 9.918212890625e-05 relative difference 0.007148468866944313 loss ratio ours/reference 1.0000015026173887
+15:35:05 Qwen3-1.7B-x2 smoke AWQ layer 1 job part-mode mix | best ratio, loss / RTN loss: {'attn': (0.4, 0.465), 'mlp': (0.4, 0.356), 'down': (0.15, 0.694)}
+15:35:15 Qwen3-1.7B-x2 smoke AWQ layer 1 job part-mode mix | best ratio, loss / RTN loss: {'attn': (0.4, 0.476), 'mlp': (0.4, 0.383), 'down': (0.2, 0.714)}
+15:35:27 Qwen3-1.7B-x2 smoke AWQ layer 1 job part-mode bal | best ratio, loss / RTN loss: {'attn': (0.35, 0.549), 'mlp': (0.35, 0.494), 'down': (0.2, 0.806)}
+15:35:40 Qwen3-1.7B-x2 smoke AWQ layer 1 job part-mode bal | best ratio, loss / RTN loss: {'attn': (0.35, 0.56), 'mlp': (0.3, 0.507), 'down': (0.2, 0.804)}
+15:35:58 Qwen3-1.7B-x2 smoke layer 1 {'pass1': 88.7, 'chol': 6.8, 'gptq': 112.1, 'pass2': 35.3} elapsed 731 gpu peak GB 10.37 | RAM used GB 17.0 of 31.3 | /tmp used GB 5646.8
+15:36:27 Qwen3-1.7B-x2 smoke rtn                en= -0.11 ru= -0.43 hi=  0.58 bn=  1.78 sw=  0.35 | worst=2.60 mean=0.66 (21 langs) | no-start-token mean 0.71 | WikiText-2 ppl no-start 8.94 start 8.95 (base 8.93 8.96) | 19s
+15:36:47 Qwen3-1.7B-x2 smoke mag                en=  3.39 ru=  4.13 hi= 17.87 bn= 29.39 sw=  5.55 | worst=44.98 mean=16.43 (21 langs) | no-start-token mean 14.54 | WikiText-2 ppl no-start 9.51 start 9.55 (base 8.93 8.96) | 38s
+15:37:06 Qwen3-1.7B-x2 smoke gptq|EN|0.01|mid|d0 en= -0.60 ru=  0.36 hi=  2.55 bn=  2.16 sw=  0.28 | worst=3.85 mean=1.25 (21 langs) | no-start-token mean 1.11 | WikiText-2 ppl no-start 8.94 start 8.97 (base 8.93 8.96) | 57s
+15:37:25 Qwen3-1.7B-x2 smoke gptq|C4S|0.01|mid|d0 en= -0.49 ru=  0.07 hi=  1.75 bn=  4.14 sw=  0.36 | worst=5.18 mean=1.27 (21 langs) | no-start-token mean 1.21 | WikiText-2 ppl no-start 8.95 start 8.98 (base 8.93 8.96) | 76s
+15:37:44 Qwen3-1.7B-x2 smoke gptq|C4S|0.01|bos|d0 en= -0.18 ru= -0.02 hi=  1.78 bn=  3.60 sw=  0.00 | worst=3.60 mean=1.06 (21 langs) | no-start-token mean 1.15 | WikiText-2 ppl no-start 8.95 start 8.99 (base 8.93 8.96) | 95s
+15:38:02 Qwen3-1.7B-x2 smoke sgpt|EN|0.01|mid|d0 en=  0.58 ru=  0.97 hi= 31.00 bn= 58.00 sw=  2.06 | worst=75.64 mean=18.18 (21 langs) | no-start-token mean 17.44 | WikiText-2 ppl no-start 9.10 start 9.31 (base 8.93 8.96) | 114s
+15:38:21 Qwen3-1.7B-x2 smoke awq|EN|mid|d0      en= -0.05 ru=  0.02 hi=  0.83 bn=  1.84 sw=  0.57 | worst=2.27 mean=0.66 (21 langs) | no-start-token mean 0.81 | WikiText-2 ppl no-start 8.97 start 9.03 (base 8.93 8.96) | 133s
+15:38:40 Qwen3-1.7B-x2 smoke wanda|EN|mid|d0    en=  1.38 ru=  0.77 hi= 19.75 bn= 35.03 sw=  2.21 | worst=62.00 mean=13.83 (21 langs) | no-start-token mean 14.39 | WikiText-2 ppl no-start 9.12 start 9.22 (base 8.93 8.96) | 152s
+15:38:59 Qwen3-1.7B-x2 smoke sgpt|EN|0.01|bos|d0 en=  0.53 ru=  1.12 hi= 27.41 bn= 51.10 sw=  2.00 | worst=73.01 mean=16.81 (21 langs) | no-start-token mean 16.94 | WikiText-2 ppl no-start 9.09 start 9.17 (base 8.93 8.96) | 171s
+15:39:18 Qwen3-1.7B-x2 smoke awq|EN|bos|d0      en= -0.13 ru=  0.04 hi=  0.47 bn=  1.68 sw=  0.64 | worst=2.05 mean=0.66 (21 langs) | no-start-token mean 0.77 | WikiText-2 ppl no-start 8.96 start 9.02 (base 8.93 8.96) | 190s
+15:39:37 Qwen3-1.7B-x2 smoke wanda|EN|bos|d0    en=  1.13 ru=  0.88 hi= 19.13 bn= 33.17 sw=  2.41 | worst=60.25 mean=13.34 (21 langs) | no-start-token mean 13.99 | WikiText-2 ppl no-start 9.11 start 9.21 (base 8.93 8.96) | 208s
+15:39:56 Qwen3-1.7B-x2 smoke sgpt|BAL21|0.01|mid|d0 en=  1.10 ru= -0.39 hi=  1.13 bn=  2.86 sw=  0.76 | worst=4.24 mean=1.92 (21 langs) | no-start-token mean 1.99 | WikiText-2 ppl no-start 9.05 start 9.17 (base 8.93 8.96) | 227s
+15:40:15 Qwen3-1.7B-x2 smoke awq|BAL21|mid|d0   en= -0.14 ru= -0.00 hi=  0.02 bn=  0.73 sw=  0.04 | worst=1.58 mean=0.54 (21 langs) | no-start-token mean 0.63 | WikiText-2 ppl no-start 8.99 start 9.09 (base 8.93 8.96) | 246s
+15:40:34 Qwen3-1.7B-x2 smoke wanda|BAL21|mid|d0 en=  2.80 ru=  0.15 hi=  7.34 bn= 12.53 sw=  1.96 | worst=21.60 mean=5.55 (21 langs) | no-start-token mean 5.09 | WikiText-2 ppl no-start 9.08 start 9.20 (base 8.93 8.96) | 265s
+15:40:53 Qwen3-1.7B-x2 smoke sgpt|BAL21|0.01|bos|d0 en=  0.59 ru= -0.03 hi=  1.00 bn=  2.63 sw=  0.43 | worst=3.73 mean=1.67 (21 langs) | no-start-token mean 2.18 | WikiText-2 ppl no-start 9.02 start 9.08 (base 8.93 8.96) | 284s
+15:41:12 Qwen3-1.7B-x2 smoke awq|BAL21|bos|d0   en= -0.10 ru= -0.08 hi= -0.02 bn=  1.12 sw=  0.02 | worst=2.03 mean=0.60 (21 langs) | no-start-token mean 0.60 | WikiText-2 ppl no-start 8.95 start 9.04 (base 8.93 8.96) | 303s
+15:41:30 Qwen3-1.7B-x2 smoke wanda|BAL21|bos|d0 en=  1.31 ru= -0.04 hi=  7.22 bn= 11.72 sw=  1.63 | worst=19.97 mean=4.84 (21 langs) | no-start-token mean 5.15 | WikiText-2 ppl no-start 9.07 start 9.20 (base 8.93 8.96) | 322s
+15:41:31 Qwen3-1.7B-x2 SMOKE OK 597.9 s
+15:41:31 Qwen3-1.7B-x2 disk for compressed weights: need about 17.6 GB, free 2511.2 GB
+15:42:46 Qwen3-1.7B-x2 full AWQ layer 0 job part-mode mix | best ratio, loss / RTN loss: {'attn': (0.35, 0.653), 'mlp': (0.2, 0.783), 'down': (0.2, 0.918)}
+15:42:56 Qwen3-1.7B-x2 full AWQ layer 0 job part-mode mix | best ratio, loss / RTN loss: {'attn': (0.35, 0.654), 'mlp': (0.2, 0.784), 'down': (0.2, 0.917)}
+15:43:09 Qwen3-1.7B-x2 full AWQ layer 0 job part-mode bal | best ratio, loss / RTN loss: {'attn': (0.4, 0.675), 'mlp': (0.2, 0.869), 'down': (0.35, 0.876)}
+15:43:21 Qwen3-1.7B-x2 full AWQ layer 0 job part-mode bal | best ratio, loss / RTN loss: {'attn': (0.35, 0.677), 'mlp': (0.2, 0.869), 'down': (0.35, 0.876)}
+15:43:39 Qwen3-1.7B-x2 full layer 0 {'pass1': 44.7, 'chol': 3.4, 'gptq': 51.3, 'pass2': 17.7} elapsed 1192 gpu peak GB 10.37 | RAM used GB 17.7 of 31.3 | /tmp used GB 5646.2
+15:44:43 Qwen3-1.7B-x2 full AWQ layer 1 job part-mode mix | best ratio, loss / RTN loss: {'attn': (0.4, 0.465), 'mlp': (0.4, 0.356), 'down': (0.15, 0.694)}
+15:44:53 Qwen3-1.7B-x2 full AWQ layer 1 job part-mode mix | best ratio, loss / RTN loss: {'attn': (0.4, 0.476), 'mlp': (0.4, 0.383), 'down': (0.2, 0.714)}
+15:45:05 Qwen3-1.7B-x2 full AWQ layer 1 job part-mode bal | best ratio, loss / RTN loss: {'attn': (0.35, 0.549), 'mlp': (0.35, 0.494), 'down': (0.2, 0.806)}
+15:45:18 Qwen3-1.7B-x2 full AWQ layer 1 job part-mode bal | best ratio, loss / RTN loss: {'attn': (0.35, 0.56), 'mlp': (0.3, 0.507), 'down': (0.2, 0.804)}
+15:45:36 Qwen3-1.7B-x2 full layer 1 {'pass1': 88.7, 'chol': 6.7, 'gptq': 103.0, 'pass2': 35.4} elapsed 1309 gpu peak GB 10.37 | RAM used GB 17.6 of 31.3 | /tmp used GB 5646.8
+15:47:32 Qwen3-1.7B-x2 full layer 2 {'pass1': 132.7, 'chol': 10.1, 'gptq': 154.6, 'pass2': 53.0} elapsed 1425 gpu peak GB 10.37 | RAM used GB 17.7 of 31.3 | /tmp used GB 5647.4
+15:49:29 Qwen3-1.7B-x2 full layer 3 {'pass1': 176.8, 'chol': 13.4, 'gptq': 206.2, 'pass2': 70.6} elapsed 1542 gpu peak GB 10.37 | RAM used GB 17.7 of 31.3 | /tmp used GB 5648.0
+15:51:26 Qwen3-1.7B-x2 full layer 4 {'pass1': 220.9, 'chol': 16.8, 'gptq': 257.7, 'pass2': 88.2} elapsed 1659 gpu peak GB 10.37 | RAM used GB 17.7 of 31.3 | /tmp used GB 5648.6
+15:53:22 Qwen3-1.7B-x2 full layer 5 {'pass1': 264.9, 'chol': 20.1, 'gptq': 309.3, 'pass2': 105.8} elapsed 1775 gpu peak GB 10.37 | RAM used GB 17.7 of 31.3 | /tmp used GB 5649.2
+15:55:19 Qwen3-1.7B-x2 full layer 6 {'pass1': 309.0, 'chol': 23.5, 'gptq': 360.9, 'pass2': 123.4} elapsed 1892 gpu peak GB 10.37 | RAM used GB 17.7 of 31.3 | /tmp used GB 5649.8
+15:57:16 Qwen3-1.7B-x2 full layer 7 {'pass1': 353.1, 'chol': 26.9, 'gptq': 412.4, 'pass2': 141.0} elapsed 2009 gpu peak GB 10.37 | RAM used GB 17.6 of 31.3 | /tmp used GB 5650.4
+15:59:12 Qwen3-1.7B-x2 full layer 8 {'pass1': 397.1, 'chol': 30.2, 'gptq': 463.9, 'pass2': 158.6} elapsed 2125 gpu peak GB 10.37 | RAM used GB 17.7 of 31.3 | /tmp used GB 5651.0
+16:01:09 Qwen3-1.7B-x2 full layer 9 {'pass1': 441.1, 'chol': 33.6, 'gptq': 515.4, 'pass2': 176.2} elapsed 2242 gpu peak GB 10.37 | RAM used GB 17.6 of 31.3 | /tmp used GB 5651.6
+16:03:05 Qwen3-1.7B-x2 full layer 10 {'pass1': 485.1, 'chol': 36.9, 'gptq': 566.9, 'pass2': 193.7} elapsed 2358 gpu peak GB 10.37 | RAM used GB 17.7 of 31.3 | /tmp used GB 5652.2
+16:05:01 Qwen3-1.7B-x2 full layer 11 {'pass1': 529.1, 'chol': 40.3, 'gptq': 618.3, 'pass2': 211.3} elapsed 2475 gpu peak GB 10.37 | RAM used GB 17.7 of 31.3 | /tmp used GB 5652.8
+16:06:58 Qwen3-1.7B-x2 full layer 12 {'pass1': 573.1, 'chol': 43.6, 'gptq': 669.8, 'pass2': 228.8} elapsed 2591 gpu peak GB 10.37 | RAM used GB 17.6 of 31.3 | /tmp used GB 5653.4
+16:08:54 Qwen3-1.7B-x2 full layer 13 {'pass1': 617.2, 'chol': 47.0, 'gptq': 721.2, 'pass2': 246.4} elapsed 2707 gpu peak GB 10.37 | RAM used GB 17.7 of 31.3 | /tmp used GB 5654.0
+16:10:51 Qwen3-1.7B-x2 full layer 14 {'pass1': 661.2, 'chol': 50.4, 'gptq': 772.4, 'pass2': 264.0} elapsed 2824 gpu peak GB 10.37 | RAM used GB 17.6 of 31.3 | /tmp used GB 5654.6
+16:12:47 Qwen3-1.7B-x2 full layer 15 {'pass1': 705.3, 'chol': 53.7, 'gptq': 824.1, 'pass2': 281.6} elapsed 2940 gpu peak GB 10.37 | RAM used GB 17.7 of 31.3 | /tmp used GB 5655.2
+16:14:44 Qwen3-1.7B-x2 full layer 16 {'pass1': 749.3, 'chol': 57.1, 'gptq': 875.6, 'pass2': 299.1} elapsed 3057 gpu peak GB 10.37 | RAM used GB 17.6 of 31.3 | /tmp used GB 5655.8
+16:16:41 Qwen3-1.7B-x2 full layer 17 {'pass1': 793.4, 'chol': 60.4, 'gptq': 927.2, 'pass2': 316.7} elapsed 3174 gpu peak GB 10.37 | RAM used GB 17.6 of 31.3 | /tmp used GB 5656.4
+16:18:37 Qwen3-1.7B-x2 full layer 18 {'pass1': 837.5, 'chol': 63.8, 'gptq': 978.9, 'pass2': 334.3} elapsed 3290 gpu peak GB 10.37 | RAM used GB 17.6 of 31.3 | /tmp used GB 5657.0
+16:20:34 Qwen3-1.7B-x2 full layer 19 {'pass1': 881.6, 'chol': 67.1, 'gptq': 1030.6, 'pass2': 351.9} elapsed 3407 gpu peak GB 10.37 | RAM used GB 17.6 of 31.3 | /tmp used GB 5657.6
+16:22:31 Qwen3-1.7B-x2 full layer 20 {'pass1': 925.8, 'chol': 70.5, 'gptq': 1082.4, 'pass2': 369.5} elapsed 3524 gpu peak GB 10.37 | RAM used GB 17.7 of 31.3 | /tmp used GB 5658.2
+16:24:28 Qwen3-1.7B-x2 full layer 21 {'pass1': 969.9, 'chol': 73.9, 'gptq': 1134.1, 'pass2': 387.1} elapsed 3641 gpu peak GB 10.37 | RAM used GB 17.6 of 31.3 | /tmp used GB 5658.8
+16:26:25 Qwen3-1.7B-x2 full layer 22 {'pass1': 1014.1, 'chol': 77.2, 'gptq': 1185.7, 'pass2': 404.7} elapsed 3758 gpu peak GB 10.37 | RAM used GB 17.6 of 31.3 | /tmp used GB 5659.4
+16:28:22 Qwen3-1.7B-x2 full layer 23 {'pass1': 1058.2, 'chol': 80.6, 'gptq': 1237.5, 'pass2': 422.3} elapsed 3875 gpu peak GB 10.37 | RAM used GB 17.6 of 31.3 | /tmp used GB 5660.0
+16:30:18 Qwen3-1.7B-x2 full layer 24 {'pass1': 1102.2, 'chol': 84.0, 'gptq': 1289.2, 'pass2': 439.9} elapsed 3992 gpu peak GB 10.37 | RAM used GB 17.7 of 31.3 | /tmp used GB 5660.6
+16:32:15 Qwen3-1.7B-x2 full layer 25 {'pass1': 1146.3, 'chol': 87.3, 'gptq': 1341.0, 'pass2': 457.6} elapsed 4109 gpu peak GB 10.37 | RAM used GB 17.6 of 31.3 | /tmp used GB 5661.2
+16:34:12 Qwen3-1.7B-x2 full layer 26 {'pass1': 1190.4, 'chol': 90.7, 'gptq': 1392.9, 'pass2': 475.3} elapsed 4226 gpu peak GB 10.37 | RAM used GB 17.6 of 31.3 | /tmp used GB 5661.8
+16:35:16 Qwen3-1.7B-x2 full AWQ layer 27 job part-mode mix | best ratio, loss / RTN loss: {'attn': (0.2, 0.48), 'mlp': (0.2, 0.101), 'down': (0.25, 0.03)}
+16:35:26 Qwen3-1.7B-x2 full AWQ layer 27 job part-mode mix | best ratio, loss / RTN loss: {'attn': (0.2, 0.471), 'mlp': (0.2, 0.116), 'down': (0.25, 0.029)}
+16:35:39 Qwen3-1.7B-x2 full AWQ layer 27 job part-mode bal | best ratio, loss / RTN loss: {'attn': (0.05, 0.555), 'mlp': (0.1, 0.22), 'down': (0.2, 0.151)}
+16:35:52 Qwen3-1.7B-x2 full AWQ layer 27 job part-mode bal | best ratio, loss / RTN loss: {'attn': (0.1, 0.552), 'mlp': (0.1, 0.245), 'down': (0.2, 0.149)}
+16:36:09 Qwen3-1.7B-x2 full layer 27 {'pass1': 1234.4, 'chol': 94.0, 'gptq': 1444.8, 'pass2': 492.8} elapsed 4342 gpu peak GB 10.37 | RAM used GB 17.6 of 31.3 | /tmp used GB 5662.4
+16:51:29 Qwen3-1.7B-x2 full rtn                en=  8.18 ru=  6.05 hi=  8.90 bn= 10.85 sw=  7.67 | worst=13.41 mean=7.70 (21 langs) | no-start-token mean 8.36 | WikiText-2 ppl no-start 11.52 start 11.62 (base 9.39 9.47) | 592s
+17:01:16 Qwen3-1.7B-x2 full mag                en=125.65 ru=179.14 hi=189.69 bn=178.07 sw= 80.63 | worst=207.06 mean=148.22 (21 langs) | no-start-token mean 148.02 | WikiText-2 ppl no-start 290.30 start 320.05 (base 9.39 9.47) | 1179s
+17:11:10 Qwen3-1.7B-x2 full gptq|EN|0.01|mid|d0 en=  3.37 ru=  6.61 hi= 12.06 bn= 14.69 sw=  6.88 | worst=19.32 mean=8.54 (21 langs) | no-start-token mean 9.27 | WikiText-2 ppl no-start 10.06 start 10.19 (base 9.39 9.47) | 1773s
+17:21:04 Qwen3-1.7B-x2 full gptq|C4S|0.01|mid|d0 en=  3.56 ru=  7.37 hi= 11.17 bn= 15.91 sw=  6.76 | worst=21.12 mean=9.10 (21 langs) | no-start-token mean 9.90 | WikiText-2 ppl no-start 10.14 start 10.27 (base 9.39 9.47) | 2367s
+17:30:59 Qwen3-1.7B-x2 full gptq|C4S|0.01|bos|d0 en=  3.84 ru=  6.99 hi= 11.49 bn= 15.07 sw=  6.87 | worst=20.39 mean=8.77 (21 langs) | no-start-token mean 9.80 | WikiText-2 ppl no-start 10.15 start 10.19 (base 9.39 9.47) | 2963s
+17:40:44 Qwen3-1.7B-x2 full sgpt|EN|0.01|mid|d0 en=  8.83 ru= 52.69 hi=119.39 bn=117.88 sw= 27.86 | worst=129.14 mean=66.09 (21 langs) | no-start-token mean 66.46 | WikiText-2 ppl no-start 12.89 start 13.04 (base 9.39 9.47) | 3547s
+17:50:40 Qwen3-1.7B-x2 full awq|EN|mid|d0      en=  1.43 ru=  3.86 hi=  7.44 bn=  9.18 sw=  4.84 | worst=11.10 mean=5.44 (21 langs) | no-start-token mean 5.85 | WikiText-2 ppl no-start 9.99 start 10.09 (base 9.39 9.47) | 4143s
+18:00:19 Qwen3-1.7B-x2 full wanda|EN|mid|d0    en= 11.78 ru= 44.07 hi=113.09 bn=105.89 sw= 26.81 | worst=124.10 mean=62.93 (21 langs) | no-start-token mean 64.30 | WikiText-2 ppl no-start 13.90 start 14.03 (base 9.39 9.47) | 4722s
+18:10:03 Qwen3-1.7B-x2 full sgpt|EN|0.01|bos|d0 en=  8.53 ru= 50.40 hi=116.76 bn=114.94 sw= 24.84 | worst=130.20 mean=64.48 (21 langs) | no-start-token mean 66.30 | WikiText-2 ppl no-start 12.86 start 12.97 (base 9.39 9.47) | 5306s
+18:20:00 Qwen3-1.7B-x2 full awq|EN|bos|d0      en=  1.60 ru=  4.05 hi=  7.25 bn=  9.20 sw=  4.54 | worst=11.17 mean=5.56 (21 langs) | no-start-token mean 5.91 | WikiText-2 ppl no-start 9.99 start 10.08 (base 9.39 9.47) | 5903s
+18:29:39 Qwen3-1.7B-x2 full wanda|EN|bos|d0    en= 11.45 ru= 44.13 hi=110.87 bn=105.13 sw= 27.22 | worst=123.78 mean=62.58 (21 langs) | no-start-token mean 64.50 | WikiText-2 ppl no-start 13.93 start 14.02 (base 9.39 9.47) | 6482s
+18:39:25 Qwen3-1.7B-x2 full sgpt|BAL21|0.01|mid|d0 en= 13.65 ru= 15.69 hi= 19.22 bn= 22.93 sw=  9.23 | worst=28.40 mean=16.13 (21 langs) | no-start-token mean 15.81 | WikiText-2 ppl no-start 14.38 start 14.53 (base 9.39 9.47) | 7068s
+18:49:21 Qwen3-1.7B-x2 full awq|BAL21|mid|d0   en=  1.94 ru=  3.19 hi=  5.72 bn=  6.86 sw=  3.35 | worst=8.26 mean=3.96 (21 langs) | no-start-token mean 4.29 | WikiText-2 ppl no-start 10.00 start 10.10 (base 9.39 9.47) | 7664s
+18:59:01 Qwen3-1.7B-x2 full wanda|BAL21|mid|d0 en= 18.20 ru= 26.33 hi= 47.00 bn= 60.39 sw= 19.30 | worst=71.57 mean=32.49 (21 langs) | no-start-token mean 31.07 | WikiText-2 ppl no-start 16.54 start 16.83 (base 9.39 9.47) | 8244s
+19:08:47 Qwen3-1.7B-x2 full sgpt|BAL21|0.01|bos|d0 en= 13.25 ru= 15.02 hi= 19.30 bn= 22.69 sw=  8.14 | worst=27.68 mean=15.67 (21 langs) | no-start-token mean 16.34 | WikiText-2 ppl no-start 14.42 start 14.54 (base 9.39 9.47) | 8830s
+19:18:43 Qwen3-1.7B-x2 full awq|BAL21|bos|d0   en=  2.10 ru=  2.95 hi=  5.57 bn=  6.57 sw=  3.16 | worst=8.29 mean=3.92 (21 langs) | no-start-token mean 4.30 | WikiText-2 ppl no-start 9.99 start 10.08 (base 9.39 9.47) | 9426s
+19:28:22 Qwen3-1.7B-x2 full wanda|BAL21|bos|d0 en= 17.21 ru= 23.34 hi= 45.74 bn= 56.69 sw= 18.45 | worst=68.99 mean=30.62 (21 langs) | no-start-token mean 31.37 | WikiText-2 ppl no-start 16.60 start 16.68 (base 9.39 9.47) | 10006s
+19:28:25 Qwen3-1.7B-x2 DONE; total elapsed 14678
+19:28:26 Qwen3-1.7B-x3c4 start token 151643 <|endoftext|>
+19:28:29 Qwen3-1.7B-x3c4 C4 windows 128 x 2048
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+19:28:37 Qwen3-1.7B-x3c4 WikiText-2 windows 146 | FLORES tokens per passage (mean, max): {'en': (106, 279), 'ru': (184, 490), 'hi': (456, 1273), 'bn': (524, 1328), 'sw': (202, 544), 'zh': (117, 294), 'es': (164, 442), 'fr': (171, 452), 'de': (171, 457), 'ja': (153, 381), 'ar': (179, 475), 'ko': (177, 459), 'tr': (177, 478), 'vi': (155, 361), 'th': (279, 726), 'id': (168, 428), 'fa': (283, 689), 'ur': (345, 904), 'ta': (658, 1747), 'te': (755, 1967), 'yo': (292, 663)}
+19:28:37 Qwen3-1.7B-x3c4 jobs [('gptq|ENC4|0.01|mid|d0', 128, 0.0099)]
+19:30:05 Qwen3-1.7B-x3c4 amp check: max relative gap 5.402889189309772e-05 use amp: True
+19:32:16 Qwen3-1.7B-x3c4 baseline BPB {'en': 0.8451, 'ru': 0.565, 'hi': 0.5788, 'bn': 0.6126, 'sw': 2.1174, 'zh': 1.0723, 'es': 0.9209, 'fr': 0.8301, 'de': 0.9187, 'ja': 0.8983, 'ar': 0.8413, 'ko': 1.0743, 'tr': 1.1527, 'vi': 0.8178, 'th': 0.4728, 'id': 1.0192, 'fa': 0.8606, 'ur': 0.9757, 'ta': 0.5327, 'te': 0.6355, 'yo': 2.4505} sec 130.7
+19:34:26 Qwen3-1.7B-x3c4 original weights stored as torch.bfloat16
+19:34:59 Qwen3-1.7B-x3c4 smoke layer 0 {'pass1': 11.1, 'chol': 0.5, 'gptq': 2.7, 'pass2': 6.5} elapsed 15072 gpu peak GB 8.8 | RAM used GB 11.1 of 31.3 | /tmp used GB 5645.7
+19:35:20 Qwen3-1.7B-x3c4 smoke layer 1 {'pass1': 22.2, 'chol': 1.0, 'gptq': 5.2, 'pass2': 12.9} elapsed 15093 gpu peak GB 8.8 | RAM used GB 11.0 of 31.3 | /tmp used GB 5645.7
+19:35:49 Qwen3-1.7B-x3c4 smoke gptq|ENC4|0.01|mid|d0 en= -0.38 ru=  0.12 hi=  0.37 bn=  2.37 sw=  0.43 | worst=5.05 mean=1.06 (21 langs) | no-start-token mean 1.35 | WikiText-2 ppl no-start 8.94 start 9.00 (base 8.93 8.96) | 19s
+19:35:49 Qwen3-1.7B-x3c4 SMOKE OK 82.6 s
+19:35:49 Qwen3-1.7B-x3c4 disk for compressed weights: need about 0.8 GB, free 2511.2 GB
+19:36:12 Qwen3-1.7B-x3c4 full layer 0 {'pass1': 11.0, 'chol': 0.5, 'gptq': 2.6, 'pass2': 6.4} elapsed 15146 gpu peak GB 8.83 | RAM used GB 13.1 of 31.3 | /tmp used GB 5645.7
+19:36:33 Qwen3-1.7B-x3c4 full layer 1 {'pass1': 22.1, 'chol': 1.0, 'gptq': 5.1, 'pass2': 12.8} elapsed 15166 gpu peak GB 8.83 | RAM used GB 13.1 of 31.3 | /tmp used GB 5645.7
+19:36:54 Qwen3-1.7B-x3c4 full layer 2 {'pass1': 33.1, 'chol': 1.5, 'gptq': 7.7, 'pass2': 19.2} elapsed 15187 gpu peak GB 8.83 | RAM used GB 13.1 of 31.3 | /tmp used GB 5645.7
+19:37:14 Qwen3-1.7B-x3c4 full layer 3 {'pass1': 44.1, 'chol': 2.0, 'gptq': 10.2, 'pass2': 25.6} elapsed 15207 gpu peak GB 8.83 | RAM used GB 13.1 of 31.3 | /tmp used GB 5645.7
+19:37:35 Qwen3-1.7B-x3c4 full layer 4 {'pass1': 55.2, 'chol': 2.5, 'gptq': 12.7, 'pass2': 32.1} elapsed 15228 gpu peak GB 8.83 | RAM used GB 13.1 of 31.3 | /tmp used GB 5645.8
+19:37:55 Qwen3-1.7B-x3c4 full layer 5 {'pass1': 66.3, 'chol': 3.0, 'gptq': 15.3, 'pass2': 38.5} elapsed 15249 gpu peak GB 8.83 | RAM used GB 13.0 of 31.3 | /tmp used GB 5645.8
+19:38:16 Qwen3-1.7B-x3c4 full layer 6 {'pass1': 77.3, 'chol': 3.5, 'gptq': 17.8, 'pass2': 44.9} elapsed 15269 gpu peak GB 8.83 | RAM used GB 13.0 of 31.3 | /tmp used GB 5645.8
+19:38:37 Qwen3-1.7B-x3c4 full layer 7 {'pass1': 88.4, 'chol': 4.0, 'gptq': 20.3, 'pass2': 51.3} elapsed 15290 gpu peak GB 8.83 | RAM used GB 13.1 of 31.3 | /tmp used GB 5645.8
+19:38:57 Qwen3-1.7B-x3c4 full layer 8 {'pass1': 99.5, 'chol': 4.5, 'gptq': 22.9, 'pass2': 57.7} elapsed 15310 gpu peak GB 8.83 | RAM used GB 13.1 of 31.3 | /tmp used GB 5645.9
+19:39:18 Qwen3-1.7B-x3c4 full layer 9 {'pass1': 110.5, 'chol': 5.0, 'gptq': 25.4, 'pass2': 64.2} elapsed 15331 gpu peak GB 8.83 | RAM used GB 13.0 of 31.3 | /tmp used GB 5645.9
+19:39:38 Qwen3-1.7B-x3c4 full layer 10 {'pass1': 121.6, 'chol': 5.6, 'gptq': 27.9, 'pass2': 70.6} elapsed 15352 gpu peak GB 8.83 | RAM used GB 13.1 of 31.3 | /tmp used GB 5645.9
+19:39:59 Qwen3-1.7B-x3c4 full layer 11 {'pass1': 132.7, 'chol': 6.1, 'gptq': 30.5, 'pass2': 77.0} elapsed 15372 gpu peak GB 8.83 | RAM used GB 13.1 of 31.3 | /tmp used GB 5645.9
+19:40:20 Qwen3-1.7B-x3c4 full layer 12 {'pass1': 143.8, 'chol': 6.6, 'gptq': 33.0, 'pass2': 83.4} elapsed 15393 gpu peak GB 8.83 | RAM used GB 13.0 of 31.3 | /tmp used GB 5646.0
+19:40:40 Qwen3-1.7B-x3c4 full layer 13 {'pass1': 154.8, 'chol': 7.1, 'gptq': 35.5, 'pass2': 89.8} elapsed 15413 gpu peak GB 8.83 | RAM used GB 13.1 of 31.3 | /tmp used GB 5646.0
+19:41:01 Qwen3-1.7B-x3c4 full layer 14 {'pass1': 165.9, 'chol': 7.6, 'gptq': 38.1, 'pass2': 96.2} elapsed 15434 gpu peak GB 8.83 | RAM used GB 13.1 of 31.3 | /tmp used GB 5646.0
+19:41:21 Qwen3-1.7B-x3c4 full layer 15 {'pass1': 176.9, 'chol': 8.1, 'gptq': 40.6, 'pass2': 102.6} elapsed 15454 gpu peak GB 8.83 | RAM used GB 13.1 of 31.3 | /tmp used GB 5646.0
+19:41:42 Qwen3-1.7B-x3c4 full layer 16 {'pass1': 188.0, 'chol': 8.6, 'gptq': 43.1, 'pass2': 109.0} elapsed 15475 gpu peak GB 8.83 | RAM used GB 13.1 of 31.3 | /tmp used GB 5646.1
+19:42:03 Qwen3-1.7B-x3c4 full layer 17 {'pass1': 199.1, 'chol': 9.1, 'gptq': 45.7, 'pass2': 115.5} elapsed 15496 gpu peak GB 8.83 | RAM used GB 13.1 of 31.3 | /tmp used GB 5646.1
+19:42:23 Qwen3-1.7B-x3c4 full layer 18 {'pass1': 210.2, 'chol': 9.6, 'gptq': 48.2, 'pass2': 121.9} elapsed 15516 gpu peak GB 8.83 | RAM used GB 13.0 of 31.3 | /tmp used GB 5646.1
+19:42:44 Qwen3-1.7B-x3c4 full layer 19 {'pass1': 221.3, 'chol': 10.1, 'gptq': 50.7, 'pass2': 128.4} elapsed 15537 gpu peak GB 8.83 | RAM used GB 13.1 of 31.3 | /tmp used GB 5646.1
+19:43:04 Qwen3-1.7B-x3c4 full layer 20 {'pass1': 232.4, 'chol': 10.6, 'gptq': 53.2, 'pass2': 134.8} elapsed 15558 gpu peak GB 8.83 | RAM used GB 13.1 of 31.3 | /tmp used GB 5646.2
+19:43:25 Qwen3-1.7B-x3c4 full layer 21 {'pass1': 243.5, 'chol': 11.1, 'gptq': 55.7, 'pass2': 141.2} elapsed 15578 gpu peak GB 8.83 | RAM used GB 13.0 of 31.3 | /tmp used GB 5646.2
+19:43:46 Qwen3-1.7B-x3c4 full layer 22 {'pass1': 254.6, 'chol': 11.6, 'gptq': 58.2, 'pass2': 147.7} elapsed 15599 gpu peak GB 8.83 | RAM used GB 13.1 of 31.3 | /tmp used GB 5646.2
+19:44:06 Qwen3-1.7B-x3c4 full layer 23 {'pass1': 265.7, 'chol': 12.1, 'gptq': 60.7, 'pass2': 154.1} elapsed 15620 gpu peak GB 8.83 | RAM used GB 13.1 of 31.3 | /tmp used GB 5646.2
+19:44:27 Qwen3-1.7B-x3c4 full layer 24 {'pass1': 276.9, 'chol': 12.6, 'gptq': 63.3, 'pass2': 160.5} elapsed 15640 gpu peak GB 8.83 | RAM used GB 13.1 of 31.3 | /tmp used GB 5646.3
+19:44:48 Qwen3-1.7B-x3c4 full layer 25 {'pass1': 288.0, 'chol': 13.2, 'gptq': 65.8, 'pass2': 167.0} elapsed 15661 gpu peak GB 8.83 | RAM used GB 13.1 of 31.3 | /tmp used GB 5646.3
+19:45:08 Qwen3-1.7B-x3c4 full layer 26 {'pass1': 299.1, 'chol': 13.7, 'gptq': 68.4, 'pass2': 173.4} elapsed 15682 gpu peak GB 8.83 | RAM used GB 13.0 of 31.3 | /tmp used GB 5646.3
+19:45:29 Qwen3-1.7B-x3c4 full layer 27 {'pass1': 310.2, 'chol': 14.2, 'gptq': 70.9, 'pass2': 179.8} elapsed 15702 gpu peak GB 8.83 | RAM used GB 13.0 of 31.3 | /tmp used GB 5646.3
+20:00:49 Qwen3-1.7B-x3c4 full gptq|ENC4|0.01|mid|d0 en=  5.49 ru=  9.39 hi= 14.96 bn= 20.77 sw=  8.74 | worst=27.46 mean=11.63 (21 langs) | no-start-token mean 12.10 | WikiText-2 ppl no-start 10.50 start 10.64 (base 9.39 9.47) | 593s
+20:00:51 Qwen3-1.7B-x3c4 DONE; total elapsed 16624
+20:00:52 ALL DONE 16625 s
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __script__.ipynb to html
+[NbConvertApp] Writing 615762 bytes to __results__.html

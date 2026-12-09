@@ -1,0 +1,1232 @@
+{
+ "cells": [
+  {
+   "model": "Llama-3.2-1B",
+   "setting": "gptq",
+   "source": "3_Mechanism_and_Toolkit_Settings\\E13_Act-order_and_symmetric_quantization_Llama-3.2-1B\\results_Llama-3.2-1B-x7a.json",
+   "row": {
+    "omit": {
+     "D": 20.88369143837638,
+     "bn": 55.06738659544838,
+     "std": 14.368361428176813,
+     "start": 11.744213166689963
+    },
+    "keep": {
+     "D": 10.779847602554307,
+     "bn": 27.38403419965092,
+     "std": 4134.511197940599,
+     "start": 10.616459919824907
+    },
+    "delete": {
+     "D": 18.499616091327177,
+     "bn": 48.961441373520586,
+     "std": 11.329090932032194,
+     "start": 11.354159328953928
+    }
+   },
+   "best": "keep",
+   "pick_std": "delete",
+   "pick_start": "keep",
+   "cost_std": 7.7197684887728695,
+   "cost_std_bn": 21.577407173869666,
+   "cost_start": 0.0,
+   "group": "Native base (Llama, Gemma, Mistral)"
+  },
+  {
+   "model": "Llama-3.2-1B",
+   "setting": "gptq_act",
+   "source": "3_Mechanism_and_Toolkit_Settings\\E13_Act-order_and_symmetric_quantization_Llama-3.2-1B\\results_Llama-3.2-1B-x7a.json",
+   "row": {
+    "omit": {
+     "D": 14.773960560857093,
+     "bn": 39.68779800264397,
+     "std": 10.508730580052285,
+     "start": 10.824536584014869
+    },
+    "keep": {
+     "D": 10.290425814736677,
+     "bn": 25.367901933033778,
+     "std": 839.1846616020455,
+     "start": 10.482672343813803
+    },
+    "delete": {
+     "D": 35.51717903110781,
+     "bn": 87.41741264723481,
+     "std": 13.133005476023008,
+     "start": 13.029513455805953
+    }
+   },
+   "best": "keep",
+   "pick_std": "omit",
+   "pick_start": "keep",
+   "cost_std": 4.483534746120416,
+   "cost_std_bn": 14.319896069610195,
+   "cost_start": 0.0,
+   "group": "Native base (Llama, Gemma, Mistral)"
+  },
+  {
+   "model": "Llama-3.2-1B",
+   "setting": "gptq_sym",
+   "source": "3_Mechanism_and_Toolkit_Settings\\E13_Act-order_and_symmetric_quantization_Llama-3.2-1B\\results_Llama-3.2-1B-x7b.json",
+   "row": {
+    "omit": {
+     "D": 28.474128631741284,
+     "bn": 65.7252580592828,
+     "std": 15.50594100141028,
+     "start": 11.989391165967037
+    },
+    "keep": {
+     "D": 14.113515823370623,
+     "bn": 36.06336414022735,
+     "std": 4376.371562882031,
+     "start": 10.776869171078586
+    },
+    "delete": {
+     "D": 24.442779526539393,
+     "bn": 64.23766066625507,
+     "std": 11.699179626874837,
+     "start": 11.694455419911119
+    }
+   },
+   "best": "keep",
+   "pick_std": "delete",
+   "pick_start": "keep",
+   "cost_std": 10.32926370316877,
+   "cost_std_bn": 28.174296526027717,
+   "cost_start": 0.0,
+   "group": "Native base (Llama, Gemma, Mistral)"
+  },
+  {
+   "model": "Llama-3.2-1B",
+   "setting": "gptq_sym_act",
+   "source": "3_Mechanism_and_Toolkit_Settings\\E13_Act-order_and_symmetric_quantization_Llama-3.2-1B\\results_Llama-3.2-1B-x7b.json",
+   "row": {
+    "omit": {
+     "D": 22.670024117839905,
+     "bn": 64.36273523693042,
+     "std": 10.817460764691525,
+     "start": 11.378126585079668
+    },
+    "keep": {
+     "D": 13.686455519494412,
+     "bn": 37.74749684745966,
+     "std": 20.025652363976413,
+     "start": 10.641240362558404
+    },
+    "delete": {
+     "D": 61.963218789397125,
+     "bn": 143.5115277660274,
+     "std": 16.78251853858299,
+     "start": 16.308757592838436
+    }
+   },
+   "best": "keep",
+   "pick_std": "omit",
+   "pick_start": "keep",
+   "cost_std": 8.983568598345492,
+   "cost_std_bn": 26.61523838947076,
+   "cost_start": 0.0,
+   "group": "Native base (Llama, Gemma, Mistral)"
+  },
+  {
+   "model": "Llama-3.2-3B",
+   "setting": "gptq_act",
+   "source": "6_Reviewer_Response_Experiments_25Nov\\E13a_Act-order_and_symmetric_Llama-3.2-3B\\results_Llama-3.2-3B-x7a.json",
+   "row": {
+    "omit": {
+     "D": 4.994523474416901,
+     "bn": 8.687316367393727,
+     "std": 9.945348873875183,
+     "start": 8.17540508113994
+    },
+    "keep": {
+     "D": 4.170861494048282,
+     "bn": 7.691279734160816,
+     "std": 728.7719789460805,
+     "start": 8.124749810050478
+    },
+    "delete": {
+     "D": 10.513972758747974,
+     "bn": 20.381691525432167,
+     "std": 8.71801660888555,
+     "start": 8.678153412181253
+    }
+   },
+   "best": "keep",
+   "pick_std": "delete",
+   "pick_start": "keep",
+   "cost_std": 6.343111264699692,
+   "cost_std_bn": 12.690411791271352,
+   "cost_start": 0.0,
+   "group": "Native base (Llama, Gemma, Mistral)"
+  },
+  {
+   "model": "Llama-3.2-3B",
+   "setting": "gptq_sym",
+   "source": "6_Reviewer_Response_Experiments_25Nov\\E13a_Act-order_and_symmetric_Llama-3.2-3B\\results_Llama-3.2-3B-x7b.json",
+   "row": {
+    "omit": {
+     "D": 13.473007683089062,
+     "bn": 27.472113549736086,
+     "std": 53.10078523864614,
+     "start": 8.898952290645749
+    },
+    "keep": {
+     "D": 6.0547041217116275,
+     "bn": 11.064731829577346,
+     "std": 1430.876733346063,
+     "start": 8.260868527871954
+    },
+    "delete": {
+     "D": 10.656765384822457,
+     "bn": 20.66765786040019,
+     "std": 8.748797578999412,
+     "start": 8.685526661120326
+    }
+   },
+   "best": "keep",
+   "pick_std": "delete",
+   "pick_start": "keep",
+   "cost_std": 4.602061263110829,
+   "cost_std_bn": 9.602926030822845,
+   "cost_start": 0.0,
+   "group": "Native base (Llama, Gemma, Mistral)"
+  },
+  {
+   "model": "Llama-3.2-3B",
+   "setting": "gptq_sym_act",
+   "source": "6_Reviewer_Response_Experiments_25Nov\\E13a_Act-order_and_symmetric_Llama-3.2-3B\\results_Llama-3.2-3B-x7b.json",
+   "row": {
+    "omit": {
+     "D": 7.685037389279826,
+     "bn": 15.09963215515182,
+     "std": 10.500249091885486,
+     "start": 8.97488964656057
+    },
+    "keep": {
+     "D": 5.914863577126395,
+     "bn": 10.625834856611638,
+     "std": 144.1778270424344,
+     "start": 8.235267977659127
+    },
+    "delete": {
+     "D": 13.626142223038812,
+     "bn": 27.258113007269724,
+     "std": 8.89153387865577,
+     "start": 8.84877094064202
+    }
+   },
+   "best": "keep",
+   "pick_std": "delete",
+   "pick_start": "keep",
+   "cost_std": 7.711278645912417,
+   "cost_std_bn": 16.632278150658088,
+   "cost_start": 0.0,
+   "group": "Native base (Llama, Gemma, Mistral)"
+  },
+  {
+   "model": "Qwen3-1.7B",
+   "setting": "gptq_act",
+   "source": "6_Reviewer_Response_Experiments_25Nov\\E13a_Act-order_and_symmetric_Qwen3-1.7B\\results_Qwen3-1.7B-x7a.json",
+   "row": {
+    "omit": {
+     "D": 7.907535241110302,
+     "bn": 13.045447211618377,
+     "std": 9.839365854655606,
+     "start": 10.002824940609989
+    },
+    "keep": {
+     "D": 7.382266502369615,
+     "bn": 12.0055602437108,
+     "std": 9.912338539252701,
+     "start": 9.922091446169219
+    },
+    "delete": {
+     "D": 8.99854385442483,
+     "bn": 14.822427834151618,
+     "std": 9.997525598456264,
+     "start": 10.10972266570319
+    }
+   },
+   "best": "keep",
+   "pick_std": "omit",
+   "pick_start": "keep",
+   "cost_std": 0.5252687387406869,
+   "cost_std_bn": 1.0398869679075773,
+   "cost_start": 0.0,
+   "group": "Qwen (convention)"
+  },
+  {
+   "model": "Qwen3-1.7B",
+   "setting": "gptq_sym",
+   "source": "6_Reviewer_Response_Experiments_25Nov\\E13a_Act-order_and_symmetric_Qwen3-1.7B\\results_Qwen3-1.7B-x7b.json",
+   "row": {
+    "omit": {
+     "D": 13.0294367225995,
+     "bn": 21.40462292164733,
+     "std": 10.242220245038506,
+     "start": 10.692750260476894
+    },
+    "keep": {
+     "D": 11.774292617579261,
+     "bn": 20.299400766220256,
+     "std": 10.33251206841506,
+     "start": 10.344787249023065
+    },
+    "delete": {
+     "D": 14.877395635049352,
+     "bn": 24.751455171775216,
+     "std": 10.665834637921584,
+     "start": 10.906708319762192
+    }
+   },
+   "best": "keep",
+   "pick_std": "omit",
+   "pick_start": "keep",
+   "cost_std": 1.2551441050202392,
+   "cost_std_bn": 1.1052221554270751,
+   "cost_start": 0.0,
+   "group": "Qwen (convention)"
+  },
+  {
+   "model": "Qwen3-1.7B",
+   "setting": "gptq_sym_act",
+   "source": "6_Reviewer_Response_Experiments_25Nov\\E13a_Act-order_and_symmetric_Qwen3-1.7B\\results_Qwen3-1.7B-x7b.json",
+   "row": {
+    "omit": {
+     "D": 11.087765471438896,
+     "bn": 18.214359489225963,
+     "std": 10.038199581328422,
+     "start": 10.306533883238057
+    },
+    "keep": {
+     "D": 10.235802507582322,
+     "bn": 16.33145821294959,
+     "std": 10.145255657503764,
+     "start": 10.033857369724412
+    },
+    "delete": {
+     "D": 13.118173518382545,
+     "bn": 21.554583515016002,
+     "std": 10.297413835578617,
+     "start": 10.512499729029898
+    }
+   },
+   "best": "keep",
+   "pick_std": "omit",
+   "pick_start": "keep",
+   "cost_std": 0.8519629638565736,
+   "cost_std_bn": 1.882901276276371,
+   "cost_start": 0.0,
+   "group": "Qwen (convention)"
+  },
+  {
+   "model": "Llama-3.2-1B-Instruct",
+   "setting": "gptq",
+   "source": "6_Reviewer_Response_Experiments_25Nov\\E14_Instruct_sink_row_weight_and_translation_Llama-3.2-1B-Instruct\\results_Llama-3.2-1B-Instruct-x8a.json",
+   "row": {
+    "omit": {
+     "D": 44.15398976161146,
+     "bn": 79.62024130431593,
+     "std": 15.866866519680903,
+     "start": 39.54175741543893
+    },
+    "keep": {
+     "D": 23.09671636817358,
+     "bn": 47.09878218879751,
+     "std": 53.52150853669952,
+     "start": 29.73996172288531
+    },
+    "delete": {
+     "D": 11.986394144861977,
+     "bn": 21.71474556119646,
+     "std": 15.17276452851183,
+     "start": 15.249573244058636
+    }
+   },
+   "best": "delete",
+   "pick_std": "delete",
+   "pick_start": "delete",
+   "cost_std": 0.0,
+   "cost_std_bn": 0.0,
+   "cost_start": 0.0,
+   "group": "Llama-3.2-1B-Instruct"
+  },
+  {
+   "model": "Llama-3.2-1B-Instruct",
+   "setting": "gptq_act",
+   "source": "6_Reviewer_Response_Experiments_25Nov\\E14_Instruct_sink_row_weight_and_translation_Llama-3.2-1B-Instruct\\results_Llama-3.2-1B-Instruct-x8a.json",
+   "row": {
+    "omit": {
+     "D": 19.510462898943832,
+     "bn": 36.2471979113258,
+     "std": 13.944730053151671,
+     "start": 27.48980786559986
+    },
+    "keep": {
+     "D": 23.20686386876112,
+     "bn": 43.69812193625333,
+     "std": 71.06022072237758,
+     "start": 16.130088936233708
+    },
+    "delete": {
+     "D": 12.818356765624308,
+     "bn": 24.75578929328808,
+     "std": 26.57783068105096,
+     "start": 15.142964221014783
+    }
+   },
+   "best": "delete",
+   "pick_std": "omit",
+   "pick_start": "delete",
+   "cost_std": 6.692106133319523,
+   "cost_std_bn": 11.49140861803772,
+   "cost_start": 0.0,
+   "group": "Llama-3.2-1B-Instruct"
+  },
+  {
+   "model": "Llama-3.2-1B-Instruct",
+   "setting": "gptq_sym",
+   "source": "6_Reviewer_Response_Experiments_25Nov\\E14_Instruct_sink_row_weight_and_translation_Llama-3.2-1B-Instruct\\results_Llama-3.2-1B-Instruct-x8b.json",
+   "row": {
+    "omit": {
+     "D": 48.94040476158797,
+     "bn": 88.97911458179915,
+     "std": 16.494679755229036,
+     "start": 38.59936633729019
+    },
+    "keep": {
+     "D": 54.46015031013322,
+     "bn": 112.12384782495644,
+     "std": 292.7304336888923,
+     "start": 40.970423531793706
+    },
+    "delete": {
+     "D": 15.037863966728938,
+     "bn": 25.19965290331969,
+     "std": 15.508267435860622,
+     "start": 15.396095270779627
+    }
+   },
+   "best": "delete",
+   "pick_std": "delete",
+   "pick_start": "delete",
+   "cost_std": 0.0,
+   "cost_std_bn": 0.0,
+   "cost_start": 0.0,
+   "group": "Llama-3.2-1B-Instruct"
+  },
+  {
+   "model": "Llama-3.2-1B-Instruct",
+   "setting": "gptq_sym_act",
+   "source": "6_Reviewer_Response_Experiments_25Nov\\E14_Instruct_sink_row_weight_and_translation_Llama-3.2-1B-Instruct\\results_Llama-3.2-1B-Instruct-x8b.json",
+   "row": {
+    "omit": {
+     "D": 23.54358523400706,
+     "bn": 46.72763357560748,
+     "std": 14.314747078424496,
+     "start": 21.70036005583602
+    },
+    "keep": {
+     "D": 19.026146779785552,
+     "bn": 37.74574783881124,
+     "std": 102.12433754854109,
+     "start": 17.448254915147093
+    },
+    "delete": {
+     "D": 13.527599689638656,
+     "bn": 23.519881228965755,
+     "std": 63.4193157247875,
+     "start": 15.368536304139512
+    }
+   },
+   "best": "delete",
+   "pick_std": "omit",
+   "pick_start": "delete",
+   "cost_std": 10.015985544368405,
+   "cost_std_bn": 23.207752346641723,
+   "cost_start": 0.0,
+   "group": "Llama-3.2-1B-Instruct"
+  },
+  {
+   "model": "Qwen2.5-1.5B-Instruct",
+   "setting": "gptq",
+   "source": "6_Reviewer_Response_Experiments_25Nov\\E14_Instruct_sink_row_weight_and_translation_Qwen2.5-1.5B-Instruct\\results_Qwen2.5-1.5B-Instruct-x8a.json",
+   "row": {
+    "omit": {
+     "D": 10.91596097510774,
+     "bn": 19.912389111437246,
+     "std": 12.014275997296968,
+     "start": 12.026441434575094
+    },
+    "keep": {
+     "D": 7.694073381263158,
+     "bn": 13.692845534280519,
+     "std": 10.2438103943442,
+     "start": 10.27249826682243
+    },
+    "delete": {
+     "D": 10.295895614679418,
+     "bn": 17.734177865674017,
+     "std": 10.427838630646326,
+     "start": 10.452195658641324
+    }
+   },
+   "best": "keep",
+   "pick_std": "keep",
+   "pick_start": "keep",
+   "cost_std": 0.0,
+   "cost_std_bn": 0.0,
+   "cost_start": 0.0,
+   "group": "Qwen (convention)"
+  },
+  {
+   "model": "Qwen2.5-1.5B-Instruct",
+   "setting": "gptq_sym",
+   "source": "6_Reviewer_Response_Experiments_25Nov\\E14_Instruct_sink_row_weight_and_translation_Qwen2.5-1.5B-Instruct\\results_Qwen2.5-1.5B-Instruct-x8b.json",
+   "row": {
+    "omit": {
+     "D": 14.361735539611194,
+     "bn": 26.788235606199606,
+     "std": 12.8790311817431,
+     "start": 12.947334649280181
+    },
+    "keep": {
+     "D": 10.098723713535163,
+     "bn": 18.316321202759656,
+     "std": 10.559751364710028,
+     "start": 10.58358038049111
+    },
+    "delete": {
+     "D": 14.214470536350177,
+     "bn": 24.011758287884156,
+     "std": 11.046866218686409,
+     "start": 11.02225742016861
+    }
+   },
+   "best": "keep",
+   "pick_std": "keep",
+   "pick_start": "keep",
+   "cost_std": 0.0,
+   "cost_std_bn": 0.0,
+   "cost_start": 0.0,
+   "group": "Qwen (convention)"
+  },
+  {
+   "model": "Qwen2.5-1.5B-Instruct",
+   "setting": "gptq_act",
+   "source": "6_Reviewer_Response_Experiments_25Nov\\E14_Instruct_sink_row_weight_and_translation_Qwen2.5-1.5B-Instruct\\results_Qwen2.5-1.5B-Instruct-x8c.json",
+   "row": {
+    "omit": {
+     "D": 10.970031828797053,
+     "bn": 24.52566996535106,
+     "std": 10.191574104754213,
+     "start": 10.24285063880862
+    },
+    "keep": {
+     "D": 10.328170605938253,
+     "bn": 21.34573113090228,
+     "std": 10.176128289187226,
+     "start": 10.242639698103478
+    },
+    "delete": {
+     "D": 11.480139175646402,
+     "bn": 20.50216816942223,
+     "std": 10.418306178551711,
+     "start": 10.407109490720435
+    }
+   },
+   "best": "keep",
+   "pick_std": "keep",
+   "pick_start": "keep",
+   "cost_std": 0.0,
+   "cost_std_bn": 0.0,
+   "cost_start": 0.0,
+   "group": "Qwen (convention)"
+  },
+  {
+   "model": "Qwen2.5-1.5B-Instruct",
+   "setting": "gptq_sym_act",
+   "source": "6_Reviewer_Response_Experiments_25Nov\\E14_Instruct_sink_row_weight_and_translation_Qwen2.5-1.5B-Instruct\\results_Qwen2.5-1.5B-Instruct-x8d.json",
+   "row": {
+    "omit": {
+     "D": 11.931214905853,
+     "bn": 22.51761591729011,
+     "std": 10.423181353837519,
+     "start": 10.49799273972647
+    },
+    "keep": {
+     "D": 13.694386349622468,
+     "bn": 27.008967291000594,
+     "std": 10.448841244947557,
+     "start": 10.514338766958618
+    },
+    "delete": {
+     "D": 15.887805628204243,
+     "bn": 27.583954982512093,
+     "std": 10.89984704933903,
+     "start": 10.930298199923708
+    }
+   },
+   "best": "omit",
+   "pick_std": "omit",
+   "pick_start": "omit",
+   "cost_std": 0.0,
+   "cost_std_bn": 0.0,
+   "cost_start": 0.0,
+   "group": "Qwen (convention)"
+  },
+  {
+   "model": "Gemma-2-2B",
+   "setting": "gptq",
+   "source": "2_Cause_Start_Token_Row\\E05-06_Start_token_row_surgery_and_extra_samples_Gemma-2-2B\\results_Gemma-2-2B-x1.json",
+   "row": {
+    "omit": {
+     "D": 5.426358206574016,
+     "bn": 8.0767737412069,
+     "std": 76.08840078147036,
+     "start": 9.271819964143077
+    },
+    "keep": {
+     "D": 4.42302170410484,
+     "bn": 7.0174992348910115,
+     "std": 65.9944104720665,
+     "start": 9.02427224799739
+    },
+    "delete": {
+     "D": 4.5675850996556715,
+     "bn": 7.297190471409598,
+     "std": 64.12924006608158,
+     "start": 9.103374261587431
+    }
+   },
+   "best": "keep",
+   "pick_std": "delete",
+   "pick_start": "keep",
+   "cost_std": 0.14456339555083186,
+   "cost_std_bn": 0.27969123651858663,
+   "cost_start": 0.0,
+   "group": "Native base (Llama, Gemma, Mistral)"
+  },
+  {
+   "model": "Qwen3-0.6B",
+   "setting": "gptq",
+   "source": "2_Cause_Start_Token_Row\\E05-06_Start_token_row_surgery_and_extra_samples_Qwen3-0.6B_Llama-3.2-1B\\results_Qwen3-0.6B-x1.json",
+   "row": {
+    "omit": {
+     "D": 14.281411067542706,
+     "bn": 26.914505375008744,
+     "std": 13.869555508520781,
+     "start": 13.965124477052877
+    },
+    "keep": {
+     "D": 13.953020544083207,
+     "bn": 25.717895605354848,
+     "std": 13.832538871685687,
+     "start": 13.908339781935345
+    },
+    "delete": {
+     "D": 18.76892050751902,
+     "bn": 35.26017582287788,
+     "std": 14.87743131487958,
+     "start": 14.961545574318949
+    }
+   },
+   "best": "keep",
+   "pick_std": "keep",
+   "pick_start": "keep",
+   "cost_std": 0.0,
+   "cost_std_bn": 0.0,
+   "cost_start": 0.0,
+   "group": "Qwen (convention)"
+  },
+  {
+   "model": "Qwen3-1.7B",
+   "setting": "gptq",
+   "source": "2_Cause_Start_Token_Row\\E05-06_Start_token_row_surgery_and_extra_samples_Qwen3-1.7B\\results_Qwen3-1.7B-x1.json",
+   "row": {
+    "omit": {
+     "D": 8.535297689236709,
+     "bn": 14.691557578559934,
+     "std": 10.062451469934231,
+     "start": 10.189281180816662
+    },
+    "keep": {
+     "D": 8.104365230742536,
+     "bn": 13.748804789937585,
+     "std": 10.049948371939575,
+     "start": 10.084760890464961
+    },
+    "delete": {
+     "D": 11.49668333970535,
+     "bn": 19.37021453992731,
+     "std": 10.476863631816128,
+     "start": 10.60064866781298
+    }
+   },
+   "best": "keep",
+   "pick_std": "keep",
+   "pick_start": "keep",
+   "cost_std": 0.0,
+   "cost_std_bn": 0.0,
+   "cost_start": 0.0,
+   "group": "Qwen (convention)"
+  },
+  {
+   "model": "Llama-3.2-3B",
+   "setting": "gptq",
+   "source": "6_Reviewer_Response_Experiments_25Nov\\E12a_Mechanism_dose_response_random_control_Llama-3.2-3B\\results_Llama-3.2-3B-x6.json",
+   "row": {
+    "omit": {
+     "D": 9.144997350866598,
+     "bn": 17.503422262269353,
+     "std": 137.09681473164454,
+     "start": 8.57570392704474
+    },
+    "keep": {
+     "D": 4.634524522036175,
+     "bn": 8.480873954520174,
+     "std": 3965.2764060857935,
+     "start": 8.16281915354344
+    },
+    "delete": {
+     "D": 7.728261445217406,
+     "bn": 14.154154476676407,
+     "std": 8.470501586161307,
+     "start": 8.449714986532596
+    }
+   },
+   "best": "keep",
+   "pick_std": "delete",
+   "pick_start": "keep",
+   "cost_std": 3.093736923181231,
+   "cost_std_bn": 5.673280522156233,
+   "cost_start": 0.0,
+   "group": "Native base (Llama, Gemma, Mistral)"
+  },
+  {
+   "model": "Llama-3.1-8B",
+   "setting": "gptq",
+   "source": "1_Main_Result_GPTQ_vs_RTN_10_models\\E02a_Big_model_Llama-3.1-8B_English_calibration\\results_Llama-3.1-8B-A.json;2_Cause_Start_Token_Row\\E08_Start_token_row_on_big_Llama_Llama-3.1-8B\\results_Llama-3.1-8B-x1.json",
+   "row": {
+    "omit": {
+     "D": 9.240781158025648,
+     "bn": 16.259615768021128,
+     "std": 10.185762561610565,
+     "start": 6.818839984093274
+    },
+    "keep": {
+     "D": 4.880572264406051,
+     "bn": 7.802429036458536,
+     "std": 9481.156916686843,
+     "start": 6.560909528923822
+    },
+    "delete": {
+     "D": 9.032308352137472,
+     "bn": 15.587281442215417,
+     "std": 6.711621296521182,
+     "start": 6.768045104090747
+    }
+   },
+   "best": "keep",
+   "pick_std": "delete",
+   "pick_start": "keep",
+   "cost_std": 4.151736087731421,
+   "cost_std_bn": 7.784852405756881,
+   "cost_start": 0.0,
+   "group": "Native base (Llama, Gemma, Mistral)"
+  },
+  {
+   "model": "Mistral-7B",
+   "setting": "gptq (keep vs omit only)",
+   "source": "1_Main_Result_GPTQ_vs_RTN_10_models\\E02d_Big_model_Mistral-7B_English_calibration\\results_Mistral-7B-A.json",
+   "row": {
+    "omit": {
+     "D": 5.6264259347029855,
+     "bn": 12.563482374845414,
+     "std": 5.425294780936301,
+     "start": 5.526238404136447
+    },
+    "keep": {
+     "D": 3.0983544925572795,
+     "bn": 5.129890923035996,
+     "std": 5.447968810858617,
+     "start": 5.5177406324154115
+    }
+   },
+   "best": "keep",
+   "pick_std": "omit",
+   "pick_start": "keep",
+   "cost_std": 2.528071442145706,
+   "cost_std_bn": 7.433591451809418,
+   "cost_start": 0.0,
+   "group": "Native base (Llama, Gemma, Mistral)"
+  },
+  {
+   "model": "Qwen3-4B",
+   "setting": "gptq (keep vs omit only)",
+   "source": "1_Main_Result_GPTQ_vs_RTN_10_models\\E01e_Main_grid_Qwen3-4B\\results_Qwen3-4B-A.json",
+   "row": {
+    "omit": {
+     "D": 4.102961801716556,
+     "bn": 6.191246572543507,
+     "std": 8.18430333488552,
+     "start": 8.286978133536886
+    },
+    "keep": {
+     "D": 4.079762278067537,
+     "bn": 6.00378898980467,
+     "std": 8.19764216542237,
+     "start": 8.29414882465798
+    }
+   },
+   "best": "keep",
+   "pick_std": "omit",
+   "pick_start": "omit",
+   "cost_std": 0.023199523649019227,
+   "cost_std_bn": 0.18745758273883695,
+   "cost_start": 0.023199523649019227,
+   "group": "Qwen (convention)"
+  },
+  {
+   "model": "Llama-3.2-1B",
+   "setting": "GPTQModel, their recipe + rows",
+   "source": "9_Rev6_Dec/E23_GPTQModel_conflict_Llama-3.2-1B/results_Llama-3.2-1B-x10gm.json",
+   "row": {
+    "keep": {
+     "D": 12.970980187918034,
+     "bn": 34.40000803148515,
+     "std": 78.16025289608658,
+     "start": 10.172430081010068
+    },
+    "delete": {
+     "D": 41.778475435519965,
+     "bn": 109.13506923270431,
+     "std": 12.504889542674942,
+     "start": 12.525541293114832
+    }
+   },
+   "best": "keep",
+   "pick_std": "delete",
+   "pick_start": "keep",
+   "cost_std": 28.80749524760193,
+   "cost_std_bn": 74.73506120121917,
+   "cost_start": 0.0,
+   "group": "Native base (Llama, Gemma, Mistral)"
+  },
+  {
+   "model": "Llama-3.2-1B",
+   "setting": "GPTQModel, their recipe, our windows",
+   "source": "9_Rev6_Dec/E23_GPTQModel_conflict_Llama-3.2-1B/results_Llama-3.2-1B-x10gm.json",
+   "row": {
+    "keep": {
+     "D": 15.576503495602115,
+     "bn": 44.450748766624784,
+     "std": 16.015565609458896,
+     "start": 10.447686979669164
+    },
+    "delete": {
+     "D": 28.05373849491919,
+     "bn": 75.33557526907009,
+     "std": 11.567145512790091,
+     "start": 11.532954298164373
+    }
+   },
+   "best": "keep",
+   "pick_std": "delete",
+   "pick_start": "keep",
+   "cost_std": 12.477234999317076,
+   "cost_std_bn": 30.884826502445307,
+   "cost_start": 0.0,
+   "group": "Native base (Llama, Gemma, Mistral)"
+  },
+  {
+   "model": "Llama-3.2-1B",
+   "setting": "GPTQModel, our config",
+   "source": "9_Rev6_Dec/E23_GPTQModel_conflict_Llama-3.2-1B/results_Llama-3.2-1B-x10gm.json",
+   "row": {
+    "keep": {
+     "D": 10.600829406521436,
+     "bn": 26.778703404999106,
+     "std": 2124.300483899709,
+     "start": 10.034168553562704
+    },
+    "delete": {
+     "D": 18.805671118573372,
+     "bn": 48.827866276784746,
+     "std": 10.803854630005583,
+     "start": 10.79534286632594
+    }
+   },
+   "best": "keep",
+   "pick_std": "delete",
+   "pick_start": "keep",
+   "cost_std": 8.204841712051936,
+   "cost_std_bn": 22.04916287178564,
+   "cost_start": 0.0,
+   "group": "Native base (Llama, Gemma, Mistral)"
+  },
+  {
+   "model": "Llama-3.2-1B",
+   "setting": "textbook, their rows, sym+act",
+   "source": "9_Rev6_Dec/E24_Textbook_GPTQ_conflict_Llama-3.2-1B/results_Llama-3.2-1B-x10tb.json",
+   "row": {
+    "keep": {
+     "D": 15.165253473367768,
+     "bn": 40.05286585734553,
+     "std": 274.77176359898397,
+     "start": 10.164188481209198
+    },
+    "delete": {
+     "D": 60.83813729547083,
+     "bn": 127.92276740746091,
+     "std": 15.368414596832569,
+     "start": 15.21576593111879
+    },
+    "omit": {
+     "D": 59.015498991560946,
+     "bn": 123.68467693509344,
+     "std": 11.396829864379317,
+     "start": 32.05144020082443
+    }
+   },
+   "best": "keep",
+   "pick_std": "omit",
+   "pick_start": "keep",
+   "cost_std": 43.85024551819318,
+   "cost_std_bn": 83.6318110777479,
+   "cost_start": 0.0,
+   "group": "Native base (Llama, Gemma, Mistral)"
+  }
+ ],
+ "summary": {
+  "Native base (Llama, Gemma, Mistral)": {
+   "cells": 15,
+   "std_right": 0,
+   "start_right": 15,
+   "mean_cost_std": 10.228700802393586,
+   "mean_cost_std_bn": 24.138982093411315,
+   "max_cost_std": 43.85024551819318
+  },
+  "Llama base only": {
+   "cells": 13,
+   "std_right": 0,
+   "start_right": 13,
+   "mean_cost_std": 11.596759784477483,
+   "mean_cost_std_bn": 27.259342208680135,
+   "max_cost_std": 43.85024551819318
+  },
+  "Llama-3.2-1B-Instruct": {
+   "cells": 4,
+   "std_right": 2,
+   "start_right": 4,
+   "mean_cost_std": 4.177022919421982,
+   "mean_cost_std_bn": 8.67479024116986,
+   "max_cost_std": 10.015985544368405
+  },
+  "Qwen (convention)": {
+   "cells": 10,
+   "std_right": 6,
+   "start_right": 9,
+   "mean_cost_std": 0.26555753312665187,
+   "mean_cost_std_bn": 0.42154679823498603,
+   "max_cost_std": 1.2551441050202392
+  },
+  "all": {
+   "cells": 29,
+   "std_right": 8,
+   "start_right": 28,
+   "mean_cost_std": 5.958419967064078,
+   "mean_cost_std_bn": 13.827564149937901,
+   "max_cost_std": 43.85024551819318
+  }
+ },
+ "main_grid": {
+  "Llama-3.2-1B": {
+   "base": {
+    "std": 9.75717412405009,
+    "start": 9.813834274422721,
+    "D": null
+   },
+   "rtn": {
+    "std": 11.717474572942397,
+    "start": 11.87649618019854,
+    "D": 17.89571336495126
+   },
+   "omit": {
+    "std": 14.368361428176813,
+    "start": 11.744213166689963,
+    "D": 20.88369143837638
+   },
+   "keep": {
+    "std": 4134.511197940599,
+    "start": 10.616459919824907,
+    "D": 10.779847602554307
+   }
+  },
+  "Qwen3-0.6B": {
+   "base": {
+    "std": 12.660064230463437,
+    "start": 12.787677706009998,
+    "D": null
+   },
+   "rtn": {
+    "std": 16.147025912770037,
+    "start": 16.260366800070926,
+    "D": 12.531097638747502
+   },
+   "omit": {
+    "std": 13.869555508520781,
+    "start": 13.965124477052877,
+    "D": 14.281411067542706
+   },
+   "keep": {
+    "std": 13.832538871685687,
+    "start": 13.908339781935345,
+    "D": 13.953020544083207
+   }
+  },
+  "Qwen3-1.7B": {
+   "base": {
+    "std": 9.387970054435273,
+    "start": 9.473871044812514,
+    "D": null
+   },
+   "rtn": {
+    "std": 11.515440715153053,
+    "start": 11.616996305713782,
+    "D": 7.698787571200152
+   },
+   "omit": {
+    "std": 10.062451469934231,
+    "start": 10.189281180816662,
+    "D": 8.535297689236709
+   },
+   "keep": {
+    "std": 10.049948371939575,
+    "start": 10.084760890464961,
+    "D": 8.104365230742536
+   }
+  },
+  "Gemma-2-2B": {
+   "base": {
+    "std": 69.99238545743172,
+    "start": 8.709771720957054,
+    "D": null
+   },
+   "rtn": {
+    "std": 73.70182275870613,
+    "start": 9.432943833054429,
+    "D": 4.129100924452552
+   },
+   "omit": {
+    "std": 76.08840078147036,
+    "start": 9.271819964143077,
+    "D": 5.426358206574016
+   },
+   "keep": {
+    "std": 65.9944104720665,
+    "start": 9.02427224799739,
+    "D": 4.42302170410484
+   }
+  },
+  "Llama-3.2-3B": {
+   "base": {
+    "std": 7.816647943909646,
+    "start": 7.824277215836322,
+    "D": null
+   },
+   "rtn": {
+    "std": 8.489032005253343,
+    "start": 8.45322333140757,
+    "D": 5.311890815245089
+   },
+   "omit": {
+    "std": 137.09681473164454,
+    "start": 8.57570392704474,
+    "D": 9.144997350866598
+   },
+   "keep": {
+    "std": 3965.2764060857935,
+    "start": 8.16281915354344,
+    "D": 4.634524522036175
+   }
+  },
+  "Qwen3-4B": {
+   "base": {
+    "std": 7.8953519819207125,
+    "start": 8.005406563764025,
+    "D": null
+   },
+   "rtn": {
+    "std": 8.832541193932279,
+    "start": 8.939014229481957,
+    "D": 5.168461760695373
+   },
+   "omit": {
+    "std": 8.18430333488552,
+    "start": 8.286978133536886,
+    "D": 4.102961801716556
+   },
+   "keep": {
+    "std": 8.19764216542237,
+    "start": 8.29414882465798,
+    "D": 4.079762278067537
+   }
+  },
+  "Llama-3.1-8B": {
+   "base": {
+    "std": 6.173325955229058,
+    "start": 6.23612166198019,
+    "D": null
+   },
+   "rtn": {
+    "std": 6.712565866046289,
+    "start": 6.764999837278446,
+    "D": 5.189048057288904
+   },
+   "omit": {
+    "std": 10.185762561610565,
+    "start": 6.818839984093274,
+    "D": 9.240781158025648
+   },
+   "keep": {
+    "std": 9481.156916686843,
+    "start": 6.560909528923822,
+    "D": 4.880572264406051
+   }
+  },
+  "Mistral-7B": {
+   "base": {
+    "std": 5.325251970282528,
+    "start": 5.3987524183907505,
+    "D": null
+   },
+   "rtn": {
+    "std": 5.494951991205051,
+    "start": 5.545583416178669,
+    "D": 2.8305430512328664
+   },
+   "omit": {
+    "std": 5.425294780936301,
+    "start": 5.526238404136447,
+    "D": 5.6264259347029855
+   },
+   "keep": {
+    "std": 5.447968810858617,
+    "start": 5.5177406324154115,
+    "D": 3.0983544925572795
+   }
+  }
+ },
+ "per_model": {
+  "Llama-3.2-1B": {
+   "cells": 8,
+   "std_right": 0,
+   "start_right": 8
+  },
+  "Llama-3.2-3B": {
+   "cells": 4,
+   "std_right": 0,
+   "start_right": 4
+  },
+  "Qwen3-1.7B": {
+   "cells": 4,
+   "std_right": 1,
+   "start_right": 4
+  },
+  "Llama-3.2-1B-Instruct": {
+   "cells": 4,
+   "std_right": 2,
+   "start_right": 4
+  },
+  "Qwen2.5-1.5B-Instruct": {
+   "cells": 4,
+   "std_right": 4,
+   "start_right": 4
+  },
+  "Gemma-2-2B": {
+   "cells": 1,
+   "std_right": 0,
+   "start_right": 1
+  },
+  "Qwen3-0.6B": {
+   "cells": 1,
+   "std_right": 1,
+   "start_right": 1
+  },
+  "Llama-3.1-8B": {
+   "cells": 1,
+   "std_right": 0,
+   "start_right": 1
+  },
+  "Mistral-7B": {
+   "cells": 1,
+   "std_right": 0,
+   "start_right": 1
+  },
+  "Qwen3-4B": {
+   "cells": 1,
+   "std_right": 0,
+   "start_right": 0
+  }
+ },
+ "main_grid_picks": {
+  "Llama-3.2-1B": {
+   "best": "keep",
+   "pick_std": "omit",
+   "pick_start": "keep",
+   "D_gap": 10.103843835822074,
+   "start_gap": 1.1277532468650566
+  },
+  "Qwen3-0.6B": {
+   "best": "keep",
+   "pick_std": "keep",
+   "pick_start": "keep",
+   "D_gap": 0.3283905234594986,
+   "start_gap": 0.056784695117531925
+  },
+  "Qwen3-1.7B": {
+   "best": "keep",
+   "pick_std": "keep",
+   "pick_start": "keep",
+   "D_gap": 0.4309324584941727,
+   "start_gap": 0.10452029035170085
+  },
+  "Gemma-2-2B": {
+   "best": "keep",
+   "pick_std": "keep",
+   "pick_start": "keep",
+   "D_gap": 1.0033365024691765,
+   "start_gap": 0.2475477161456876
+  },
+  "Llama-3.2-3B": {
+   "best": "keep",
+   "pick_std": "omit",
+   "pick_start": "keep",
+   "D_gap": 4.510472828830423,
+   "start_gap": 0.4128847735013004
+  },
+  "Qwen3-4B": {
+   "best": "keep",
+   "pick_std": "omit",
+   "pick_start": "omit",
+   "D_gap": 0.023199523649019227,
+   "start_gap": 0.007170691121094919
+  },
+  "Llama-3.1-8B": {
+   "best": "keep",
+   "pick_std": "omit",
+   "pick_start": "keep",
+   "D_gap": 4.360208893619597,
+   "start_gap": 0.25793045516945234
+  },
+  "Mistral-7B": {
+   "best": "keep",
+   "pick_std": "omit",
+   "pick_start": "keep",
+   "D_gap": 2.528071442145706,
+   "start_gap": 0.008497771721035718
+  }
+ }
+}

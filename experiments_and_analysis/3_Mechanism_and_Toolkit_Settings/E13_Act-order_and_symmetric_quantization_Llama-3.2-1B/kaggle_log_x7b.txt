@@ -1,0 +1,306 @@
+06:30:28 device cuda Tesla T4 torch 2.11.0+cu130 transformers 5.20.2
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 32033.62 examples/s]
+06:30:40 data en articles 259 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 36137.02 examples/s]
+06:30:45 data ru articles 51 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 44532.35 examples/s]
+06:30:49 data hi articles 52 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 30153.88 examples/s]
+06:30:54 data bn articles 51 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 147484.81 examples/s]
+06:30:58 data sw articles 61 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 95899.03 examples/s]
+06:31:02 data zh articles 13 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 137518.16 examples/s]
+06:31:06 data es articles 15 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 137213.25 examples/s]
+06:31:10 data fr articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 81948.45 examples/s]
+06:31:14 data de articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 95884.42 examples/s]
+06:31:18 data ja articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 55957.21 examples/s]
+06:31:22 data ar articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 95721.51 examples/s]
+06:31:26 data ko articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 128515.09 examples/s]
+06:31:30 data tr articles 15 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 101811.73 examples/s]
+06:31:34 data vi articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 42410.50 examples/s]
+06:31:39 data th articles 15 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 157819.04 examples/s]
+06:31:45 data id articles 15 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 51832.72 examples/s]
+06:31:49 data fa articles 16 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 47263.31 examples/s]
+06:31:53 data ur articles 17 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 35377.72 examples/s]
+06:31:57 data ta articles 14 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 36577.17 examples/s]
+06:32:01 data te articles 13 passages 488 questions 900
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 111676.04 examples/s]
+06:32:05 data yo articles 14 passages 488 questions 900
+06:32:05 data done 121 s; common questions 900
+
+Generating test split:   0%|          | 0/4358 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 4358/4358 [00:00<00:00, 607672.10 examples/s]
+
+Generating train split:   0%|          | 0/36718 [00:00<?, ? examples/s]
+Generating train split: 100%|██████████| 36718/36718 [00:00<00:00, 834782.15 examples/s]
+
+Generating validation split:   0%|          | 0/3760 [00:00<?, ? examples/s]
+Generating validation split: 100%|██████████| 3760/3760 [00:00<00:00, 620205.41 examples/s]
+06:32:10 Llama-3.2-1B-x7b start token 128000 <|begin_of_text|>
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (289076 > 131072). Running this sequence through the model will result in indexing errors
+06:32:18 Llama-3.2-1B-x7b WikiText-2 windows 141 | FLORES tokens per passage (mean, max): {'en': (104, 278), 'ru': (167, 456), 'hi': (256, 706), 'bn': (595, 1534), 'sw': (198, 537), 'zh': (139, 361), 'es': (163, 443), 'fr': (170, 453), 'de': (170, 458), 'ja': (161, 411), 'ar': (179, 481), 'ko': (159, 415), 'tr': (149, 406), 'vi': (148, 352), 'th': (233, 604), 'id': (165, 424), 'fa': (162, 420), 'ur': (328, 851), 'ta': (805, 2120), 'te': (875, 2259), 'yo': (288, 643)}
+06:32:18 Llama-3.2-1B-x7b alt start token 198 'Ċ'
+06:32:18 Llama-3.2-1B-x7b row weight per job (None = all rows, weight 1) [('EN|0.01|mid|d0', 160, None), ('EN|0.01|bos|d0', 160, None), ('EN|0.01|bos-1|d0', 160, 81760), ('EN|0.01|midB|d0', 161, 81920), ('EN|0.01|midA0.25|d0', 161, 81800), ('EN|0.01|mid|d0', 160, None), ('EN|0.01|bos|d0', 160, None), ('EN|0.01|bos-1|d0', 160, 81760), ('EN|0.01|midB|d0', 161, 81920), ('EN|0.01|midA0.25|d0', 161, 81800)]
+06:32:18 Llama-3.2-1B-x7b X7 extra start-token row weight per job (alpha * n_windows) {'gptq_sym|EN|0.01|midB|d0': 160.00000388059198, 'gptq_sym|EN|0.01|midA0.25|d0': 40.000000970147994, 'gptq_sym_act|EN|0.01|midB|d0': 160.00000388059198, 'gptq_sym_act|EN|0.01|midA0.25|d0': 40.000000970147994}
+06:32:18 Llama-3.2-1B-x7b X7 variant key and quantisation config per job [('gptq_sym|EN|0.01|mid|d0', 'sym'), ('gptq_sym|EN|0.01|bos|d0', 'sym'), ('gptq_sym|EN|0.01|bos-1|d0', 'sym'), ('gptq_sym|EN|0.01|midB|d0', 'sym'), ('gptq_sym|EN|0.01|midA0.25|d0', 'sym'), ('gptq_sym_act|EN|0.01|mid|d0', 'sym_act'), ('gptq_sym_act|EN|0.01|bos|d0', 'sym_act'), ('gptq_sym_act|EN|0.01|bos-1|d0', 'sym_act'), ('gptq_sym_act|EN|0.01|midB|d0', 'sym_act'), ('gptq_sym_act|EN|0.01|midA0.25|d0', 'sym_act')]
+06:32:18 Llama-3.2-1B-x7b jobs [('EN|0.01|mid|d0', 160, 0.0099), ('EN|0.01|bos|d0', 160, 0.0099), ('EN|0.01|bos-1|d0', 160, 0.0099), ('EN|0.01|midB|d0', 161, 0.0099), ('EN|0.01|midA0.25|d0', 161, 0.0099), ('EN|0.01|mid|d0', 160, 0.0099), ('EN|0.01|bos|d0', 160, 0.0099), ('EN|0.01|bos-1|d0', 160, 0.0099), ('EN|0.01|midB|d0', 161, 0.0099), ('EN|0.01|midA0.25|d0', 161, 0.0099)]
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+06:33:20 Llama-3.2-1B-x7b amp check: max relative gap 3.107881730200445e-05 use amp: True
+06:34:37 Llama-3.2-1B-x7b baseline BPB {'en': 0.8229, 'ru': 0.5706, 'hi': 0.5447, 'bn': 0.6421, 'sw': 1.7485, 'zh': 1.2504, 'es': 0.9278, 'fr': 0.847, 'de': 0.9288, 'ja': 0.9478, 'ar': 0.8971, 'ko': 1.1267, 'tr': 1.1378, 'vi': 0.8457, 'th': 0.5164, 'id': 1.052, 'fa': 0.8109, 'ur': 0.9808, 'ta': 0.568, 'te': 0.6891, 'yo': 2.1894} sec 77.0
+06:35:53 Llama-3.2-1B-x7b original weights stored as torch.bfloat16
+06:35:55 Llama-3.2-1B-x7b X6 probe: unquantised start-token input norms per layer, q / o / down input: [(5.41, 1.01, 29.22), (5.25, 0.88, 623.85), (4.74, 1.33, 1.45), (5.63, 1.79, 1.56), (6.21, 2.89, 1.95), (6.16, 3.73, 2.13), (7.61, 4.86, 2.05), (6.98, 4.41, 2.42), (7.36, 4.06, 2.48), (6.62, 3.02, 2.56), (6.45, 2.88, 2.1), (6.34, 2.56, 2.1), (5.38, 2.6, 2.4), (6.01, 2.79, 6.95), (5.43, 2.54, 35.12), (7.36, 2.94, 196.25)]
+06:35:56 Llama-3.2-1B-x7b X7 unit check OK: act-order path with the identity permutation == non-act path bitwise (asym and sym), random permutation round-trips through storage {'ok': True, 'asym': {'identity_bitwise': True, 'n_jobs': 3, 'randperm_loss_vs_rtn': 0.028647298763119222}, 'sym': {'identity_bitwise': True, 'n_jobs': 3, 'randperm_loss_vs_rtn': 0.02151815937738458}}
+06:36:10 Llama-3.2-1B-x7b smoke premise: start-token rows at layer 0 identical across windows, max |diff| 0.0 EN|0.01|bos|d0
+CUDA extension not installed.
+time 3.73
+error 0.0008279116591438651
+06:37:05 Llama-3.2-1B-x7b smoke X7 reference check layer 0 site down qc sym relative difference 0.04040266200900078 identical 0.2637479305267334 loss ratio ours/reference 1.0001448564585451 perm agreement -
+time 3.66
+error 0.0006764789577573538
+06:37:11 Llama-3.2-1B-x7b smoke X7 reference check layer 0 site down qc sym_act relative difference 0.03879309073090553 identical 0.25750917196273804 loss ratio ours/reference 1.0021817960892685 perm agreement 1.0
+time 0.92
+error 0.020301537588238716
+06:37:14 Llama-3.2-1B-x7b smoke X7 reference check layer 0 site mlp qc sym relative difference 0.0181865394115448 identical 0.33372801542282104 loss ratio ours/reference 0.9999583417221946 perm agreement -
+time 0.90
+error 0.019107844680547714
+06:37:17 Llama-3.2-1B-x7b smoke X7 reference check layer 0 site mlp qc sym_act relative difference 0.017283722758293152 identical 0.36213845014572144 loss ratio ours/reference 1.0000418265180124 perm agreement 1.0
+time 0.82
+error 0.011889614164829254
+06:37:18 Llama-3.2-1B-x7b smoke X7 reference check layer 0 site attn qc sym relative difference 0.02185710519552231 identical 0.2700441777706146 loss ratio ours/reference 0.999978040620264 perm agreement -
+time 0.78
+error 0.009315680712461472
+06:37:20 Llama-3.2-1B-x7b smoke X7 reference check layer 0 site attn qc sym_act relative difference 0.02243807353079319 identical 0.24082152545452118 loss ratio ours/reference 1.0000260288296603 perm agreement 1.0
+time 0.82
+error 0.0006591235287487507
+06:37:21 Llama-3.2-1B-x7b smoke X7 reference check layer 0 site o qc sym relative difference 0.030577830970287323 identical 0.24502801895141602 loss ratio ours/reference 1.000151807312052 perm agreement -
+time 0.78
+error 0.0005984514718875289
+06:37:22 Llama-3.2-1B-x7b smoke X7 reference check layer 0 site o qc sym_act relative difference 0.027396902441978455 identical 0.29848432540893555 loss ratio ours/reference 0.9999158770277052 perm agreement 1.0
+06:37:38 Llama-3.2-1B-x7b smoke layer 0 {'pass1': 40.0, 'chol': 7.9, 'gptq': 23.8, 'pass2': 15.9} elapsed 454 gpu peak GB 10.3 | RAM used GB 12.4 of 31.3 | /tmp used GB 5645.0
+time 3.61
+error 0.00040792860090732574
+06:38:31 Llama-3.2-1B-x7b smoke X7 reference check layer 1 site down qc sym relative difference 0.008768448606133461 identical 0.2606913447380066 loss ratio ours/reference 1.0001482983246588 perm agreement -
+time 3.70
+error 0.0003989610995631665
+06:38:37 Llama-3.2-1B-x7b smoke X7 reference check layer 1 site down qc sym_act relative difference 0.008110101334750652 identical 0.3772558569908142 loss ratio ours/reference 1.0003407730108298 perm agreement 0.995361328125
+time 0.92
+error 0.022878728806972504
+06:38:40 Llama-3.2-1B-x7b smoke X7 reference check layer 1 site mlp qc sym relative difference 0.01769794523715973 identical 0.33656996488571167 loss ratio ours/reference 1.0000631297673177 perm agreement -
+time 0.93
+error 0.02113155834376812
+06:38:43 Llama-3.2-1B-x7b smoke X7 reference check layer 1 site mlp qc sym_act relative difference 0.016110366210341454 identical 0.3718317747116089 loss ratio ours/reference 1.00000009027416 perm agreement 1.0
+time 0.80
+error 0.006700914353132248
+06:38:45 Llama-3.2-1B-x7b smoke X7 reference check layer 1 site attn qc sym relative difference 0.02384324185550213 identical 0.24497954547405243 loss ratio ours/reference 0.9999742138333803 perm agreement -
+time 0.78
+error 0.005162838846445084
+06:38:46 Llama-3.2-1B-x7b smoke X7 reference check layer 1 site attn qc sym_act relative difference 0.02031899429857731 identical 0.26247438788414 loss ratio ours/reference 1.0000082281005516 perm agreement 0.9970703125
+time 0.78
+error 0.0008689815877005458
+06:38:47 Llama-3.2-1B-x7b smoke X7 reference check layer 1 site o qc sym relative difference 0.026328762993216515 identical 0.27976250648498535 loss ratio ours/reference 1.000163636345729 perm agreement -
+time 0.79
+error 0.0008574842941015959
+06:38:49 Llama-3.2-1B-x7b smoke X7 reference check layer 1 site o qc sym_act relative difference 0.023216955363750458 identical 0.31201863288879395 loss ratio ours/reference 1.0000531139856692 perm agreement 1.0
+06:39:01 Llama-3.2-1B-x7b smoke layer 1 {'pass1': 80.0, 'chol': 15.6, 'gptq': 46.7, 'pass2': 28.2} elapsed 537 gpu peak GB 10.32 | RAM used GB 12.5 of 31.3 | /tmp used GB 5645.3
+06:39:10 Llama-3.2-1B-x7b smoke X7 base                               sink mass on key 0 (mean of core langs): mean over layers 0.6351 | per layer 0.419 0.794 0.829 0.690 0.622 0.564 0.478 0.466 0.456 0.491 0.643 0.721 0.742 0.791 0.746 0.708 | d3 ||(Wq-W)s||/||Ws|| mean over layers q=0.0000 k=0.0000 v=0.0000 o=0.0000 gate=0.0000 up=0.0000 down=0.0000
+06:39:10 Llama-3.2-1B-x7b smoke X7 base                               d5 down_proj max col-norm ratio per layer 1.00 1.00 | n(ratio>2) per layer 0 0 | layer 1 max ratio q=1.00(0) k=1.00(0) v=1.00(0) o=1.00(0) gate=1.00(0) up=1.00(0) down=1.00(0)
+06:39:36 Llama-3.2-1B-x7b smoke X7 check: evaluation unchanged by the eager sink pass rtn | repeat equals main eval: True
+06:39:36 Llama-3.2-1B-x7b smoke X7 rtn                                sink mass on key 0 (mean of core langs): mean over layers 0.6020 | per layer 0.418 0.693 0.769 0.603 0.563 0.505 0.451 0.448 0.441 0.468 0.601 0.715 0.709 0.779 0.757 0.714 | d3 ||(Wq-W)s||/||Ws|| mean over layers q=0.0558 k=0.0402 v=0.2390 o=0.1048 gate=0.1336 up=0.1071 down=0.0509
+06:39:36 Llama-3.2-1B-x7b smoke X7 rtn                                d5 down_proj max col-norm ratio per layer 1.02 1.03 | n(ratio>2) per layer 0 0 | layer 1 max ratio q=1.07(0) k=1.07(0) v=1.04(0) o=1.04(0) gate=1.08(0) up=1.08(0) down=1.03(0)
+06:39:36 Llama-3.2-1B-x7b smoke rtn                en=  0.90 ru=  3.98 hi=  5.84 bn= 26.75 sw=  6.94 | worst=33.62 mean=8.96 (21 langs) | no-start-token mean 7.82 | WikiText-2 ppl no-start 10.26 start 10.37 (base 9.89 9.82) | 25s
+06:40:01 Llama-3.2-1B-x7b smoke X7 check: evaluation unchanged by the eager sink pass rtn_sym | repeat equals main eval: True
+06:40:01 Llama-3.2-1B-x7b smoke X7 rtn_sym                            sink mass on key 0 (mean of core langs): mean over layers 0.6031 | per layer 0.394 0.668 0.772 0.611 0.571 0.508 0.456 0.455 0.444 0.470 0.608 0.717 0.715 0.782 0.759 0.719 | d3 ||(Wq-W)s||/||Ws|| mean over layers q=0.0766 k=0.0550 v=0.2581 o=0.1204 gate=0.1489 up=0.1257 down=0.0747
+06:40:01 Llama-3.2-1B-x7b smoke X7 rtn_sym                            d5 down_proj max col-norm ratio per layer 1.03 1.02 | n(ratio>2) per layer 0 0 | layer 1 max ratio q=1.03(0) k=1.09(0) v=1.05(0) o=1.05(0) gate=1.10(0) up=1.09(0) down=1.02(0)
+06:40:01 Llama-3.2-1B-x7b smoke rtn_sym            en=  1.06 ru=  3.55 hi=  5.85 bn= 28.90 sw=  7.76 | worst=35.94 mean=9.82 (21 langs) | no-start-token mean 8.37 | WikiText-2 ppl no-start 10.39 start 10.41 (base 9.89 9.82) | 50s
+06:40:27 Llama-3.2-1B-x7b smoke X7 check: evaluation unchanged by the eager sink pass gptq_sym|EN|0.01|mid|d0 | repeat equals main eval: True
+06:40:27 Llama-3.2-1B-x7b smoke X7 gptq_sym|EN|0.01|mid|d0            sink mass on key 0 (mean of core langs): mean over layers 0.5724 | per layer 0.402 0.674 0.422 0.640 0.590 0.510 0.439 0.426 0.443 0.455 0.596 0.711 0.703 0.764 0.711 0.672 | d3 ||(Wq-W)s||/||Ws|| mean over layers q=0.1031 k=0.0661 v=0.3683 o=0.1400 gate=0.1434 up=0.1305 down=0.0497
+06:40:27 Llama-3.2-1B-x7b smoke X7 gptq_sym|EN|0.01|mid|d0            d5 down_proj max col-norm ratio per layer 1.23 9.87 | n(ratio>2) per layer 0 8 | layer 1 max ratio q=1.07(0) k=1.11(0) v=1.14(0) o=1.16(0) gate=1.51(0) up=1.52(0) down=9.87(8)
+06:40:27 Llama-3.2-1B-x7b smoke gptq_sym|EN|0.01|mid|d0 en=  2.33 ru=  9.72 hi= 19.44 bn= 48.98 sw= 16.36 | worst=55.98 mean=18.38 (21 langs) | no-start-token mean 21.15 | WikiText-2 ppl no-start 24.98 start 10.84 (base 9.89 9.82) | 76s
+06:40:52 Llama-3.2-1B-x7b smoke X7 check: evaluation unchanged by the eager sink pass gptq_sym|EN|0.01|bos|d0 | repeat equals main eval: True
+06:40:52 Llama-3.2-1B-x7b smoke X7 gptq_sym|EN|0.01|bos|d0            sink mass on key 0 (mean of core langs): mean over layers 0.6285 | per layer 0.413 0.770 0.801 0.698 0.623 0.560 0.473 0.459 0.453 0.486 0.638 0.720 0.738 0.787 0.737 0.700 | d3 ||(Wq-W)s||/||Ws|| mean over layers q=0.0600 k=0.0443 v=0.1995 o=0.0560 gate=0.0597 up=0.0514 down=0.0073
+06:40:52 Llama-3.2-1B-x7b smoke X7 gptq_sym|EN|0.01|bos|d0            d5 down_proj max col-norm ratio per layer 2.19 4.96 | n(ratio>2) per layer 1 2 | layer 1 max ratio q=1.06(0) k=1.09(0) v=1.22(0) o=1.25(0) gate=1.55(0) up=1.56(0) down=4.96(2)
+06:40:52 Llama-3.2-1B-x7b smoke gptq_sym|EN|0.01|bos|d0 en=  0.65 ru=  1.42 hi=  2.97 bn= 13.65 sw=  1.69 | worst=18.31 mean=4.01 (21 langs) | no-start-token mean 273.24 | WikiText-2 ppl no-start 1351.37 start 9.91 (base 9.89 9.82) | 101s
+06:41:17 Llama-3.2-1B-x7b smoke X7 check: evaluation unchanged by the eager sink pass gptq_sym|EN|0.01|bos-1|d0 | repeat equals main eval: True
+06:41:17 Llama-3.2-1B-x7b smoke X7 gptq_sym|EN|0.01|bos-1|d0          sink mass on key 0 (mean of core langs): mean over layers 0.6044 | per layer 0.402 0.706 0.756 0.615 0.580 0.512 0.459 0.457 0.446 0.471 0.607 0.717 0.710 0.776 0.748 0.708 | d3 ||(Wq-W)s||/||Ws|| mean over layers q=0.1275 k=0.1109 v=0.6535 o=0.0770 gate=0.1720 up=0.1480 down=0.0943
+06:41:17 Llama-3.2-1B-x7b smoke X7 gptq_sym|EN|0.01|bos-1|d0          d5 down_proj max col-norm ratio per layer 1.08 1.03 | n(ratio>2) per layer 0 0 | layer 1 max ratio q=1.08(0) k=1.10(0) v=1.77(0) o=1.23(0) gate=1.41(0) up=1.43(0) down=1.03(0)
+06:41:17 Llama-3.2-1B-x7b smoke gptq_sym|EN|0.01|bos-1|d0 en=  0.67 ru=  3.93 hi=  9.07 bn= 31.81 sw=  7.36 | worst=40.23 mean=10.81 (21 langs) | no-start-token mean 11.06 | WikiText-2 ppl no-start 10.39 start 10.39 (base 9.89 9.82) | 126s
+06:41:42 Llama-3.2-1B-x7b smoke X7 check: evaluation unchanged by the eager sink pass gptq_sym|EN|0.01|midB|d0 | repeat equals main eval: True
+06:41:42 Llama-3.2-1B-x7b smoke X7 gptq_sym|EN|0.01|midB|d0           sink mass on key 0 (mean of core langs): mean over layers 0.6269 | per layer 0.408 0.750 0.794 0.702 0.624 0.562 0.473 0.459 0.454 0.487 0.638 0.720 0.738 0.786 0.736 0.698 | d3 ||(Wq-W)s||/||Ws|| mean over layers q=0.0601 k=0.0439 v=0.2051 o=0.0459 gate=0.0687 up=0.0531 down=0.0147
+06:41:42 Llama-3.2-1B-x7b smoke X7 gptq_sym|EN|0.01|midB|d0           d5 down_proj max col-norm ratio per layer 1.52 8.30 | n(ratio>2) per layer 0 1 | layer 1 max ratio q=1.08(0) k=1.10(0) v=1.15(0) o=1.13(0) gate=1.55(0) up=1.51(0) down=8.30(1)
+06:41:42 Llama-3.2-1B-x7b smoke gptq_sym|EN|0.01|midB|d0 en=  0.22 ru=  0.78 hi=  4.08 bn= 14.49 sw=  3.04 | worst=19.24 mean=4.55 (21 langs) | no-start-token mean 13.24 | WikiText-2 ppl no-start 10.24 start 9.91 (base 9.89 9.82) | 152s
+06:42:08 Llama-3.2-1B-x7b smoke X7 check: evaluation unchanged by the eager sink pass gptq_sym|EN|0.01|midA0.25|d0 | repeat equals main eval: True
+06:42:08 Llama-3.2-1B-x7b smoke X7 gptq_sym|EN|0.01|midA0.25|d0       sink mass on key 0 (mean of core langs): mean over layers 0.6269 | per layer 0.407 0.739 0.803 0.705 0.628 0.564 0.474 0.459 0.453 0.488 0.636 0.720 0.737 0.786 0.736 0.695 | d3 ||(Wq-W)s||/||Ws|| mean over layers q=0.0735 k=0.0531 v=0.2648 o=0.0580 gate=0.1073 up=0.0855 down=0.0243
+06:42:08 Llama-3.2-1B-x7b smoke X7 gptq_sym|EN|0.01|midA0.25|d0       d5 down_proj max col-norm ratio per layer 1.24 8.16 | n(ratio>2) per layer 0 1 | layer 1 max ratio q=1.08(0) k=1.11(0) v=1.17(0) o=1.14(0) gate=1.53(0) up=1.55(0) down=8.16(1)
+06:42:08 Llama-3.2-1B-x7b smoke gptq_sym|EN|0.01|midA0.25|d0 en=  0.25 ru=  1.80 hi=  4.10 bn= 15.41 sw=  3.44 | worst=17.99 mean=4.57 (21 langs) | no-start-token mean 9.64 | WikiText-2 ppl no-start 10.19 start 9.94 (base 9.89 9.82) | 177s
+06:42:33 Llama-3.2-1B-x7b smoke X7 check: evaluation unchanged by the eager sink pass gptq_sym_act|EN|0.01|mid|d0 | repeat equals main eval: True
+06:42:33 Llama-3.2-1B-x7b smoke X7 gptq_sym_act|EN|0.01|mid|d0        sink mass on key 0 (mean of core langs): mean over layers 0.6001 | per layer 0.402 0.673 0.675 0.655 0.604 0.558 0.464 0.441 0.441 0.475 0.624 0.718 0.725 0.769 0.708 0.668 | d3 ||(Wq-W)s||/||Ws|| mean over layers q=0.1014 k=0.0624 v=0.2990 o=0.1606 gate=0.1350 up=0.1214 down=0.0597
+06:42:33 Llama-3.2-1B-x7b smoke X7 gptq_sym_act|EN|0.01|mid|d0        d5 down_proj max col-norm ratio per layer 1.26 2.59 | n(ratio>2) per layer 0 8 | layer 1 max ratio q=1.05(0) k=1.08(0) v=1.51(0) o=1.11(0) gate=1.53(0) up=1.54(0) down=2.59(8)
+06:42:33 Llama-3.2-1B-x7b smoke gptq_sym_act|EN|0.01|mid|d0 en=  1.87 ru=  6.74 hi= 13.75 bn= 48.42 sw=  9.69 | worst=48.42 mean=13.73 (21 langs) | no-start-token mean 6.77 | WikiText-2 ppl no-start 12.63 start 10.33 (base 9.89 9.82) | 202s
+06:42:59 Llama-3.2-1B-x7b smoke X7 check: evaluation unchanged by the eager sink pass gptq_sym_act|EN|0.01|bos|d0 | repeat equals main eval: True
+06:42:59 Llama-3.2-1B-x7b smoke X7 gptq_sym_act|EN|0.01|bos|d0        sink mass on key 0 (mean of core langs): mean over layers 0.6326 | per layer 0.416 0.785 0.833 0.702 0.624 0.564 0.476 0.460 0.454 0.487 0.639 0.718 0.739 0.787 0.737 0.700 | d3 ||(Wq-W)s||/||Ws|| mean over layers q=0.0351 k=0.0307 v=0.1458 o=0.0424 gate=0.0428 up=0.0388 down=0.0091
+06:42:59 Llama-3.2-1B-x7b smoke X7 gptq_sym_act|EN|0.01|bos|d0        d5 down_proj max col-norm ratio per layer 1.40 9.65 | n(ratio>2) per layer 0 5 | layer 1 max ratio q=1.05(0) k=1.06(0) v=1.61(0) o=1.15(0) gate=1.54(0) up=1.51(0) down=9.65(5)
+06:42:59 Llama-3.2-1B-x7b smoke gptq_sym_act|EN|0.01|bos|d0 en=  0.59 ru=  1.78 hi=  3.45 bn= 13.22 sw=  2.66 | worst=16.69 mean=4.09 (21 langs) | no-start-token mean 53.56 | WikiText-2 ppl no-start 13.76 start 9.90 (base 9.89 9.82) | 228s
+06:43:24 Llama-3.2-1B-x7b smoke X7 check: evaluation unchanged by the eager sink pass gptq_sym_act|EN|0.01|bos-1|d0 | repeat equals main eval: True
+06:43:24 Llama-3.2-1B-x7b smoke X7 gptq_sym_act|EN|0.01|bos-1|d0      sink mass on key 0 (mean of core langs): mean over layers 0.6361 | per layer 0.402 0.744 0.850 0.637 0.689 0.650 0.566 0.522 0.517 0.467 0.666 0.731 0.721 0.720 0.659 0.637 | d3 ||(Wq-W)s||/||Ws|| mean over layers q=0.1426 k=0.1329 v=0.6236 o=0.0750 gate=0.1649 up=0.1373 down=0.1777
+06:43:24 Llama-3.2-1B-x7b smoke X7 gptq_sym_act|EN|0.01|bos-1|d0      d5 down_proj max col-norm ratio per layer 1.04 1.04 | n(ratio>2) per layer 0 0 | layer 1 max ratio q=1.04(0) k=1.11(0) v=1.68(0) o=1.16(0) gate=1.51(0) up=1.54(0) down=1.04(0)
+06:43:24 Llama-3.2-1B-x7b smoke gptq_sym_act|EN|0.01|bos-1|d0 en= 11.10 ru= 25.97 hi= 35.08 bn=118.98 sw= 50.43 | worst=157.26 mean=44.59 (21 langs) | no-start-token mean 52.59 | WikiText-2 ppl no-start 13.91 start 13.15 (base 9.89 9.82) | 253s
+06:43:49 Llama-3.2-1B-x7b smoke X7 check: evaluation unchanged by the eager sink pass gptq_sym_act|EN|0.01|midB|d0 | repeat equals main eval: True
+06:43:49 Llama-3.2-1B-x7b smoke X7 gptq_sym_act|EN|0.01|midB|d0       sink mass on key 0 (mean of core langs): mean over layers 0.6316 | per layer 0.415 0.776 0.818 0.702 0.627 0.567 0.477 0.459 0.455 0.487 0.639 0.720 0.738 0.787 0.738 0.700 | d3 ||(Wq-W)s||/||Ws|| mean over layers q=0.0298 k=0.0246 v=0.1282 o=0.0481 gate=0.0541 up=0.0435 down=0.0177
+06:43:49 Llama-3.2-1B-x7b smoke X7 gptq_sym_act|EN|0.01|midB|d0       d5 down_proj max col-norm ratio per layer 1.53 10.33 | n(ratio>2) per layer 0 6 | layer 1 max ratio q=1.06(0) k=1.07(0) v=1.57(0) o=1.11(0) gate=1.53(0) up=1.53(0) down=10.33(6)
+06:43:49 Llama-3.2-1B-x7b smoke gptq_sym_act|EN|0.01|midB|d0 en=  0.79 ru=  1.79 hi=  4.52 bn= 15.19 sw=  2.03 | worst=21.82 mean=4.99 (21 langs) | no-start-token mean 6.13 | WikiText-2 ppl no-start 10.16 start 9.90 (base 9.89 9.82) | 278s
+06:44:15 Llama-3.2-1B-x7b smoke X7 check: evaluation unchanged by the eager sink pass gptq_sym_act|EN|0.01|midA0.25|d0 | repeat equals main eval: True
+06:44:15 Llama-3.2-1B-x7b smoke X7 gptq_sym_act|EN|0.01|midA0.25|d0   sink mass on key 0 (mean of core langs): mean over layers 0.6311 | per layer 0.409 0.763 0.827 0.706 0.627 0.565 0.477 0.459 0.455 0.488 0.638 0.720 0.739 0.787 0.739 0.701 | d3 ||(Wq-W)s||/||Ws|| mean over layers q=0.0511 k=0.0389 v=0.1916 o=0.0636 gate=0.0932 up=0.0738 down=0.0278
+06:44:15 Llama-3.2-1B-x7b smoke X7 gptq_sym_act|EN|0.01|midA0.25|d0   d5 down_proj max col-norm ratio per layer 1.39 8.77 | n(ratio>2) per layer 0 6 | layer 1 max ratio q=1.05(0) k=1.08(0) v=1.63(0) o=1.12(0) gate=1.54(0) up=1.55(0) down=8.77(6)
+06:44:15 Llama-3.2-1B-x7b smoke gptq_sym_act|EN|0.01|midA0.25|d0 en=  1.07 ru=  0.91 hi=  3.82 bn= 14.41 sw=  1.89 | worst=21.96 mean=4.80 (21 langs) | no-start-token mean 5.76 | WikiText-2 ppl no-start 10.08 start 9.92 (base 9.89 9.82) | 304s
+06:44:15 Llama-3.2-1B-x7b smoke X7 smoke checks OK: qc ['sym', 'sym_act'], d3/d4/d5 13 variants, act-order perms 40, reference checks 16, extra weights {'gptq_sym|EN|0.01|midB|d0': 160.00000388059198, 'gptq_sym|EN|0.01|midA0.25|d0': 40.000000970147994, 'gptq_sym_act|EN|0.01|midB|d0': 160.00000388059198, 'gptq_sym_act|EN|0.01|midA0.25|d0': 40.000000970147994}
+06:44:15 Llama-3.2-1B-x7b smoke X7 summary base                               mean D    0.00 | sink mean 0.6351 | d3 mean 0.0000 | d5 down max ratio (all layers) 1.00, layer-1 down max ratio 1.00 n>2 0, ratio at sink column 1.00
+06:44:15 Llama-3.2-1B-x7b smoke X7 summary rtn                                mean D    8.96 | sink mean 0.6020 | d3 mean 0.1045 | d5 down max ratio (all layers) 1.03, layer-1 down max ratio 1.03 n>2 0, ratio at sink column 1.00
+06:44:15 Llama-3.2-1B-x7b smoke X7 summary rtn_sym                            mean D    9.82 | sink mean 0.6031 | d3 mean 0.1228 | d5 down max ratio (all layers) 1.03, layer-1 down max ratio 1.02 n>2 0, ratio at sink column 0.93
+06:44:15 Llama-3.2-1B-x7b smoke X7 summary gptq_sym|EN|0.01|mid|d0            mean D   18.38 | sink mean 0.5724 | d3 mean 0.1430 | d5 down max ratio (all layers) 9.87, layer-1 down max ratio 9.87 n>2 8, ratio at sink column 0.97
+06:44:15 Llama-3.2-1B-x7b smoke X7 summary gptq_sym|EN|0.01|bos|d0            mean D    4.01 | sink mean 0.6285 | d3 mean 0.0683 | d5 down max ratio (all layers) 4.96, layer-1 down max ratio 4.96 n>2 2, ratio at sink column 0.93
+06:44:15 Llama-3.2-1B-x7b smoke X7 summary gptq_sym|EN|0.01|bos-1|d0          mean D   10.81 | sink mean 0.6044 | d3 mean 0.1976 | d5 down max ratio (all layers) 1.08, layer-1 down max ratio 1.03 n>2 0, ratio at sink column 0.94
+06:44:15 Llama-3.2-1B-x7b smoke X7 summary gptq_sym|EN|0.01|midB|d0           mean D    4.55 | sink mean 0.6269 | d3 mean 0.0702 | d5 down max ratio (all layers) 8.30, layer-1 down max ratio 8.30 n>2 1, ratio at sink column 0.93
+06:44:15 Llama-3.2-1B-x7b smoke X7 summary gptq_sym|EN|0.01|midA0.25|d0       mean D    4.57 | sink mean 0.6269 | d3 mean 0.0952 | d5 down max ratio (all layers) 8.16, layer-1 down max ratio 8.16 n>2 1, ratio at sink column 0.93
+06:44:15 Llama-3.2-1B-x7b smoke X7 summary gptq_sym_act|EN|0.01|mid|d0        mean D   13.73 | sink mean 0.6001 | d3 mean 0.1342 | d5 down max ratio (all layers) 2.59, layer-1 down max ratio 2.59 n>2 8, ratio at sink column 0.94
+06:44:15 Llama-3.2-1B-x7b smoke X7 summary gptq_sym_act|EN|0.01|bos|d0        mean D    4.09 | sink mean 0.6326 | d3 mean 0.0492 | d5 down max ratio (all layers) 9.65, layer-1 down max ratio 9.65 n>2 5, ratio at sink column 0.94
+06:44:15 Llama-3.2-1B-x7b smoke X7 summary gptq_sym_act|EN|0.01|bos-1|d0      mean D   44.59 | sink mean 0.6361 | d3 mean 0.2077 | d5 down max ratio (all layers) 1.04, layer-1 down max ratio 1.04 n>2 0, ratio at sink column 0.97
+06:44:15 Llama-3.2-1B-x7b smoke X7 summary gptq_sym_act|EN|0.01|midB|d0       mean D    4.99 | sink mean 0.6316 | d3 mean 0.0494 | d5 down max ratio (all layers) 10.33, layer-1 down max ratio 10.33 n>2 6, ratio at sink column 0.94
+06:44:15 Llama-3.2-1B-x7b smoke X7 summary gptq_sym_act|EN|0.01|midA0.25|d0   mean D    4.80 | sink mean 0.6311 | d3 mean 0.0771 | d5 down max ratio (all layers) 8.77, layer-1 down max ratio 8.77 n>2 6, ratio at sink column 0.94
+06:44:15 Llama-3.2-1B-x7b smoke X7 time reference checks 28.9 s, d3+d4+d5 157.3 s
+06:44:15 Llama-3.2-1B-x7b SMOKE OK 499.2 s
+06:44:24 Llama-3.2-1B-x7b full premise: start-token rows at layer 0 identical across windows, max |diff| 0.0 EN|0.01|bos|d0
+06:45:36 Llama-3.2-1B-x7b full layer 0 {'pass1': 40.0, 'chol': 7.3, 'gptq': 8.8, 'pass2': 16.2} elapsed 932 gpu peak GB 10.32 | RAM used GB 13.0 of 31.3 | /tmp used GB 5645.0
+06:46:47 Llama-3.2-1B-x7b full layer 1 {'pass1': 79.7, 'chol': 14.5, 'gptq': 17.5, 'pass2': 32.1} elapsed 1003 gpu peak GB 10.32 | RAM used GB 13.0 of 31.3 | /tmp used GB 5645.3
+06:47:59 Llama-3.2-1B-x7b full layer 2 {'pass1': 119.4, 'chol': 21.7, 'gptq': 26.1, 'pass2': 48.0} elapsed 1075 gpu peak GB 10.32 | RAM used GB 13.0 of 31.3 | /tmp used GB 5645.7
+06:49:11 Llama-3.2-1B-x7b full layer 3 {'pass1': 159.1, 'chol': 28.8, 'gptq': 34.9, 'pass2': 63.8} elapsed 1147 gpu peak GB 10.32 | RAM used GB 13.0 of 31.3 | /tmp used GB 5646.0
+06:50:22 Llama-3.2-1B-x7b full layer 4 {'pass1': 198.8, 'chol': 36.0, 'gptq': 43.6, 'pass2': 79.7} elapsed 1218 gpu peak GB 10.32 | RAM used GB 13.0 of 31.3 | /tmp used GB 5646.3
+06:51:34 Llama-3.2-1B-x7b full layer 5 {'pass1': 238.5, 'chol': 43.2, 'gptq': 52.3, 'pass2': 95.5} elapsed 1290 gpu peak GB 10.32 | RAM used GB 13.0 of 31.3 | /tmp used GB 5646.6
+06:52:45 Llama-3.2-1B-x7b full layer 6 {'pass1': 278.3, 'chol': 50.4, 'gptq': 61.0, 'pass2': 111.4} elapsed 1361 gpu peak GB 10.32 | RAM used GB 13.1 of 31.3 | /tmp used GB 5646.9
+06:53:57 Llama-3.2-1B-x7b full layer 7 {'pass1': 318.0, 'chol': 57.6, 'gptq': 69.9, 'pass2': 127.4} elapsed 1433 gpu peak GB 10.32 | RAM used GB 13.1 of 31.3 | /tmp used GB 5647.2
+06:55:09 Llama-3.2-1B-x7b full layer 8 {'pass1': 357.7, 'chol': 64.8, 'gptq': 78.8, 'pass2': 143.4} elapsed 1505 gpu peak GB 10.32 | RAM used GB 13.1 of 31.3 | /tmp used GB 5647.5
+06:56:20 Llama-3.2-1B-x7b full layer 9 {'pass1': 397.3, 'chol': 72.0, 'gptq': 87.4, 'pass2': 159.3} elapsed 1576 gpu peak GB 10.32 | RAM used GB 13.1 of 31.3 | /tmp used GB 5647.8
+06:57:32 Llama-3.2-1B-x7b full layer 10 {'pass1': 437.0, 'chol': 79.2, 'gptq': 96.1, 'pass2': 175.2} elapsed 1648 gpu peak GB 10.32 | RAM used GB 13.1 of 31.3 | /tmp used GB 5648.1
+06:58:44 Llama-3.2-1B-x7b full layer 11 {'pass1': 476.7, 'chol': 86.4, 'gptq': 104.8, 'pass2': 191.3} elapsed 1720 gpu peak GB 10.32 | RAM used GB 12.9 of 31.3 | /tmp used GB 5648.4
+06:59:55 Llama-3.2-1B-x7b full layer 12 {'pass1': 516.4, 'chol': 93.6, 'gptq': 113.6, 'pass2': 207.3} elapsed 1791 gpu peak GB 10.32 | RAM used GB 13.0 of 31.3 | /tmp used GB 5648.7
+07:01:07 Llama-3.2-1B-x7b full layer 13 {'pass1': 556.2, 'chol': 100.8, 'gptq': 122.4, 'pass2': 223.5} elapsed 1863 gpu peak GB 10.32 | RAM used GB 13.0 of 31.3 | /tmp used GB 5649.0
+07:02:19 Llama-3.2-1B-x7b full layer 14 {'pass1': 595.9, 'chol': 108.0, 'gptq': 131.1, 'pass2': 239.5} elapsed 1935 gpu peak GB 10.32 | RAM used GB 12.9 of 31.3 | /tmp used GB 5649.3
+07:03:31 Llama-3.2-1B-x7b full layer 15 {'pass1': 635.6, 'chol': 115.2, 'gptq': 139.9, 'pass2': 255.7} elapsed 2007 gpu peak GB 10.32 | RAM used GB 12.9 of 31.3 | /tmp used GB 5649.6
+07:07:34 Llama-3.2-1B-x7b full X7 base                               sink mass on key 0 (mean of core langs): mean over layers 0.6670 | per layer 0.486 0.808 0.843 0.707 0.648 0.602 0.517 0.522 0.503 0.527 0.680 0.747 0.763 0.807 0.777 0.735 | d3 ||(Wq-W)s||/||Ws|| mean over layers q=0.0000 k=0.0000 v=0.0000 o=0.0000 gate=0.0000 up=0.0000 down=0.0000
+07:07:34 Llama-3.2-1B-x7b full X7 base                               d5 down_proj max col-norm ratio per layer 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 | n(ratio>2) per layer 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 | layer 1 max ratio q=1.00(0) k=1.00(0) v=1.00(0) o=1.00(0) gate=1.00(0) up=1.00(0) down=1.00(0)
+07:14:12 Llama-3.2-1B-x7b full X7 rtn                                sink mass on key 0 (mean of core langs): mean over layers 0.6343 | per layer 0.485 0.717 0.790 0.624 0.579 0.547 0.508 0.511 0.486 0.509 0.642 0.735 0.729 0.785 0.775 0.727 | d3 ||(Wq-W)s||/||Ws|| mean over layers q=0.0577 k=0.0532 v=0.1749 o=0.1349 gate=0.1152 up=0.1111 down=0.0633
+07:14:12 Llama-3.2-1B-x7b full X7 rtn                                d5 down_proj max col-norm ratio per layer 1.02 1.03 1.02 1.03 1.03 1.03 1.04 1.05 1.04 1.04 1.04 1.03 1.03 1.03 1.04 1.05 | n(ratio>2) per layer 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 | layer 1 max ratio q=1.07(0) k=1.07(0) v=1.04(0) o=1.04(0) gate=1.08(0) up=1.08(0) down=1.03(0)
+07:14:12 Llama-3.2-1B-x7b full rtn                en=  5.49 ru= 10.11 hi= 13.59 bn= 47.74 sw= 16.48 | worst=61.87 mean=17.90 (21 langs) | no-start-token mean 16.93 | WikiText-2 ppl no-start 11.72 start 11.88 (base 9.76 9.81) | 397s
+07:20:49 Llama-3.2-1B-x7b full X7 rtn_sym                            sink mass on key 0 (mean of core langs): mean over layers 0.6275 | per layer 0.462 0.695 0.787 0.609 0.590 0.534 0.490 0.513 0.465 0.498 0.624 0.747 0.734 0.776 0.771 0.744 | d3 ||(Wq-W)s||/||Ws|| mean over layers q=0.0702 k=0.0664 v=0.1954 o=0.1500 gate=0.1285 up=0.1245 down=0.0750
+07:20:49 Llama-3.2-1B-x7b full X7 rtn_sym                            d5 down_proj max col-norm ratio per layer 1.03 1.02 1.04 1.04 1.03 1.03 1.05 1.05 1.05 1.04 1.04 1.04 1.04 1.04 1.05 1.05 | n(ratio>2) per layer 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 | layer 1 max ratio q=1.03(0) k=1.09(0) v=1.05(0) o=1.05(0) gate=1.10(0) up=1.09(0) down=1.02(0)
+07:20:49 Llama-3.2-1B-x7b full rtn_sym            en=  7.12 ru= 13.13 hi= 17.64 bn= 54.81 sw= 19.66 | worst=69.55 mean=21.82 (21 langs) | no-start-token mean 21.34 | WikiText-2 ppl no-start 12.30 start 12.47 (base 9.76 9.81) | 794s
+07:27:25 Llama-3.2-1B-x7b full X7 gptq_sym|EN|0.01|mid|d0            sink mass on key 0 (mean of core langs): mean over layers 0.6080 | per layer 0.470 0.702 0.480 0.651 0.603 0.560 0.488 0.480 0.496 0.488 0.630 0.738 0.715 0.782 0.735 0.710 | d3 ||(Wq-W)s||/||Ws|| mean over layers q=0.0699 k=0.0635 v=0.2181 o=0.0712 gate=0.0878 up=0.0850 down=0.0474
+07:27:25 Llama-3.2-1B-x7b full X7 gptq_sym|EN|0.01|mid|d0            d5 down_proj max col-norm ratio per layer 1.23 9.87 1.05 1.04 1.05 1.14 1.05 1.06 1.08 1.08 1.07 1.05 1.10 1.05 1.13 2.85 | n(ratio>2) per layer 0 8 0 0 0 0 0 0 0 0 0 0 0 0 0 1 | layer 1 max ratio q=1.07(0) k=1.11(0) v=1.14(0) o=1.16(0) gate=1.51(0) up=1.52(0) down=9.87(8)
+07:27:25 Llama-3.2-1B-x7b full gptq_sym|EN|0.01|mid|d0 en=  5.50 ru= 21.85 hi= 30.66 bn= 65.73 sw= 25.21 | worst=75.59 mean=28.47 (21 langs) | no-start-token mean 37.88 | WikiText-2 ppl no-start 15.51 start 11.99 (base 9.76 9.81) | 1191s
+07:34:01 Llama-3.2-1B-x7b full X7 gptq_sym|EN|0.01|bos|d0            sink mass on key 0 (mean of core langs): mean over layers 0.6569 | per layer 0.481 0.786 0.814 0.706 0.633 0.591 0.492 0.521 0.508 0.522 0.661 0.743 0.752 0.795 0.769 0.738 | d3 ||(Wq-W)s||/||Ws|| mean over layers q=0.0564 k=0.0524 v=0.1701 o=0.0633 gate=0.0740 up=0.0718 down=0.0261
+07:34:01 Llama-3.2-1B-x7b full X7 gptq_sym|EN|0.01|bos|d0            d5 down_proj max col-norm ratio per layer 2.19 4.96 1.03 1.04 1.05 1.13 1.05 1.06 1.10 1.08 1.07 1.06 1.09 1.06 1.15 1.49 | n(ratio>2) per layer 1 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 | layer 1 max ratio q=1.06(0) k=1.09(0) v=1.22(0) o=1.25(0) gate=1.55(0) up=1.56(0) down=4.96(2)
+07:34:01 Llama-3.2-1B-x7b full gptq_sym|EN|0.01|bos|d0 en=  3.02 ru=  8.59 hi= 12.08 bn= 36.06 sw= 13.47 | worst=45.35 mean=14.11 (21 langs) | no-start-token mean 294.96 | WikiText-2 ppl no-start 4376.37 start 10.78 (base 9.76 9.81) | 1587s
+07:40:38 Llama-3.2-1B-x7b full X7 gptq_sym|EN|0.01|bos-1|d0          sink mass on key 0 (mean of core langs): mean over layers 0.6323 | per layer 0.469 0.732 0.766 0.621 0.603 0.562 0.493 0.494 0.500 0.501 0.633 0.737 0.724 0.777 0.768 0.737 | d3 ||(Wq-W)s||/||Ws|| mean over layers q=0.1461 k=0.1433 v=0.4576 o=0.0756 gate=0.1752 up=0.1702 down=0.0944
+07:40:38 Llama-3.2-1B-x7b full X7 gptq_sym|EN|0.01|bos-1|d0          d5 down_proj max col-norm ratio per layer 1.08 1.03 1.03 1.04 1.04 1.06 1.05 1.06 1.09 1.08 1.07 1.06 1.10 1.06 1.10 1.31 | n(ratio>2) per layer 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 | layer 1 max ratio q=1.08(0) k=1.10(0) v=1.77(0) o=1.23(0) gate=1.41(0) up=1.43(0) down=1.03(0)
+07:40:38 Llama-3.2-1B-x7b full gptq_sym|EN|0.01|bos-1|d0 en=  5.39 ru= 14.57 hi= 20.59 bn= 64.24 sw= 21.65 | worst=80.00 mean=24.44 (21 langs) | no-start-token mean 25.49 | WikiText-2 ppl no-start 11.70 start 11.69 (base 9.76 9.81) | 1984s
+07:47:15 Llama-3.2-1B-x7b full X7 gptq_sym|EN|0.01|midB|d0           sink mass on key 0 (mean of core langs): mean over layers 0.6539 | per layer 0.476 0.770 0.806 0.703 0.634 0.597 0.500 0.498 0.509 0.517 0.664 0.747 0.748 0.795 0.765 0.735 | d3 ||(Wq-W)s||/||Ws|| mean over layers q=0.0573 k=0.0540 v=0.1741 o=0.0613 gate=0.0751 up=0.0724 down=0.0290
+07:47:15 Llama-3.2-1B-x7b full X7 gptq_sym|EN|0.01|midB|d0           d5 down_proj max col-norm ratio per layer 1.52 8.30 1.03 1.04 1.06 1.08 1.06 1.07 1.09 1.08 1.06 1.06 1.09 1.08 1.13 1.26 | n(ratio>2) per layer 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 | layer 1 max ratio q=1.08(0) k=1.10(0) v=1.15(0) o=1.13(0) gate=1.55(0) up=1.51(0) down=8.30(1)
+07:47:15 Llama-3.2-1B-x7b full gptq_sym|EN|0.01|midB|d0 en=  3.30 ru=  8.86 hi= 11.80 bn= 35.47 sw= 14.61 | worst=47.13 mean=15.11 (21 langs) | no-start-token mean 33.70 | WikiText-2 ppl no-start 13.21 start 10.88 (base 9.76 9.81) | 2380s
+07:53:52 Llama-3.2-1B-x7b full X7 gptq_sym|EN|0.01|midA0.25|d0       sink mass on key 0 (mean of core langs): mean over layers 0.6528 | per layer 0.475 0.760 0.814 0.705 0.648 0.592 0.507 0.509 0.490 0.517 0.656 0.736 0.751 0.793 0.763 0.728 | d3 ||(Wq-W)s||/||Ws|| mean over layers q=0.0897 k=0.0861 v=0.2749 o=0.0673 gate=0.1031 up=0.0994 down=0.0459
+07:53:52 Llama-3.2-1B-x7b full X7 gptq_sym|EN|0.01|midA0.25|d0       d5 down_proj max col-norm ratio per layer 1.24 8.16 1.03 1.04 1.07 1.08 1.06 1.05 1.10 1.09 1.07 1.05 1.10 1.07 1.12 1.78 | n(ratio>2) per layer 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 | layer 1 max ratio q=1.08(0) k=1.11(0) v=1.17(0) o=1.14(0) gate=1.53(0) up=1.55(0) down=8.16(1)
+07:53:52 Llama-3.2-1B-x7b full gptq_sym|EN|0.01|midA0.25|d0 en=  3.30 ru=  9.47 hi= 12.53 bn= 38.69 sw= 14.83 | worst=49.50 mean=15.47 (21 langs) | no-start-token mean 26.46 | WikiText-2 ppl no-start 11.40 start 10.94 (base 9.76 9.81) | 2777s
+08:00:29 Llama-3.2-1B-x7b full X7 gptq_sym_act|EN|0.01|mid|d0        sink mass on key 0 (mean of core langs): mean over layers 0.6339 | per layer 0.468 0.700 0.687 0.662 0.634 0.585 0.496 0.502 0.489 0.520 0.678 0.755 0.755 0.779 0.732 0.703 | d3 ||(Wq-W)s||/||Ws|| mean over layers q=0.0619 k=0.0535 v=0.1696 o=0.0611 gate=0.0749 up=0.0685 down=0.0410
+08:00:29 Llama-3.2-1B-x7b full X7 gptq_sym_act|EN|0.01|mid|d0        d5 down_proj max col-norm ratio per layer 1.26 2.59 1.04 1.05 1.05 1.16 1.06 1.10 1.05 1.09 1.06 1.06 1.04 1.06 1.08 1.13 | n(ratio>2) per layer 0 8 0 0 0 0 0 0 0 0 0 0 0 0 0 0 | layer 1 max ratio q=1.05(0) k=1.08(0) v=1.51(0) o=1.11(0) gate=1.53(0) up=1.54(0) down=2.59(8)
+08:00:29 Llama-3.2-1B-x7b full gptq_sym_act|EN|0.01|mid|d0 en=  3.81 ru= 13.68 hi= 20.10 bn= 64.36 sw= 22.23 | worst=67.33 mean=22.67 (21 langs) | no-start-token mean 16.98 | WikiText-2 ppl no-start 10.82 start 11.38 (base 9.76 9.81) | 3175s
+08:07:06 Llama-3.2-1B-x7b full X7 gptq_sym_act|EN|0.01|bos|d0        sink mass on key 0 (mean of core langs): mean over layers 0.6642 | per layer 0.483 0.798 0.843 0.715 0.645 0.590 0.501 0.518 0.503 0.524 0.682 0.754 0.770 0.805 0.760 0.736 | d3 ||(Wq-W)s||/||Ws|| mean over layers q=0.0471 k=0.0412 v=0.1260 o=0.0452 gate=0.0610 up=0.0559 down=0.0176
+08:07:06 Llama-3.2-1B-x7b full X7 gptq_sym_act|EN|0.01|bos|d0        d5 down_proj max col-norm ratio per layer 1.40 9.65 1.04 1.05 1.03 1.19 1.05 1.10 1.05 1.10 1.05 1.06 1.05 1.06 1.08 1.14 | n(ratio>2) per layer 0 5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 | layer 1 max ratio q=1.05(0) k=1.06(0) v=1.61(0) o=1.15(0) gate=1.54(0) up=1.51(0) down=9.65(5)
+08:07:06 Llama-3.2-1B-x7b full gptq_sym_act|EN|0.01|bos|d0 en=  2.74 ru=  7.86 hi= 11.32 bn= 37.75 sw= 12.07 | worst=46.40 mean=13.69 (21 langs) | no-start-token mean 73.80 | WikiText-2 ppl no-start 20.03 start 10.64 (base 9.76 9.81) | 3572s
+08:13:44 Llama-3.2-1B-x7b full X7 gptq_sym_act|EN|0.01|bos-1|d0      sink mass on key 0 (mean of core langs): mean over layers 0.6664 | per layer 0.468 0.764 0.857 0.676 0.717 0.685 0.568 0.555 0.557 0.507 0.687 0.754 0.760 0.734 0.688 0.685 | d3 ||(Wq-W)s||/||Ws|| mean over layers q=0.1900 k=0.2010 v=0.5389 o=0.0872 gate=0.1598 up=0.1499 down=0.1077
+08:13:44 Llama-3.2-1B-x7b full X7 gptq_sym_act|EN|0.01|bos-1|d0      d5 down_proj max col-norm ratio per layer 1.04 1.04 1.04 1.05 1.05 1.07 1.06 1.09 1.06 1.09 1.05 1.05 1.04 1.06 1.12 1.12 | n(ratio>2) per layer 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 | layer 1 max ratio q=1.04(0) k=1.11(0) v=1.68(0) o=1.16(0) gate=1.51(0) up=1.54(0) down=1.04(0)
+08:13:44 Llama-3.2-1B-x7b full gptq_sym_act|EN|0.01|bos-1|d0 en= 20.62 ru= 41.36 hi= 51.91 bn=143.51 sw= 71.94 | worst=185.73 mean=61.96 (21 langs) | no-start-token mean 66.00 | WikiText-2 ppl no-start 16.78 start 16.31 (base 9.76 9.81) | 3969s
+08:20:21 Llama-3.2-1B-x7b full X7 gptq_sym_act|EN|0.01|midB|d0       sink mass on key 0 (mean of core langs): mean over layers 0.6629 | per layer 0.482 0.789 0.831 0.707 0.657 0.596 0.516 0.536 0.504 0.522 0.660 0.747 0.763 0.794 0.767 0.736 | d3 ||(Wq-W)s||/||Ws|| mean over layers q=0.0471 k=0.0411 v=0.1258 o=0.0459 gate=0.0624 up=0.0571 down=0.0186
+08:20:21 Llama-3.2-1B-x7b full X7 gptq_sym_act|EN|0.01|midB|d0       d5 down_proj max col-norm ratio per layer 1.53 10.33 1.04 1.05 1.05 1.15 1.05 1.08 1.07 1.08 1.07 1.05 1.04 1.06 1.10 1.13 | n(ratio>2) per layer 0 6 0 0 0 0 0 0 0 0 0 0 0 0 0 0 | layer 1 max ratio q=1.06(0) k=1.07(0) v=1.57(0) o=1.11(0) gate=1.53(0) up=1.53(0) down=10.33(6)
+08:20:21 Llama-3.2-1B-x7b full gptq_sym_act|EN|0.01|midB|d0 en=  2.77 ru=  7.98 hi= 12.34 bn= 37.83 sw= 12.76 | worst=51.09 mean=14.74 (21 langs) | no-start-token mean 18.57 | WikiText-2 ppl no-start 11.28 start 10.69 (base 9.76 9.81) | 4367s
+08:26:59 Llama-3.2-1B-x7b full X7 gptq_sym_act|EN|0.01|midA0.25|d0   sink mass on key 0 (mean of core langs): mean over layers 0.6598 | per layer 0.476 0.778 0.838 0.708 0.658 0.590 0.501 0.527 0.502 0.516 0.666 0.737 0.763 0.791 0.762 0.743 | d3 ||(Wq-W)s||/||Ws|| mean over layers q=0.0869 k=0.0849 v=0.2380 o=0.0539 gate=0.0833 up=0.0777 down=0.0350
+08:26:59 Llama-3.2-1B-x7b full X7 gptq_sym_act|EN|0.01|midA0.25|d0   d5 down_proj max col-norm ratio per layer 1.39 8.77 1.04 1.05 1.03 1.15 1.06 1.10 1.06 1.10 1.07 1.05 1.05 1.06 1.09 1.17 | n(ratio>2) per layer 0 6 0 0 0 0 0 0 0 0 0 0 0 0 0 0 | layer 1 max ratio q=1.05(0) k=1.08(0) v=1.63(0) o=1.12(0) gate=1.54(0) up=1.55(0) down=8.77(6)
+08:26:59 Llama-3.2-1B-x7b full gptq_sym_act|EN|0.01|midA0.25|d0 en=  2.87 ru=  8.38 hi= 12.41 bn= 39.68 sw= 13.90 | worst=50.16 mean=15.05 (21 langs) | no-start-token mean 16.85 | WikiText-2 ppl no-start 11.14 start 10.83 (base 9.76 9.81) | 4765s
+08:26:59 Llama-3.2-1B-x7b full X7 full checks OK: qc ['sym', 'sym_act'], d3/d4/d5 13 variants, act-order perms 320, reference checks 0, extra weights {'gptq_sym|EN|0.01|midB|d0': 160.00000388059198, 'gptq_sym|EN|0.01|midA0.25|d0': 40.000000970147994, 'gptq_sym_act|EN|0.01|midB|d0': 160.00000388059198, 'gptq_sym_act|EN|0.01|midA0.25|d0': 40.000000970147994}
+08:26:59 Llama-3.2-1B-x7b full X7 summary base                               mean D    0.00 | sink mean 0.6670 | d3 mean 0.0000 | d5 down max ratio (all layers) 1.00, layer-1 down max ratio 1.00 n>2 0, ratio at sink column 1.00
+08:26:59 Llama-3.2-1B-x7b full X7 summary rtn                                mean D   17.90 | sink mean 0.6343 | d3 mean 0.1015 | d5 down max ratio (all layers) 1.05, layer-1 down max ratio 1.03 n>2 0, ratio at sink column 1.00
+08:26:59 Llama-3.2-1B-x7b full X7 summary rtn_sym                            mean D   21.82 | sink mean 0.6275 | d3 mean 0.1157 | d5 down max ratio (all layers) 1.05, layer-1 down max ratio 1.02 n>2 0, ratio at sink column 0.93
+08:26:59 Llama-3.2-1B-x7b full X7 summary gptq_sym|EN|0.01|mid|d0            mean D   28.47 | sink mean 0.6080 | d3 mean 0.0918 | d5 down max ratio (all layers) 9.87, layer-1 down max ratio 9.87 n>2 8, ratio at sink column 0.97
+08:26:59 Llama-3.2-1B-x7b full X7 summary gptq_sym|EN|0.01|bos|d0            mean D   14.11 | sink mean 0.6569 | d3 mean 0.0734 | d5 down max ratio (all layers) 4.96, layer-1 down max ratio 4.96 n>2 2, ratio at sink column 0.93
+08:26:59 Llama-3.2-1B-x7b full X7 summary gptq_sym|EN|0.01|bos-1|d0          mean D   24.44 | sink mean 0.6323 | d3 mean 0.1803 | d5 down max ratio (all layers) 1.31, layer-1 down max ratio 1.03 n>2 0, ratio at sink column 0.94
+08:26:59 Llama-3.2-1B-x7b full X7 summary gptq_sym|EN|0.01|midB|d0           mean D   15.11 | sink mean 0.6539 | d3 mean 0.0747 | d5 down max ratio (all layers) 8.30, layer-1 down max ratio 8.30 n>2 1, ratio at sink column 0.93
+08:26:59 Llama-3.2-1B-x7b full X7 summary gptq_sym|EN|0.01|midA0.25|d0       mean D   15.47 | sink mean 0.6528 | d3 mean 0.1095 | d5 down max ratio (all layers) 8.16, layer-1 down max ratio 8.16 n>2 1, ratio at sink column 0.93
+08:26:59 Llama-3.2-1B-x7b full X7 summary gptq_sym_act|EN|0.01|mid|d0        mean D   22.67 | sink mean 0.6339 | d3 mean 0.0758 | d5 down max ratio (all layers) 2.59, layer-1 down max ratio 2.59 n>2 8, ratio at sink column 0.94
+08:26:59 Llama-3.2-1B-x7b full X7 summary gptq_sym_act|EN|0.01|bos|d0        mean D   13.69 | sink mean 0.6642 | d3 mean 0.0563 | d5 down max ratio (all layers) 9.65, layer-1 down max ratio 9.65 n>2 5, ratio at sink column 0.94
+08:26:59 Llama-3.2-1B-x7b full X7 summary gptq_sym_act|EN|0.01|bos-1|d0      mean D   61.96 | sink mean 0.6664 | d3 mean 0.2049 | d5 down max ratio (all layers) 1.12, layer-1 down max ratio 1.04 n>2 0, ratio at sink column 0.97
+08:26:59 Llama-3.2-1B-x7b full X7 summary gptq_sym_act|EN|0.01|midB|d0       mean D   14.74 | sink mean 0.6629 | d3 mean 0.0568 | d5 down max ratio (all layers) 10.33, layer-1 down max ratio 10.33 n>2 6, ratio at sink column 0.94
+08:26:59 Llama-3.2-1B-x7b full X7 summary gptq_sym_act|EN|0.01|midA0.25|d0   mean D   15.05 | sink mean 0.6598 | d3 mean 0.0942 | d5 down max ratio (all layers) 8.77, layer-1 down max ratio 8.77 n>2 6, ratio at sink column 0.94
+08:26:59 Llama-3.2-1B-x7b full X7 time reference checks 0.0 s, d3+d4+d5 73.2 s
+08:27:01 Llama-3.2-1B-x7b DONE; total elapsed 7017
+08:27:02 ALL DONE 7018 s
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __script__.ipynb to html
+[NbConvertApp] Writing 670144 bytes to __results__.html

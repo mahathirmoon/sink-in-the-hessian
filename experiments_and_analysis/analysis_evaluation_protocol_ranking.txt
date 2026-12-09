@@ -1,0 +1,68 @@
+model                    setting                                best    | standard pick (cost, bn) | start pick (cost, bn)   
+Llama-3.2-1B             gptq                                   keep    | delete   +7.72  +21.58 | keep     +0.00
+Llama-3.2-1B             gptq_act                               keep    | omit     +4.48  +14.32 | keep     +0.00
+Llama-3.2-1B             gptq_sym                               keep    | delete  +10.33  +28.17 | keep     +0.00
+Llama-3.2-1B             gptq_sym_act                           keep    | omit     +8.98  +26.62 | keep     +0.00
+Llama-3.2-3B             gptq_act                               keep    | delete   +6.34  +12.69 | keep     +0.00
+Llama-3.2-3B             gptq_sym                               keep    | delete   +4.60   +9.60 | keep     +0.00
+Llama-3.2-3B             gptq_sym_act                           keep    | delete   +7.71  +16.63 | keep     +0.00
+Qwen3-1.7B               gptq_act                               keep    | omit     +0.53   +1.04 | keep     +0.00
+Qwen3-1.7B               gptq_sym                               keep    | omit     +1.26   +1.11 | keep     +0.00
+Qwen3-1.7B               gptq_sym_act                           keep    | omit     +0.85   +1.88 | keep     +0.00
+Llama-3.2-1B-Instruct    gptq                                   delete  | delete   +0.00   +0.00 | delete   +0.00
+Llama-3.2-1B-Instruct    gptq_act                               delete  | omit     +6.69  +11.49 | delete   +0.00
+Llama-3.2-1B-Instruct    gptq_sym                               delete  | delete   +0.00   +0.00 | delete   +0.00
+Llama-3.2-1B-Instruct    gptq_sym_act                           delete  | omit    +10.02  +23.21 | delete   +0.00
+Qwen2.5-1.5B-Instruct    gptq                                   keep    | keep     +0.00   +0.00 | keep     +0.00
+Qwen2.5-1.5B-Instruct    gptq_sym                               keep    | keep     +0.00   +0.00 | keep     +0.00
+Qwen2.5-1.5B-Instruct    gptq_act                               keep    | keep     +0.00   +0.00 | keep     +0.00
+Qwen2.5-1.5B-Instruct    gptq_sym_act                           omit    | omit     +0.00   +0.00 | omit     +0.00
+Gemma-2-2B               gptq                                   keep    | delete   +0.14   +0.28 | keep     +0.00
+Qwen3-0.6B               gptq                                   keep    | keep     +0.00   +0.00 | keep     +0.00
+Qwen3-1.7B               gptq                                   keep    | keep     +0.00   +0.00 | keep     +0.00
+Llama-3.2-3B             gptq                                   keep    | delete   +3.09   +5.67 | keep     +0.00
+Llama-3.1-8B             gptq                                   keep    | delete   +4.15   +7.78 | keep     +0.00
+Mistral-7B               gptq (keep vs omit only)               keep    | omit     +2.53   +7.43 | keep     +0.00
+Qwen3-4B                 gptq (keep vs omit only)               keep    | omit     +0.02   +0.19 | omit     +0.02
+Llama-3.2-1B             GPTQModel, their recipe + rows         keep    | delete  +28.81  +74.74 | keep     +0.00
+Llama-3.2-1B             GPTQModel, their recipe, our windows   keep    | delete  +12.48  +30.88 | keep     +0.00
+Llama-3.2-1B             GPTQModel, our config                  keep    | delete   +8.20  +22.05 | keep     +0.00
+Llama-3.2-1B             textbook, their rows, sym+act          keep    | omit    +43.85  +83.63 | keep     +0.00
+
+Native base (Llama, Gemma, Mistral) cells 15 | standard right  0 | start right 15 | mean cost of standard pick 10.23 (Bangla 24.14), max 43.85
+Llama base only        cells 13 | standard right  0 | start right 13 | mean cost of standard pick 11.60 (Bangla 27.26), max 43.85
+Llama-3.2-1B-Instruct  cells  4 | standard right  2 | start right  4 | mean cost of standard pick 4.18 (Bangla 8.67), max 10.02
+Qwen (convention)      cells 10 | standard right  6 | start right  9 | mean cost of standard pick 0.27 (Bangla 0.42), max 1.26
+all                    cells 29 | standard right  8 | start right 28 | mean cost of standard pick 5.96 (Bangla 13.83), max 43.85
+
+Main grid (E01-E02): WikiText-2 perplexity [standard / start] and FLORES D, keep vs omit, d=0.01
+  Llama-3.2-1B   base 9.8/9.8 | rtn 11.7/11.9 D 17.90 | omit 14.4/11.7 D 20.88 | keep 4134.5/10.6 D 10.78
+  Qwen3-0.6B     base 12.7/12.8 | rtn 16.1/16.3 D 12.53 | omit 13.9/14.0 D 14.28 | keep 13.8/13.9 D 13.95
+  Qwen3-1.7B     base 9.4/9.5 | rtn 11.5/11.6 D 7.70 | omit 10.1/10.2 D 8.54 | keep 10.0/10.1 D 8.10
+  Gemma-2-2B     base 70.0/8.7 | rtn 73.7/9.4 D 4.13 | omit 76.1/9.3 D 5.43 | keep 66.0/9.0 D 4.42
+  Llama-3.2-3B   base 7.8/7.8 | rtn 8.5/8.5 D 5.31 | omit 137.1/8.6 D 9.14 | keep 3965.3/8.2 D 4.63
+  Qwen3-4B       base 7.9/8.0 | rtn 8.8/8.9 D 5.17 | omit 8.2/8.3 D 4.10 | keep 8.2/8.3 D 4.08
+  Llama-3.1-8B   base 6.2/6.2 | rtn 6.7/6.8 D 5.19 | omit 10.2/6.8 D 9.24 | keep 9481.2/6.6 D 4.88
+  Mistral-7B     base 5.3/5.4 | rtn 5.5/5.5 D 2.83 | omit 5.4/5.5 D 5.63 | keep 5.4/5.5 D 3.10
+
+Per model (added 9 Dec): the cells come from few models, so count per model
+  Llama-3.2-1B             cells 8 | standard right 0 | start right 8
+  Llama-3.2-3B             cells 4 | standard right 0 | start right 4
+  Qwen3-1.7B               cells 4 | standard right 1 | start right 4
+  Llama-3.2-1B-Instruct    cells 4 | standard right 2 | start right 4
+  Qwen2.5-1.5B-Instruct    cells 4 | standard right 4 | start right 4
+  Gemma-2-2B               cells 1 | standard right 0 | start right 1
+  Qwen3-0.6B               cells 1 | standard right 1 | start right 1
+  Llama-3.1-8B             cells 1 | standard right 0 | start right 1
+  Mistral-7B               cells 1 | standard right 0 | start right 1
+  Qwen3-4B                 cells 1 | standard right 0 | start right 0
+Main grid, keep vs omit, per model:
+  Llama-3.2-1B   best keep | standard picks omit | start picks keep | FLORES gap 10.10, start-ppl gap 1.13
+  Qwen3-0.6B     best keep | standard picks keep | start picks keep | FLORES gap 0.33, start-ppl gap 0.06
+  Qwen3-1.7B     best keep | standard picks keep | start picks keep | FLORES gap 0.43, start-ppl gap 0.10
+  Gemma-2-2B     best keep | standard picks keep | start picks keep | FLORES gap 1.00, start-ppl gap 0.25
+  Llama-3.2-3B   best keep | standard picks omit | start picks keep | FLORES gap 4.51, start-ppl gap 0.41
+  Qwen3-4B       best keep | standard picks omit | start picks omit | FLORES gap 0.02, start-ppl gap 0.01
+  Llama-3.1-8B   best keep | standard picks omit | start picks keep | FLORES gap 4.36, start-ppl gap 0.26
+  Mistral-7B     best keep | standard picks omit | start picks keep | FLORES gap 2.53, start-ppl gap 0.01
+  standard right 3 of 8, start right 7 of 8

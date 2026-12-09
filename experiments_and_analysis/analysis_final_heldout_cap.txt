@@ -1,0 +1,27 @@
+== Final held-out cap test (predictions frozen 1 Dec 2026 before the runs)
+   mean D %% over 21 FLORES languages, lower is better; [95%% two-level paired bootstrap]
+
+   SmolLM2-1.7B, asymmetric   (anchor full row reproduced: yes; 29 Nov 10.691 vs now 10.691)
+      full 10.69 | capped 12.02 | removed 10.69   capped - removed +1.33 [+0.93, +1.76]
+      WikiText (start token): full 8.885, capped 8.933 -> recipe picks full; best of three = full; loss 0.00 [+0.00, +0.00]
+      Bangla D: full 15.07 capped 16.08 removed 14.99 | held-out Wikipedia D: full 11.16 capped 12.19 removed 11.31
+
+   SmolLM2-1.7B, asym + act-order   (anchor full row reproduced: yes; 29 Nov 13.145 vs now 13.145)
+      full 13.15 | capped 13.25 | removed 13.24   capped - removed +0.02 [-0.35, +0.35]
+      WikiText (start token): full 8.923, capped 9.036 -> recipe picks full; best of three = full; loss 0.00 [+0.00, +0.00]
+      Bangla D: full 17.69 capped 17.58 removed 18.64 | held-out Wikipedia D: full 13.59 capped 13.79 removed 13.55
+
+   Granite-3.3-2B, asymmetric   (anchor full row reproduced: yes; 29 Nov 5.965 vs now 5.965)
+      full 5.97 | capped 4.53 | removed 4.08   capped - removed +0.45 [-0.86, +1.59]
+      WikiText (start token): full 6.810, capped 6.831 -> recipe picks full; best of three = removed; loss 1.89 [+0.80, +2.85]
+      Bangla D: full 7.02 capped 3.60 removed 2.57 | held-out Wikipedia D: full 5.56 capped 5.30 removed 4.31
+
+   Granite-3.3-2B, asym + act-order   (anchor full row reproduced: yes; 29 Nov 8.494 vs now 8.494)
+      full 8.49 | capped 10.05 | removed 83.62   capped - removed -73.58 [-86.65, -61.57]
+      WikiText (start token): full 6.830, capped 6.867 -> recipe picks full; best of three = full; loss 0.00 [+0.00, +0.00]
+      Bangla D: full 9.83 capped 20.23 removed 133.16 | held-out Wikipedia D: full 8.92 capped 11.18 removed 88.68
+
+== Frozen predictions
+   P1 capped better than removed: 1 / 4 cells  -> FAILS
+   P2 recipe not significantly worse than best: 3 / 4 cells; mean loss 0.47 (<= 0.5?)  -> FAILS
+   P3 Granite act-order capped 10.05 < 20 (removed 83.62)  -> HOLDS

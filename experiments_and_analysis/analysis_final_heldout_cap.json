@@ -1,0 +1,150 @@
+[
+ {
+  "model": "SmolLM2-1.7B",
+  "setting": "asymmetric",
+  "anchor_reproduced": true,
+  "full_29nov": 10.69056174078416,
+  "full": 10.69056174078416,
+  "cap": 12.020337479706015,
+  "removed": 10.693669228636187,
+  "cap_minus_removed": 1.3266682510698278,
+  "ci_cap_minus_removed": [
+   0.9333967160667377,
+   1.764352700596096
+  ],
+  "wikitext": {
+   "full": 8.885359149291935,
+   "cap": 8.933403527265407
+  },
+  "recipe_choice": "full",
+  "best": "full",
+  "loss": 0.0,
+  "ci_choice_minus_best": [
+   0.0,
+   0.0
+  ],
+  "P1": false,
+  "P2": true,
+  "bangla": {
+   "full": 15.074750736547603,
+   "cap": 16.08111254742539,
+   "removed": 14.99327026210555
+  },
+  "heldout_wiki": {
+   "full": 11.15764460494215,
+   "cap": 12.19118446926864,
+   "removed": 11.3088331070256
+  }
+ },
+ {
+  "model": "SmolLM2-1.7B",
+  "setting": "asym + act-order",
+  "anchor_reproduced": true,
+  "full_29nov": 13.145281389205495,
+  "full": 13.145281389205495,
+  "cap": 13.25205389994736,
+  "removed": 13.23557262342903,
+  "cap_minus_removed": 0.01648127651832887,
+  "ci_cap_minus_removed": [
+   -0.34626579635140886,
+   0.3471540414231907
+  ],
+  "wikitext": {
+   "full": 8.922615085731914,
+   "cap": 9.035891798144338
+  },
+  "recipe_choice": "full",
+  "best": "full",
+  "loss": 0.0,
+  "ci_choice_minus_best": [
+   0.0,
+   0.0
+  ],
+  "P1": false,
+  "P2": true,
+  "bangla": {
+   "full": 17.687554290141193,
+   "cap": 17.582228100566265,
+   "removed": 18.643806560971043
+  },
+  "heldout_wiki": {
+   "full": 13.589927730456083,
+   "cap": 13.793119556667715,
+   "removed": 13.551119396430138
+  }
+ },
+ {
+  "model": "Granite-3.3-2B",
+  "setting": "asymmetric",
+  "anchor_reproduced": true,
+  "full_29nov": 5.9654645773385955,
+  "full": 5.9654645773385955,
+  "cap": 4.531858150558895,
+  "removed": 4.078187759118374,
+  "cap_minus_removed": 0.4536703914405207,
+  "ci_cap_minus_removed": [
+   -0.8608423700168303,
+   1.5865058364624727
+  ],
+  "wikitext": {
+   "full": 6.809573548362293,
+   "cap": 6.830912933331647
+  },
+  "recipe_choice": "full",
+  "best": "removed",
+  "loss": 1.8872768182202213,
+  "ci_choice_minus_best": [
+   0.796508498268675,
+   2.854595786863962
+  ],
+  "P1": false,
+  "P2": false,
+  "bangla": {
+   "full": 7.018579137629666,
+   "cap": 3.604899275871243,
+   "removed": 2.574246521868795
+  },
+  "heldout_wiki": {
+   "full": 5.561401629665852,
+   "cap": 5.30197383490634,
+   "removed": 4.311934773161544
+  }
+ },
+ {
+  "model": "Granite-3.3-2B",
+  "setting": "asym + act-order",
+  "anchor_reproduced": true,
+  "full_29nov": 8.494270484105439,
+  "full": 8.494270484105439,
+  "cap": 10.045495782377865,
+  "removed": 83.62315276669322,
+  "cap_minus_removed": -73.57765698431535,
+  "ci_cap_minus_removed": [
+   -86.65216170115595,
+   -61.57034661363788
+  ],
+  "wikitext": {
+   "full": 6.829984685185656,
+   "cap": 6.866921592231161
+  },
+  "recipe_choice": "full",
+  "best": "full",
+  "loss": 0.0,
+  "ci_choice_minus_best": [
+   0.0,
+   0.0
+  ],
+  "P1": true,
+  "P2": true,
+  "bangla": {
+   "full": 9.82809503990325,
+   "cap": 20.23245667017306,
+   "removed": 133.16323986456698
+  },
+  "heldout_wiki": {
+   "full": 8.919068011757421,
+   "cap": 11.179604646565934,
+   "removed": 88.67932631256322
+  }
+ }
+]

@@ -1,0 +1,76 @@
+[{"stream_name":"stdout","time":16.713751878,"data":"16:42:59 device Tesla T4 torch 2.11.0+cu130\n"}
+,{"stream_name":"stderr","time":23.0455377,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":81.283712771,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 29244.45 examples/s]\n"}
+,{"stream_name":"stderr","time":81.94823636,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 43850.54 examples/s]\n"}
+,{"stream_name":"stderr","time":82.60685457700001,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 45279.65 examples/s]\n"}
+,{"stream_name":"stderr","time":83.273807907,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 40896.99 examples/s]\n"}
+,{"stream_name":"stderr","time":83.920174448,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 143525.86 examples/s]\n"}
+,{"stream_name":"stderr","time":84.581841584,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 110253.92 examples/s]\n"}
+,{"stream_name":"stderr","time":85.224397063,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 148371.73 examples/s]\n"}
+,{"stream_name":"stderr","time":85.873398688,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 132894.69 examples/s]\n"}
+,{"stream_name":"stderr","time":86.507625024,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 140948.16 examples/s]\n"}
+,{"stream_name":"stderr","time":87.15316673,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 99880.23 examples/s]\n"}
+,{"stream_name":"stderr","time":87.799247976,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 58709.95 examples/s]\n"}
+,{"stream_name":"stderr","time":88.559115381,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 104686.03 examples/s]\n"}
+,{"stream_name":"stderr","time":89.195435863,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 137388.03 examples/s]\n"}
+,{"stream_name":"stderr","time":89.832629388,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 102840.78 examples/s]\n"}
+,{"stream_name":"stderr","time":90.481901226,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 49092.55 examples/s]\n"}
+,{"stream_name":"stderr","time":91.125775539,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 121133.19 examples/s]\n"}
+,{"stream_name":"stderr","time":91.785627158,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 51156.98 examples/s]\n"}
+,{"stream_name":"stderr","time":92.455252368,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 46248.80 examples/s]\n"}
+,{"stream_name":"stderr","time":93.12197932,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 37097.67 examples/s]\n"}
+,{"stream_name":"stderr","time":93.953780442,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 43137.47 examples/s]\n"}
+,{"stream_name":"stderr","time":94.592733401,"data":"\rGenerating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 113037.09 examples/s]\n"}
+,{"stream_name":"stderr","time":128.531448468,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stdout","time":789.941428211,"data":"16:55:52 Mistral-7B calibration covariances done 695 s\n"}
+,{"stream_name":"stdout","time":900.873994473,"data":"16:57:43 Mistral-7B en done 806 s\n"}
+,{"stream_name":"stdout","time":1015.690217241,"data":"16:59:38 Mistral-7B ru done 921 s\n"}
+,{"stream_name":"stdout","time":1151.64235975,"data":"17:01:54 Mistral-7B hi done 1057 s\n"}
+,{"stream_name":"stdout","time":1295.566849917,"data":"17:04:18 Mistral-7B bn done 1201 s\n"}
+,{"stream_name":"stdout","time":1413.969694765,"data":"17:06:16 Mistral-7B sw done 1319 s\n"}
+,{"stream_name":"stdout","time":1528.744842358,"data":"17:08:11 Mistral-7B zh done 1434 s\n"}
+,{"stream_name":"stdout","time":1642.919181352,"data":"17:10:05 Mistral-7B es done 1548 s\n"}
+,{"stream_name":"stdout","time":1756.345663505,"data":"17:11:59 Mistral-7B fr done 1662 s\n"}
+,{"stream_name":"stdout","time":1870.406017755,"data":"17:13:53 Mistral-7B de done 1776 s\n"}
+,{"stream_name":"stdout","time":1988.477089285,"data":"17:15:51 Mistral-7B ja done 1894 s\n"}
+,{"stream_name":"stdout","time":2116.473214458,"data":"17:17:59 Mistral-7B ar done 2022 s\n"}
+,{"stream_name":"stdout","time":2236.06172146,"data":"17:19:58 Mistral-7B ko done 2141 s\n"}
+,{"stream_name":"stdout","time":2353.890670646,"data":"17:21:56 Mistral-7B tr done 2259 s\n"}
+,{"stream_name":"stdout","time":2478.128670213,"data":"17:24:00 Mistral-7B vi done 2383 s\n"}
+,{"stream_name":"stdout","time":2611.549560989,"data":"17:26:14 Mistral-7B th done 2517 s\n"}
+,{"stream_name":"stdout","time":2726.352274916,"data":"17:28:09 Mistral-7B id done 2632 s\n"}
+,{"stream_name":"stdout","time":2858.417281387,"data":"17:30:21 Mistral-7B fa done 2764 s\n"}
+,{"stream_name":"stdout","time":2993.174780273,"data":"17:32:35 Mistral-7B ur done 2898 s\n"}
+,{"stream_name":"stdout","time":3142.242155051,"data":"17:35:04 Mistral-7B ta done 3048 s\n"}
+,{"stream_name":"stdout","time":3305.343602825,"data":"17:37:48 Mistral-7B te done 3211 s\n"}
+,{"stream_name":"stdout","time":3427.59692027,"data":"17:39:50 Mistral-7B yo done 3333 s\n"}
+,{"stream_name":"stdout","time":4106.833857027,"data":"17:51:09 Llama-3.1-8B calibration covariances done 678 s\n"}
+,{"stream_name":"stdout","time":4220.75992388,"data":"17:53:03 Llama-3.1-8B en done 792 s\n"}
+,{"stream_name":"stdout","time":4336.599814997,"data":"17:54:59 Llama-3.1-8B ru done 908 s\n"}
+,{"stream_name":"stdout","time":4458.272888073,"data":"17:57:00 Llama-3.1-8B hi done 1030 s\n"}
+,{"stream_name":"stdout","time":4603.626762035,"data":"17:59:26 Llama-3.1-8B bn done 1175 s\n"}
+,{"stream_name":"stdout","time":4719.414873454,"data":"18:01:22 Llama-3.1-8B sw done 1291 s\n"}
+,{"stream_name":"stdout","time":4830.139413144,"data":"18:03:12 Llama-3.1-8B zh done 1402 s\n"}
+,{"stream_name":"stdout","time":4943.642947521,"data":"18:05:06 Llama-3.1-8B es done 1515 s\n"}
+,{"stream_name":"stdout","time":5057.468529313,"data":"18:07:00 Llama-3.1-8B fr done 1629 s\n"}
+,{"stream_name":"stdout","time":5172.445958535,"data":"18:08:55 Llama-3.1-8B de done 1744 s\n"}
+,{"stream_name":"stdout","time":5289.37813693,"data":"18:10:52 Llama-3.1-8B ja done 1861 s\n"}
+,{"stream_name":"stdout","time":5405.190387201,"data":"18:12:47 Llama-3.1-8B ar done 1977 s\n"}
+,{"stream_name":"stdout","time":5520.305857358,"data":"18:14:42 Llama-3.1-8B ko done 2092 s\n"}
+,{"stream_name":"stdout","time":5635.202945068,"data":"18:16:37 Llama-3.1-8B tr done 2207 s\n"}
+,{"stream_name":"stdout","time":5749.898113813,"data":"18:18:32 Llama-3.1-8B vi done 2321 s\n"}
+,{"stream_name":"stdout","time":5869.115329581,"data":"18:20:31 Llama-3.1-8B th done 2441 s\n"}
+,{"stream_name":"stdout","time":5985.149645201,"data":"18:22:27 Llama-3.1-8B id done 2557 s\n"}
+,{"stream_name":"stdout","time":6101.162634401,"data":"18:24:23 Llama-3.1-8B fa done 2673 s\n"}
+,{"stream_name":"stdout","time":6226.75591621,"data":"18:26:29 Llama-3.1-8B ur done 2798 s\n"}
+,{"stream_name":"stdout","time":6391.142010779,"data":"18:29:13 Llama-3.1-8B ta done 2963 s\n"}
+,{"stream_name":"stdout","time":6560.472231307,"data":"18:32:03 Llama-3.1-8B te done 3132 s\n"}
+,{"stream_name":"stdout","time":6684.982208532,"data":"18:34:07 Llama-3.1-8B yo done 3257 s\n"}
+,{"stream_name":"stdout","time":6685.842880693,"data":"18:34:08 ALL DONE\n"}
+,{"stream_name":"stderr","time":6698.620183865,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":6698.620214596,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":6699.193960957,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":6699.193988272,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":6701.462949498,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":6702.989839686,"data":"[NbConvertApp] Writing 367348 bytes to __results__.html\n"}
+]
