@@ -1,7 +1,7 @@
-# The Sink in the Hessian: code and results
+# The First Token Matters: code and results
 
-Code, raw results and analysis for the anonymous submission "The Sink in the Hessian: The Start Token in GPTQ
-Calibration and Evaluation".
+Code, raw results and analysis for the anonymous submission "The First Token Matters: Calibration–Evaluation
+Mismatch in GPTQ".
 
 The paper studies one choice in GPTQ calibration: whether each calibration window begins with the model's start token
 (BOS, an attention sink). Toolkits differ here. The reference GPTQ code **omits** the token, llm-compressor **keeps** it,
