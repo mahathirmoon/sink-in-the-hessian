@@ -1,4 +1,4 @@
-# Is each start-token effect of Table 1b (paper) larger than calibration-draw noise? (9 Dec 2026, existing data only)
+# Is each start-token effect of Table 2b (paper) larger than calibration-draw noise? (9 Dec 2026, existing data only)
 # Effect = D(keep) - D(omit), English or 21-language calibration, damping .01 or .1, draw d0 (master_results.csv).
 # Noise: SD of mean D over the calibration draws d0..d4 that exist (EN omit d=.01; 21-language keep d=.1), per model.
 # A difference of two independent draws has SD sqrt(2)*SD; we report |effect| / (sqrt(2)*SD) using the SD of the

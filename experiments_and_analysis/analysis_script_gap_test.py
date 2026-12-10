@@ -1,6 +1,6 @@
-"""Script gap in extra damage of omit-GPTQ over RTN (paper Section 7, first paragraph; Table 4 models).
+"""Script gap in extra damage of omit-GPTQ over RTN (paper Section 5.3, "Non-Latin scripts lose more"; Table 5 models).
 
-For each model of Table 4 and each FLORES language: extra = D(omit-GPTQ, English, d=0.01) - D(RTN), where
+For each model of Table 5 and each FLORES language: extra = D(omit-GPTQ, English, d=0.01) - D(RTN), where
 D = 100 (bits_q / bits_base - 1) summed over the language's passages. Average over models per language, then compare
 the 12 non-Latin-script with the 9 Latin-script languages (units: the 21 per-language means) with a Mann-Whitney test.
 Writes analysis_script_gap_test.txt / .json next to this file."""

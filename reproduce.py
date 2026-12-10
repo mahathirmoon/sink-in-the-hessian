@@ -41,11 +41,11 @@ def step(script, outputs, needs=(), stdout=None, paper="", slow=False):
 step("analyze_final.py", ["final_summary.json"],
      paper="Table 5 (languages worse/better than RTN); input of analyze_stats.py")
 step("analyze_stats.py", ["stats_final.json"], ["analyze_final.py"],
-     paper="Table 5 significance marks; Appendix C 'What did not work' (rho = -0.38). Imported by most analyze_*.py")
+     paper="Table 5 significance marks; Table 16 'What did not work' (rho = -0.38). Imported by most analyze_*.py")
 step("analyze_x1x4.py", ["x1x4_analysis.json"], ["analyze_stats.py"],
-     paper="2x2 row/context design (Section 5, Appendix D); Table 9 Qwen3-1.7B; Appendix C 'A newline as the first token'")
+     paper="2x2 row/context design (Section 5.1, Appendix D); Table 9 Qwen3-1.7B; Table 16 'A newline as the first token'")
 step("analyze_x2x3.py", ["x2x3_analysis.json"], ["analyze_stats.py"],
-     paper="SparseGPT, Wanda, AWQ (at most 1.87 points); GPTQ paper's C4 recipe (Section 5)")
+     paper="SparseGPT, Wanda, AWQ (at most 1.87 points); GPTQ paper's C4 recipe (Section 5.1)")
 step("analyze_x6.py", ["x6_analysis.json"], ["analyze_stats.py"],
      paper="Table 2a (Llama-3.2-1B row); Lemma 1 premise (max difference 0.0)")
 step("analyze_x7.py", ["x7_analysis.json"], ["analyze_stats.py"], paper="Table 9 (Llama-3.2-1B rows)")
@@ -53,13 +53,13 @@ step("analyze_midb.py", ["midb_analysis.json"], ["analyze_stats.py"], paper="Tab
 step("analyze_robust.py", ["robust_cluster.json"], ["analyze_stats.py"],
      paper="Appendix E: cluster resampling changes 1 of 98 significance calls")
 step("analyze_extra.py", ["extra_analysis.json"], ["analyze_stats.py"],
-     paper="Appendix C 'Each model under its own default'; 'What did not work' (rho = -0.07)")
+     paper="Table 16 'Each model under its own default'; 'What did not work' (rho = -0.07)")
 step("analyze_x5.py", ["5_Not_in_Paper_Failed_Ideas/E07_NotInPaper_downproj_kbar_and_sink_spike/x5_analysis.json"],
      ["analyze_stats.py"], paper="failed idea, not in the paper")
 step("analyze_bele.py", ["bele_ci.json"], ["analyze_stats.py"], paper="not in the paper (older Belebele contrasts)")
 step("analyze_bele_lang.py", ["bele_lang.json"], ["analyze_stats.py"], paper="not in the paper (Belebele per language)")
 step("make_master_csv.py", ["master_results.csv"], ["analyze_stats.py"],
-     paper="one row per (model, variant): C4-recipe perplexity, Appendix C paragraphs; input of the draw-noise step")
+     paper="one row per (model, variant): C4-recipe perplexity, Table 16 rows; input of the draw-noise step")
 step("analysis_calibration_draw_noise.py", ["analysis_calibration_draw_noise.txt"], ["make_master_csv.py"],
      paper="Section 4 calibration-draw SDs; dagger marks in Tables 2b and 3")
 step("analysis_damping_controlled_start_token.py",
@@ -73,13 +73,13 @@ step("analysis_evaluation_protocol_ranking.py",
      paper="RQ2 headline (13/13, 0/13, 28/29, 8/29); Table 3; Table 10; Figure 1b")
 step("analysis_choose_sink_row_by_WikiText_perplexity.py",
      ["analysis_choose_sink_row_by_WikiText_perplexity.txt", "analysis_choose_sink_row_by_WikiText_perplexity.json"],
-     paper="'Deletion usually hurts' counts (Section 6); keep-or-delete rule (Table 11)")
+     paper="'Deletion usually hurts' counts (Section 5.2); keep-or-delete rule (Table 11)")
 step("analysis_gptqmodel_conflict.py", ["analysis_gptqmodel_conflict.txt", "analysis_gptqmodel_conflict.json"],
-     paper="Table 4 (toolkit conflict); Appendix C 'Textbook anchors'; Appendix D 'Toolkit conflict'")
+     paper="Table 4 (toolkit conflict); Table 16 'Textbook anchors'; Appendix D 'Toolkit conflict'")
 step("analysis_sink_direction_check.py", ["analysis_sink_direction_check.txt", "analysis_sink_direction_check.json"],
-     paper="Section 6 'Why the ranking reverses'; Appendix D details")
+     paper="Section 5.2 'Why the ranking reverses'; Appendix D details")
 step("analysis_first_token_mixed_chat.py", ["analysis_first_token_mixed_chat.txt", "analysis_first_token_mixed_chat.json"],
-     paper="other first tokens, mixed calibration, chat templates (Sections 5, 6, 8; Tables 13, 14)")
+     paper="other first tokens, mixed calibration, chat templates (Sections 5.1, 5.2, 6; Tables 14, 15)")
 step("analysis_cap_heldout_translation_coverage.py",
      ["analysis_cap_heldout_translation_coverage.txt", "analysis_cap_heldout_translation_coverage.json"],
      paper="held-out families and capped row (Table 11); translation test; n*kappa; coverage score (Table 12)")
@@ -95,9 +95,9 @@ step("analysis_belebele_start_token_alone.py", ["analysis_belebele_start_token_a
 step("recheck_independent.py", ["recheck_independent.txt"],
      paper="independent recomputation of 105 headline numbers (last line: SUMMARY: 105 checks, 0 FAIL)")
 step("make_table_first_token_mixed_chat.py", ["paper_tables/tab_first_token_mixed_chat.tex"],
-     ["analysis_first_token_mixed_chat.py"], paper="Tables 13 and 14 (LaTeX, byte-identical to the paper)")
+     ["analysis_first_token_mixed_chat.py"], paper="Tables 14 and 15 (LaTeX, byte-identical to the paper)")
 step("make_table_per_language_flores.py", ["paper_tables/tab_per_language_flores.tex"],
-     paper="Table 15 (LaTeX, byte-identical to the paper)")
+     paper="Table 17 (LaTeX, byte-identical to the paper)")
 step("make_paper_figures.py",
      ["paper_figures/%s.%s" % (f, x) for f in ("fig_glance", "fig_hero", "fig_verdict", "fig_dissociation",
                                                 "fig_per_language") for x in ("pdf", "png")],

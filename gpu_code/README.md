@@ -82,5 +82,5 @@ log); E23 installs the commit `GM_SHA` named in `make_rev6.py` (v7.15.0 in its l
   before it was merged (all expected keys present, finite values, anchors bit-identical to earlier runs). Usage is in
   each docstring.
 - `early_exploration_not_in_paper/`: early analysis, plotting and generator scripts (including `make14.py`, automatic
-  damping, and `make16.py`, Qwen3-8B; both mentioned in Appendix C "What did not work"). None of them produced a result
+  damping, and `make16.py`, Qwen3-8B; both mentioned in Table 16, "What did not work"). None of them produced a result
   in the paper.

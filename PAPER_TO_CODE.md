@@ -15,7 +15,7 @@ that holds it, the raw results it reads, and the GPU script that produced those 
   output and checks it against the saved copy, so these line numbers stay valid.
 - The paper says "case" where the output files say "cell" (one model under one quantizer setting). Omit / keep / delete
   are `mid` / `bos` / `bos-1` in the files; the root [`README.md`](README.md) lists all variant keys.
-- Numbering follows the paper: Tables 1-15, Figures 1-5, Appendices A-E.
+- Numbering follows the paper: Tables 1-17, Figures 1-5, Appendices A-E.
 
 ## 1. Abstract and Introduction
 
@@ -57,7 +57,7 @@ that holds it, the raw results it reads, and the GPU script that produced those 
 | Llama and Gemma entries 4.6-91 times sqrt(2) SD; 13 of 16 Mistral/Qwen entries below 2 (dagger) | which effects exceed noise | same | same, column "ratio" and lines 35-42 (Llama-3.2-1B 4.6 ... 90.7) | same | same |
 | "105 headline numbers; all match" | independent check | `recheck_independent.py` | `recheck_independent.txt` line 140 (`SUMMARY: 105 checks, 0 FAIL`) | groups 1-4 (and E12, E13, E13a, E14, E24, E26-E28 for some checks) | see folders |
 
-## 4. RQ1 (Section 5): the start token protects a direction
+## 4. RQ1 (Section 5.1): the start token protects a direction
 
 | Paper item | What it shows | Script | Output file | Raw results folder(s) | Kaggle experiment script |
 |---|---|---|---|---|---|
@@ -84,9 +84,9 @@ that holds it, the raw results it reads, and the GPU script that produced those 
 |---|---|---|
 | Table 1 (terms: start token, native, convention; omit, keep, delete; standard, deployment-matched, damage D, case) | definitions | Setup text and Section 3; no data |
 | Table 7 (what was known and what we add) | novelty | each row repeats a claim made and cited in Sections 1-7 |
-| Table 6 (what to do: if / do / evidence) | recommendations | each "evidence" cell points to an item already listed here: "halves damage" = Figure 3 (FLORES 20.9 -> 10.8, 9.1 -> 4.6, 9.2 -> 4.9; also Table 15 last row); "+274-323 without it" = Appendix C paragraph "Each model under its own default" (+298.13, +273.71, +323.18; English, d = 0.01); "delete: poor with act-order" = Table 9 (Llama-3.2-1B 35.52 vs omit 14.77 and 61.96 vs 22.67; Llama-3.2-3B 10.51 vs 4.99 and 13.63 vs 7.69); chat template = Table 14; 13/13 and 0/13 = Table 3 |
+| Table 6 (what to do: if / do / evidence) | recommendations | each "evidence" cell points to an item already listed here: "halves damage" = Figure 3 (FLORES 20.9 -> 10.8, 9.1 -> 4.6, 9.2 -> 4.9; also Table 17 last row); "+274-323 without it" = Table 16 row "Each model under its own default" (+298.13, +273.71, +323.18; English, d = 0.01); "delete: poor with act-order" = Table 9 (Llama-3.2-1B 35.52 vs omit 14.77 and 61.96 vs 22.67; Llama-3.2-3B 10.51 vs 4.99 and 13.63 vs 7.69); chat template = Table 15; 13/13 and 0/13 = Table 3 |
 
-## 5. RQ2 (Section 6): evaluation should match deployment
+## 5. RQ2 (Section 5.2): evaluation should match deployment
 
 | Paper item | What it shows | Script | Output file | Raw results folder(s) | Kaggle experiment script |
 |---|---|---|---|---|---|
@@ -106,7 +106,7 @@ that holds it, the raw results it reads, and the GPU script that produced those 
 | Held-out families: deletion helped in 2 of 6 cells, Granite act-order 83.62 vs 8.49 | held-out check | `analysis_cap_heldout_translation_coverage.py`; `analysis_final_heldout_cap.py` | `analysis_cap_heldout_translation_coverage.txt` lines 29-34; `analysis_final_heldout_cap.txt` line 20 | E18 | `make_rev2.py`, `make_rev4.py` |
 | Chat templates: keep beats delete by 3.56* (9.44 vs 13.00); delete wins by 11.11* with start token alone; chat prefix 12.06 (Llama); Qwen 7.33 vs 7.55 | chat evaluation changes the answer | `analysis_first_token_mixed_chat.py` | `analysis_first_token_mixed_chat.txt` lines 59-77 | E32 | `make_rev8.py` |
 
-## 6. RQ3 (Section 7): which languages lose most
+## 6. RQ3 (Section 5.3): which languages lose most
 
 | Paper item | What it shows | Script | Output file | Raw results folder(s) | Kaggle experiment script |
 |---|---|---|---|---|---|
@@ -141,25 +141,25 @@ that holds it, the raw results it reads, and the GPU script that produced those 
 | Table 10 (RQ2, all 29 cells: best, standard pick, cost (bn)) | per-cell RQ2 | `analysis_evaluation_protocol_ranking.py` | `analysis_evaluation_protocol_ranking.txt` lines 2-30 | E13, E13a, E14, E05-06, E08, main grid, E23, E24 | see RQ2 |
 | Table 11 (held-out families: Keep, Delete, Capped; frozen predictions) | held-out check | `analysis_cap_heldout_translation_coverage.py` (OLMo-2-1B, rule 23/23 is in the next script); `analysis_final_heldout_cap.py` (SmolLM2, Granite, predictions (i)-(iii)); `analysis_choose_sink_row_by_WikiText_perplexity.py` (23 of 23 discovery cells) | `analysis_cap_heldout_translation_coverage.txt` lines 3-13 (cap beats deletion 10/10), 11-12 (OLMo capped), 29-35 (keep/delete, Bangla agrees 3 of 6); `analysis_final_heldout_cap.txt` lines 4-27 (incl. 1.89 [0.80, 2.85] and 10.05); `analysis_choose_sink_row_by_WikiText_perplexity.txt` line 28 | E18, E19, E20, E22 | `make_rev2.py`, `make_rev3.py`, `make_rev4.py`, `make_rev5.py` |
 | Table 12 (coverage score: rho, partial rho, Bangla rank) | coverage vs damage | `analysis_cap_heldout_translation_coverage.py` | `.txt` lines 70-73 | E21 (+ E13, E13a, E14 for damage) | `make_rev2.py` |
-| Table 15 (FLORES damage per language, omit/keep, 8 grid models; means = Table 2b first column) | every language | `make_table_per_language_flores.py` | `paper_tables/tab_per_language_flores.tex` | Main grid (`1_Main_Result_GPTQ_vs_RTN_10_models/*/results_<model>-A.json`, keys `gptq\|EN\|0.01\|mid\|d0` and `gptq\|EN\|0.01\|bos\|d0`) | main-grid kernels |
-| Paragraph "Sink error at the MLP down projection" and value projection | sink error by variant | none (see "Not computed by any script") | raw key `x6.d3_start_err` | E12, E12a | `make_x6.py`, `make_rev.py` |
-| Paragraph "Each model under its own default": Qwen -0.17, -0.08, -0.00 (d=.01), -0.08, +0.06, +0.01 (d=.1); native +298.13, +273.71, +323.18, +0.63, -2.06 | evaluation without the start token | `make_master_csv.py`; `analyze_extra.py` | values: `master_results.csv` column `D_nostart` (keep minus omit) and `extra_analysis.json` `A_nostart`; significance marks: not in any file (see "Not computed by any script") | Main grid | main-grid kernels |
-| Paragraph "Script or tokenization?": tokens per byte 0.45-0.64 vs 0.21; +1.23 [0.57, 1.78]; +0.63 [0.29, 0.94]; 105 pairs; rho 0.66-0.89 | fertility vs script | `analysis_start_token_effect_by_script.py` (Q5); `analysis_cap_heldout_translation_coverage.py` (rho) | `analysis_start_token_effect_by_script.txt` lines 87-94; `analysis_cap_heldout_translation_coverage.txt` lines 70-73 | Main grid; E21 | main-grid kernels; `make_rev2.py` |
-| Paragraph "Released checkpoints": 2.57 vs 4.48 (Llama-3.1-8B-Instruct), 1.54 vs 2.48 (Qwen2.5-7B-Instruct) | own recipe vs public checkpoints | `recheck_independent.py` | `.txt` lines 28, 31, 32, 33 | E03a, E03b | `final/fin-s7-llama8b-inst-nomt`, `fin-s8-qwen25-inst`, `fin-s8-qwen25-part2-nomt` |
-| Paragraph "Mistral and Gemma in RQ2": Mistral 5.43 vs 5.45 (standard), 5.53 vs 5.52 (deployed), FLORES 5.63 vs 3.10; Gemma unquantized 70.0 vs 8.7 | small differences | `make_master_csv.py`; `analysis_evaluation_protocol_ranking.py` | `master_results.csv` rows `main grid,Mistral-7B,gptq,EN,0.01,mid/bos,d0`; `analysis_evaluation_protocol_ranking.txt` line 42 (Gemma base 70.0/8.7) | E02d; E01c | `final/fin-s4-mistral-en`; `fin-r3-gemma2` |
-| Paragraph "A large standard-protocol value": omit on Llama-3.2-3B 137, two more draws 127 and 149, deployed 8.6 | one strange value | `make_master_csv.py` | `master_results.csv` rows `Llama-3.2-3B,gptq,EN,0.01,mid,d0/d1/d2` (137.1, 126.86, 148.83; 8.58) | E01d | `final/fin-r4-llama3b` |
-| Paragraph "Textbook anchors": 10.56 vs 10.78, 13.73 vs 13.69, 67.29 vs 61.96 | textbook GPTQ reproduces our engine | `analysis_gptqmodel_conflict.py` | `.txt` lines 38-41 | E24 | `make_rev6.py` |
-| Table 13 (other fixed first tokens and mixed calibration) | D, recovery, D no token, cosine | `analysis_first_token_mixed_chat.py`, then `make_table_first_token_mixed_chat.py` | `analysis_first_token_mixed_chat.json` keys `E30`, `E31` (text: `.txt` lines 3-19, 36-56); LaTeX: `paper_tables/tab_first_token_mixed_chat.tex` (written by the second script) | E30-31, E33 | `make_rev8.py` |
-| Table 14 (instruct models under three evaluations) | chat template | same two scripts | `analysis_first_token_mixed_chat.json` key `E32` (text: `.txt` lines 59-74) | E32 | `make_rev8.py` |
-| Paragraph "Cosine by layer": >= 0.98 from layer 2 to the last three; layer 0 0.02-0.20; layer 1 0.85-0.99 (newline, ".") and 0.35-0.59 (words); last three 0.75-0.94 | per-layer cosine | `analysis_first_token_mixed_chat.py` | `.txt` lines 21-33 | E33 (`results_x12_first_token_cosine.json`) | `make_rev8.py` |
-| Paragraph "Translation test": 30 Bangla->English outputs stay in Bangla (chrF 0.2) vs 7% kept (30.8), base 0% (34.8); act-order 33% kept, 7% deleted | translation | `analysis_cap_heldout_translation_coverage.py` | `.txt` lines 38-46 | E19 (Llama-3.2-1B-Instruct) | `make_rev2.py` |
-| Paragraph "Belebele on Llama-3.2-3B": 50.7, 41.0, 44.4, 42.0, 43.9% | Belebele for first-token runs | `analysis_first_token_mixed_chat.py` | `.txt` line 50 | E30-31 (Llama-3.2-3B) | `make_rev8.py` |
-| Paragraph "A newline as the first token" (earlier run): 12% (Qwen3-1.7B), negative (Qwen3-0.6B), 3% (Gemma) | earlier newline result | `analyze_x1x4.py` | `x1x4_analysis.json` key `<model>.factorial["share of bos gain from a fixed newline row ..."]` (0.118, -0.854, 0.027) | E05-06 | `make_x1.py`, `make_x_kernels.py` |
-| Paragraph "What did not work": Hessian-geometry predictor rho = -0.38 | failed idea | `analyze_stats.py` | `stats_final.json` key `kappa.lomo.rho` (-0.381) | group 5 folder `5_Not_in_Paper_Failed_Ideas/E04_NotInPaper_Hessian_geometry_kbar_prediction` | `g3_part.py` (kernels `final/fin-g3-riemann`, `final/fin-g3a-small`, `final/fin-g3b-large`) |
-| Same paragraph: sink-activation magnitude rho = -0.07 | failed idea | `analyze_extra.py` (part B) | `extra_analysis.json` key `B_spike["EN-mid - EN-bos (.01)"].rho` (-0.071) | group 5 folder `5_Not_in_Paper_Failed_Ideas/E07_NotInPaper_downproj_kbar_and_sink_spike` | generator not kept in this repository |
-| Same paragraph: first Granite run NaN in fp16, re-run in fp32 with logit scaling | run history | none | `7_Held-out_families_cap_and_diagnostics/E18_Held-out_WikiText_rule_Granite-3.3-2B/INVALID_first_run_missing_logits_scaling/`; reason in the docstring of `make_rev4.py` | E18 Granite | `make_rev4.py` |
+| Table 17 (FLORES damage per language, omit/keep, 8 grid models; means = Table 2b first column) | every language | `make_table_per_language_flores.py` | `paper_tables/tab_per_language_flores.tex` | Main grid (`1_Main_Result_GPTQ_vs_RTN_10_models/*/results_<model>-A.json`, keys `gptq\|EN\|0.01\|mid\|d0` and `gptq\|EN\|0.01\|bos\|d0`) | main-grid kernels |
+| Table 13 (sink error at the MLP down and value projections) | sink error by variant | none (see "Not computed by any script") | raw key `x6.d3_start_err` | E12, E12a | `make_x6.py`, `make_rev.py` |
+| Table 16 row "Each model under its own default": Qwen -0.17, -0.08, -0.00 (d=.01), -0.08, +0.06, +0.01 (d=.1); native +298.13, +273.71, +323.18, +0.63, -2.06 | evaluation without the start token | `make_master_csv.py`; `analyze_extra.py` | values: `master_results.csv` column `D_nostart` (keep minus omit) and `extra_analysis.json` `A_nostart`; significance marks: not in any file (see "Not computed by any script") | Main grid | main-grid kernels |
+| Table 16 row "Script or tokenization?": tokens per byte 0.45-0.64 vs 0.21; +1.23 [0.57, 1.78]; +0.63 [0.29, 0.94]; 105 pairs; rho 0.66-0.89 | fertility vs script | `analysis_start_token_effect_by_script.py` (Q5); `analysis_cap_heldout_translation_coverage.py` (rho) | `analysis_start_token_effect_by_script.txt` lines 87-94; `analysis_cap_heldout_translation_coverage.txt` lines 70-73 | Main grid; E21 | main-grid kernels; `make_rev2.py` |
+| Table 16 row "Released checkpoints": 2.57 vs 4.48 (Llama-3.1-8B-Instruct), 1.54 vs 2.48 (Qwen2.5-7B-Instruct) | own recipe vs public checkpoints | `recheck_independent.py` | `.txt` lines 28, 31, 32, 33 | E03a, E03b | `final/fin-s7-llama8b-inst-nomt`, `fin-s8-qwen25-inst`, `fin-s8-qwen25-part2-nomt` |
+| Table 16 row "Mistral and Gemma in RQ2": Mistral 5.43 vs 5.45 (standard), 5.53 vs 5.52 (deployed), FLORES 5.63 vs 3.10; Gemma unquantized 70.0 vs 8.7 | small differences | `make_master_csv.py`; `analysis_evaluation_protocol_ranking.py` | `master_results.csv` rows `main grid,Mistral-7B,gptq,EN,0.01,mid/bos,d0`; `analysis_evaluation_protocol_ranking.txt` line 42 (Gemma base 70.0/8.7) | E02d; E01c | `final/fin-s4-mistral-en`; `fin-r3-gemma2` |
+| Table 16 row "A large standard-protocol value": omit on Llama-3.2-3B 137, two more draws 127 and 149, deployed 8.6 | one strange value | `make_master_csv.py` | `master_results.csv` rows `Llama-3.2-3B,gptq,EN,0.01,mid,d0/d1/d2` (137.1, 126.86, 148.83; 8.58) | E01d | `final/fin-r4-llama3b` |
+| Table 16 row "Textbook anchors": 10.56 vs 10.78, 13.73 vs 13.69, 67.29 vs 61.96 | textbook GPTQ reproduces our engine | `analysis_gptqmodel_conflict.py` | `.txt` lines 38-41 | E24 | `make_rev6.py` |
+| Table 14 (other fixed first tokens and mixed calibration) | D, recovery, D no token, cosine | `analysis_first_token_mixed_chat.py`, then `make_table_first_token_mixed_chat.py` | `analysis_first_token_mixed_chat.json` keys `E30`, `E31` (text: `.txt` lines 3-19, 36-56); LaTeX: `paper_tables/tab_first_token_mixed_chat.tex` (written by the second script) | E30-31, E33 | `make_rev8.py` |
+| Table 15 (instruct models under three evaluations) | chat template | same two scripts | `analysis_first_token_mixed_chat.json` key `E32` (text: `.txt` lines 59-74) | E32 | `make_rev8.py` |
+| Table 16 row "Cosine by layer": >= 0.98 from layer 2 to the last three; layer 0 0.02-0.20; layer 1 0.85-0.99 (newline, ".") and 0.35-0.59 (words); last three 0.75-0.94 | per-layer cosine | `analysis_first_token_mixed_chat.py` | `.txt` lines 21-33 | E33 (`results_x12_first_token_cosine.json`) | `make_rev8.py` |
+| Table 16 row "Translation test": 30 Bangla->English outputs stay in Bangla (chrF 0.2) vs 7% kept (30.8), base 0% (34.8); act-order 33% kept, 7% deleted | translation | `analysis_cap_heldout_translation_coverage.py` | `.txt` lines 38-46 | E19 (Llama-3.2-1B-Instruct) | `make_rev2.py` |
+| Table 16 row "Belebele on Llama-3.2-3B": 50.7, 41.0, 44.4, 42.0, 43.9% | Belebele for first-token runs | `analysis_first_token_mixed_chat.py` | `.txt` line 50 | E30-31 (Llama-3.2-3B) | `make_rev8.py` |
+| Table 16 row "A newline as the first token" (earlier run): 12% (Qwen3-1.7B), negative (Qwen3-0.6B), 3% (Gemma) | earlier newline result | `analyze_x1x4.py` | `x1x4_analysis.json` key `<model>.factorial["share of bos gain from a fixed newline row ..."]` (0.118, -0.854, 0.027) | E05-06 | `make_x1.py`, `make_x_kernels.py` |
+| Table 16 row "What did not work": Hessian-geometry predictor rho = -0.38 | failed idea | `analyze_stats.py` | `stats_final.json` key `kappa.lomo.rho` (-0.381) | group 5 folder `5_Not_in_Paper_Failed_Ideas/E04_NotInPaper_Hessian_geometry_kbar_prediction` | `g3_part.py` (kernels `final/fin-g3-riemann`, `final/fin-g3a-small`, `final/fin-g3b-large`) |
+| Same row: sink-activation magnitude rho = -0.07 | failed idea | `analyze_extra.py` (part B) | `extra_analysis.json` key `B_spike["EN-mid - EN-bos (.01)"].rho` (-0.071) | group 5 folder `5_Not_in_Paper_Failed_Ideas/E07_NotInPaper_downproj_kbar_and_sink_spike` | generator not kept in this repository |
+| Same row: first Granite run NaN in fp16, re-run in fp32 with logit scaling | run history | none | `7_Held-out_families_cap_and_diagnostics/E18_Held-out_WikiText_rule_Granite-3.3-2B/INVALID_first_run_missing_logits_scaling/`; reason in the docstring of `make_rev4.py` | E18 Granite | `make_rev4.py` |
 
-## 9. Appendix D (details for Sections 5-7)
+## 9. Appendix D (details for Section 5)
 
 | Paper item | What it shows | Script | Output file | Raw results folder(s) | Kaggle experiment script |
 |---|---|---|---|---|---|
@@ -219,14 +219,14 @@ These paper numbers are not printed by any script. Each was checked by hand agai
    `gptq-rev-mechanism-*.log`) give exactly these percentages: 3B body only 7.87, x0.25 4.91, x1 4.72, random 7.56,
    keep 4.63; Qwen3-1.7B 18.99, 10.64, 8.52, 17.39, 8.10.
 2. **Sink-error numbers from the raw key `x6.d3_start_err`**: Table 2a column "sink err." (2.4x, 2.4x, 2.3x); Figure 2
-   caption (0.023 / 0.039 / 0.081 vs 0.063; "all 16 layers"); RQ1 "random row changes it by at most 2%"; Appendix C
-   "Sink error at the MLP down projection"; Appendix D "Row weight" (0.199, 0.119, 0.095). `make_paper_figures.py` draws
+   caption (0.023 / 0.039 / 0.081 vs 0.063; "all 16 layers"); RQ1 "random row changes it by at most 2%"; Table 13
+   (sink error); Appendix D "Row weight" (0.199, 0.119, 0.095). `make_paper_figures.py` draws
    the per-layer lines but prints no means. Recomputed from the raw files, all match up to rounding (Llama-3.2-1B
    "+0.25" at the down projection is 0.0395, printed 0.040; Qwen3-1.7B keep is 0.0905, printed 0.090).
 3. **"Ratio 0.988-1.007 in 360 single-layer checks"** (Setup: our GPTQ against the reference implementation). These are
    the "loss ratio ours/reference" lines of the GPU logs (`*.log`): 360 lines in 30 logs of valid runs (16 more in the
    invalid first Granite run are not counted).
-4. **Significance marks in "Each model under its own default"** (Appendix C). The values are in `master_results.csv`
+4. **Significance marks in "Each model under its own default"** (Table 16). The values are in `master_results.csv`
    (column `D_nostart`) and `extra_analysis.json` (`A_nostart`); no file holds a confidence interval for them.
 5. **rho = 0.40 across four models** (Appendix D, Deletion). Spearman by hand over the four models of
    `analysis_cap_heldout_translation_coverage.txt` section 4a: first-step n*kappa (Llama-3.2-1B-Instruct 291 <
@@ -236,7 +236,7 @@ These paper numbers are not printed by any script. Each was checked by hand agai
    per-cell lines 2-5, 27-30 and 6-8, 23 of `analysis_evaluation_protocol_ranking.txt`. "17 of 20 cases" (RQ1) and "10
    of 14 native cases" (Appendix D) are counts of table rows.
 7. **"Automatic damping selection (no better than a fixed value)" and "Qwen3-8B was dropped for an abnormal baseline"**
-   (Appendix C, "What did not work"). Their GPU code is `gpu_code/early_exploration_not_in_paper/make14.py` and
+   (Table 16, "What did not work"). Their GPU code is `gpu_code/early_exploration_not_in_paper/make14.py` and
    `make16.py`; the results are not in this repository. Both are one-line remarks about failed attempts.
 8. **External numbers** (GPTQModel 130.05 -> 12.51, 53.85 vs 18.39, 8.2 vs 600-2300 per window; the llm-compressor
    report) come from the cited GitHub pull requests and issues, not from our code.

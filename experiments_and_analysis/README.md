@@ -133,6 +133,6 @@ existed; the later groups are analysed by their own `analysis_*.py` scripts.
 | `analyze_x5.py`, `analyze_bele.py`, `analyze_bele_lang.py` | `5_.../E07_.../x5_analysis.json`, `bele_ci.json`, `bele_lang.json` | not used in the paper |
 | `make_master_csv.py` | `master_results.csv` | one row per (model, variant) |
 | `analysis_*.py` | `analysis_*.txt`, `.json` | one question each; the script name says which |
-| `make_table_*.py` | `paper_tables/*.tex` | appendix Tables 13-15 |
+| `make_table_*.py` | `paper_tables/*.tex` | appendix Tables 14, 15, 17 |
 | `make_paper_figures.py` | `paper_figures/*.pdf`, `*.png` | Figures 1-5 |
 | `theory_check/verify_proposition_numerically.py` | `theory_check/verify_proposition_numerically_output.txt` (its screen output) | Appendix A |

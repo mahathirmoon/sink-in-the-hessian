@@ -52,7 +52,7 @@ experiments_and_analysis/    raw results, analysis scripts and their saved outpu
     analysis_*.py, analyze_*.py  analysis scripts; each saved output (.txt/.json) sits next to its script
     recheck_independent.py       independent recomputation of 105 headline numbers (SUMMARY: 105 checks, 0 FAIL)
     make_paper_figures.py        Figures 1-5 -> paper_figures/
-    make_table_*.py              appendix Tables 13-15 -> paper_tables/
+    make_table_*.py              appendix Tables 14, 15, 17 -> paper_tables/
     theory_check/                numerical check of Proposition 1 (Appendix A)
 gpu_code/                    code that produced the raw results on GPUs (see gpu_code/README.md)
     check_first_token.py         the released tool: does calibration begin the way deployment begins?
@@ -66,13 +66,13 @@ The experiment groups:
 | `2_Cause_Start_Token_Row` | E05-E08: Hessian row surgery (body only, delete, added sink row), extra draws | RQ1, Tables 9, 10 |
 | `3_Mechanism_and_Toolkit_Settings` | E12, E13: sink-row weight and random-row control; act-order and symmetric settings (Llama-3.2-1B) | Table 2a, Table 9 |
 | `4_Other_Methods_and_C4_Data` | E09-E11: SparseGPT, Wanda, AWQ; C4 calibration | RQ1 scope |
-| `5_Not_in_Paper_Failed_Ideas` | E04, E07: Hessian-geometry predictors that failed | Appendix C "What did not work" |
+| `5_Not_in_Paper_Failed_Ideas` | E04, E07: Hessian-geometry predictors that failed | Table 16, "What did not work" |
 | `6_Mechanism_and_settings_more_models` | E12a-E15: mechanism and settings on Llama-3.2-3B and Qwen3-1.7B, small instruct models, GPTQModel end to end | Tables 2a, 9, 10 |
 | `7_Held-out_families_cap_and_diagnostics` | E18-E21: OLMo-2, SmolLM2, Granite; capped sink row; diagnostics | Tables 11, 12 |
 | `8_Held-out_cap_test` | E22: capped row on held-out models, predictions frozen before the run | Table 11 |
 | `9_Toolkit_conflict_and_Belebele` | E23-E28: GPTQModel and textbook GPTQ conflict; Belebele with the start token alone | Table 4, RQ3 |
-| `10_Sink_direction_check` | E29: error along the sink direction (frozen predictions) | Section 6 |
-| `11_First_tokens_mixed_calibration_chat` | E30-E33: other first tokens, mixed calibration, chat templates, cosine | Tables 13, 14 |
+| `10_Sink_direction_check` | E29: error along the sink direction (frozen predictions) | Section 5.2 |
+| `11_First_tokens_mixed_calibration_chat` | E30-E33: other first tokens, mixed calibration, chat templates, cosine | Tables 14, 15 |
 
 Files named `FROZEN_*.md` hold predictions written before the runs they describe; they are kept unchanged. Folders
 marked `PARTIAL`, `FAILED`, `INVALID`, `smoke_only` or `duplicate_run` are superseded runs kept for the record; no script
@@ -89,8 +89,8 @@ reads them.
 | Table 5 (main results, 10 models) | `recheck_independent.py`, `analyze_final.py`, `analyze_stats.py` | `recheck_independent.txt`, `final_summary.json`, `stats_final.json` |
 | Table 9 (four quantizer settings) | `analysis_sink_benefit_vs_saturation_cost.py` | `.txt` |
 | Table 11 (held-out families) | `analysis_cap_heldout_translation_coverage.py`, `analysis_final_heldout_cap.py` | `.txt` |
-| Tables 13, 14 (first tokens, chat templates) | `analysis_first_token_mixed_chat.py`, `make_table_first_token_mixed_chat.py` | `paper_tables/` |
-| Table 15 (per language) | `make_table_per_language_flores.py` | `paper_tables/` |
+| Tables 14, 15 (first tokens, chat templates) | `analysis_first_token_mixed_chat.py`, `make_table_first_token_mixed_chat.py` | `paper_tables/` |
+| Table 17 (per language) | `make_table_per_language_flores.py` | `paper_tables/` |
 | RQ3 (script gap, languages, Belebele) | `analysis_start_token_effect_by_script.py`, `analysis_script_gap_test.py`, `analysis_belebele_start_token_alone.py` | `.txt` |
 | Figures 1-5 | `make_paper_figures.py` | `paper_figures/` |
 | Appendix A (Proposition 1, numerically) | `theory_check/verify_proposition_numerically.py` | `theory_check/..._output.txt` |
