@@ -296,7 +296,7 @@ def fig_glance():
         ax.text(3.0, y, "(%s) %s" % (letter, text), fontsize=7.0, fontweight="bold", color=INK, va="center")
 
     # ---------- (a) schematic Hessians
-    panel_title(6.0, "a", "GPTQ Hessian under each calibration (schematic)")
+    panel_title(6.0, "a", "Start token S in calibration: three choices, three Hessians")
     rng = np.random.default_rng(7)
     n = 14
     A = rng.normal(size=(n, 60)); Gb = A @ A.T / 60                      # ordinary tokens: diffuse
@@ -342,23 +342,23 @@ def fig_glance():
     ax.plot([3.0, W - 3.0], [73.5, 73.5], color="#DDDDDD", linewidth=0.5)
 
     # ---------- (b) data: what each evaluation picks
-    panel_title(80.5, "b", "Extra FLORES damage of each protocol’s pick")
+    panel_title(80.5, "b", "Extra damage when each test picks the calibration")
     x0, x1, y0, y1 = 25.0, W - 4.0, 88.5, H - 12.0                        # axes box in pt
     bx = fig.add_axes([x0 / W, 1 - y1 / H, (x1 - x0) / W, (y1 - y0) / H])
     xs = np.arange(len(cost_std))
     bx.vlines(xs, 0, cost_std, color=ORANGE, linewidth=0.9, alpha=0.55, zorder=2)
     bx.scatter(xs, cost_std, s=11, color=ORANGE, zorder=3, edgecolor="white", linewidth=0.4,
-               label="standard WikiText-2 (no S)")
+               label="test: standard WikiText-2 (no S)")
     bx.scatter(xs, cost_dep, s=11, color=BLUE, zorder=4, edgecolor="white", linewidth=0.4,
-               label="deployment-matched (S first)")
+               label="test: every window starts with S")
     bx.axhline(cost_std.mean(), color=ORANGE, linewidth=0.6, linestyle=(0, (3, 2)), zorder=1)
     bx.text(len(xs) - 0.6, cost_std.mean() + 1.2, "mean +%.1f" % cost_std.mean(), fontsize=5.8, color=ORANGE,
             ha="right", va="bottom")
     bx.set_xlim(-0.7, len(xs) - 0.3); bx.set_ylim(-3, 47); bx.set_yticks([0, 20, 40])
     bx.set_xticks([])
-    bx.set_xlabel("13 Llama base-model cases (model \u00d7 GPTQ setting), sorted", fontsize=5.9, labelpad=2,
+    bx.set_xlabel("13 Llama base-model cases (model \u00d7 GPTQ setting), largest first", fontsize=5.9, labelpad=2,
                   color=INK)
-    bx.set_ylabel("extra damage\n(points)", fontsize=5.9, labelpad=2, color=INK, linespacing=1.0)
+    bx.set_ylabel("extra FLORES\ndamage (points)", fontsize=5.9, labelpad=2, color=INK, linespacing=1.0)
     bx.tick_params(axis="y", labelsize=5.9, length=2, color=MUTED, pad=1.5)
     for sp in ("top", "right", "bottom"):
         bx.spines[sp].set_visible(False)
