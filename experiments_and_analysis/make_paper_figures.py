@@ -269,97 +269,103 @@ def fig_hero():
 
 
 def fig_glance():
-    """Page-1 figure: the study as three steps (calibrate -> what GPTQ protects -> evaluate), one headline number
-    per step, and the takeaway. Numbers: 15 models (12 + 3 held-out, Setup); 93-97% / <=15% (Table rq1a); the
-    Llama-base line of analysis_evaluation_protocol_ranking.txt (13 cases, standard right 0, start right 13,
-    mean cost 11.60). Drawn in point units: 1 data unit = 1 pt."""
-    import re
-    from matplotlib.patches import FancyBboxPatch
+    """Page-1 figure. (a) Schematic: how each calibration (omit / keep / delete) changes GPTQ's Hessian H; under keep
+    the start token S adds the rank-one term n ss^T (matrices are illustrative, fixed seed). (b) Data: for the 13
+    Llama base-model cases of analysis_evaluation_protocol_ranking.json, extra FLORES damage of the calibration that
+    standard WikiText-2 picks (coral) and of the deployment-matched pick (navy) over the best calibration.
+    Drawn in point units (1 data unit = 1 pt)."""
+    import numpy as np
+    from matplotlib.patches import FancyBboxPatch, Rectangle
+    from matplotlib.colors import to_rgb
     plt.rcParams["mathtext.fontset"] = "stix"
-    txt = open(os.path.join(EXP, "analysis_evaluation_protocol_ranking.txt")).read()
-    m = re.search(r"Llama base only\s+cells\s+(\d+) \| standard right\s+(\d+) \| start right\s+(\d+) \| "
-                  r"mean cost of standard pick ([\d.]+)", txt)
-    n_cases, n_std, n_dep, cost = int(m.group(1)), int(m.group(2)), int(m.group(3)), float(m.group(4))
-    DEL, CARD, PALE = "#6C757D", "#F3F5F8", "#D9DDE3"
-    W, H = 3.03 * 72, 3.05 * 0.78 * 72
+    cells = json.load(open(os.path.join(EXP, "analysis_evaluation_protocol_ranking.json")))["cells"]
+    llama = [c for c in cells if c["model"].startswith("Llama") and "Instruct" not in c["model"]]
+    cost_std = np.array(sorted((c["cost_std"] for c in llama), reverse=True))
+    cost_dep = np.array([c["cost_start"] for c in llama])
+    assert len(llama) == 13 and abs(cost_std.mean() - 11.60) < 0.01 and not cost_dep.any()
+    DEL, PALE, RULE = "#6C757D", "#D9DDE3", "#BBBBBB"
+    W, H = 3.03 * 72, 3.05 * 0.78 * 72 - 40.0
     fig = plt.figure(figsize=(W / 72, H / 72))
     ax = fig.add_axes([0, 0, 1, 1]); ax.set_xlim(0, W); ax.set_ylim(H, 0); ax.axis("off")
-    rend = fig.canvas.get_renderer()
 
-    def box(x, y, w, h, fc, ec="none", ls="-", lw=0.8, r=2.0, z=1):
+    def box(x, y, w, h, fc, ec="none", ls="-", lw=0.8, r=1.2, z=3):
         ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0,rounding_size=%g" % r, fc=fc, ec=ec,
                                     linestyle=ls, linewidth=lw, zorder=z))
 
-    def width(t):
-        return t.get_window_extent(rend).width * 72 / fig.dpi
+    def panel_title(y, letter, text):
+        ax.text(3.0, y, "(%s) %s" % (letter, text), fontsize=7.0, fontweight="bold", color=INK, va="center")
 
-    ROW, GAP, TOP, L, SX, SW = 45.5, 4.5, 1.0, 1.0, 146.0, 69.0
+    # ---------- (a) schematic Hessians
+    panel_title(6.0, "a", "GPTQ Hessian under each calibration (schematic)")
+    rng = np.random.default_rng(7)
+    n = 14
+    A = rng.normal(size=(n, 60)); Gb = A @ A.T / 60                      # ordinary tokens: diffuse
+    Sp = rng.normal(scale=0.45, size=(n, 160)); Om = Sp @ Sp.T / 160      # ordinary first tokens s'_i
+    s = 0.13 * rng.normal(size=n); s[3], s[10] = 1.0, -0.8                # sink: a few massive channels
+    SS = np.outer(s, s)
+    grey = lambda M: np.clip(np.abs(M) / 1.15, 0, 1)
 
-    def card(i, name, sub, big, small, col, tint):
-        y = TOP + i * (ROW + GAP)
-        box(L, y, W - 2 * L, ROW, CARD, r=3.5)
-        ax.plot(11.0, y + 9.0, "o", markersize=10.5, color=INK, zorder=5, markeredgewidth=0)
-        ax.text(11.0, y + 9.2, str(i + 1), color="white", fontsize=6.8, fontweight="bold", ha="center",
-                va="center", zorder=6)
-        t = ax.text(20.0, y + 9.0, name, fontsize=8.2, fontweight="bold", color=INK, va="center")
-        ax.text(20.0 + width(t) + 4.0, y + 9.4, sub, fontsize=6.0, color=MUTED, style="italic", va="center")
-        if big is None:                                           # step 1 has no number panel
-            return y
-        box(SX, y + 4.0, SW, ROW - 8.0, tint, r=2.5, z=2)
-        ax.text(SX + SW / 2, y + 17.0, big, fontsize=12.8, fontweight="bold", color=col, ha="center",
-                va="center", zorder=3)
-        ax.text(SX + SW / 2, y + 32.0, small, fontsize=5.9, color=INK, ha="center", va="center",
-                linespacing=1.2, zorder=3)
-        return y
-
-    # 1 calibrate: three ways a window can begin
-    y = card(0, "Calibrate", "how does each window begin?", None, None, INK, None)
-    MX, MG = 7.5, 5.0                                             # left edge, gap; three cards span the row
-    MW = (W - 2 * MX - 2 * MG) / 3
-    for k, (lab, col, mode, who) in enumerate((("omit", ORANGE, "omit", "GPTQ ref., HF"),
-                                               ("keep", BLUE, "keep", "llm-compressor"),
-                                               ("delete", DEL, "delete", "GPTQModel \u201926"))):
-        x0, y0, h0 = MX + k * (MW + MG), y + 16.0, 25.5
-        box(x0, y0, MW, h0, "white", ec=col, lw=0.9, r=2.4, z=2)  # border in the method's colour
-        ax.text(x0 + MW / 2, y0 + 5.6, lab, fontsize=7.4, fontweight="bold", color=col, ha="center",
-                va="center", zorder=4)
-        n, tw, tg = 6, 7.0, 1.5
-        tx = x0 + (MW - (n * tw + (n - 1) * tg)) / 2
-        for c in range(n):
+    def render(base, extra=None, col=None):
+        g = grey(base)[..., None]
+        img = 1 - 0.42 * g * np.ones(3)                                    # light grey background structure
+        if extra is not None:
+            a = np.sqrt(np.abs(extra) / np.abs(extra).max())[..., None]       # sqrt: the cross of the outer product shows
+            img = img * (1 - a) + np.array(to_rgb(col)) * a
+        return img
+    mats = [("omit", ORANGE, render(Gb + Om), r"$H = G_b + \Sigma_i\, s^{\prime}_i s^{\prime\top}_i$", "GPTQ ref., HF"),
+            ("keep", BLUE, render(Gb, SS, BLUE), r"$H = G_b + n\, ss^{\top}$", "llm-compressor"),
+            ("delete", DEL, render(Gb), r"$H = G_b$", "GPTQModel \u201926")]
+    CW, M0 = (W - 6.0) / 3, 3.0
+    for k, (lab, col, img, formula, who) in enumerate(mats):
+        cx = M0 + CW * (k + 0.5)
+        ax.text(cx, 15.5, lab, fontsize=7.4, fontweight="bold", color=col, ha="center", va="center")
+        nt, tw, tg = 6, 6.0, 1.2
+        tx = cx - (nt * tw + (nt - 1) * tg) / 2
+        for c in range(nt):
             xs = tx + c * (tw + tg)
-            if c == 0 and mode == "keep":
-                box(xs, y0 + 9.6, tw, 6.4, BLUE, r=1.2, z=4)
-            elif c == 0 and mode == "delete":
-                box(xs, y0 + 9.6, tw, 6.4, "white", ec=BLUE, ls=(0, (1.6, 1.0)), lw=0.7, r=1.2, z=4)
+            if c == 0 and lab == "keep":
+                box(xs, 20.5, tw, 6.0, BLUE)
+            elif c == 0 and lab == "delete":
+                box(xs, 20.5, tw, 6.0, "white", ec=BLUE, ls=(0, (1.6, 1.0)), lw=0.7)
             else:
-                box(xs, y0 + 9.6, tw, 6.4, PALE, r=1.2, z=4)
-            if c == 0 and mode != "omit":
-                ax.text(xs + tw / 2, y0 + 13.0, "S", fontsize=5.0, fontweight="bold", ha="center", va="center",
-                        color="white" if mode == "keep" else BLUE, zorder=5)
-        ax.text(x0 + MW / 2, y0 + 20.6, who, fontsize=6.0, color=MUTED, ha="center", va="center", zorder=4)
-    # 2 what GPTQ sees
-    y = card(1, "GPTQ sees", "what does it protect?", "93\u201397%",
-             "of the sink-row benefit;\nrandom row \u2264 15%", BLUE, "#E3E9F2")
-    ax.text(9.0, y + 20.5, "S is the same in every window, so it adds", fontsize=6.3, color=INK, va="center")
-    ax.text(9.0, y + 29.5, r"one exact term:  $H = G_b + c\,ss^{\top}$", fontsize=7.4, color=INK, va="center")
-    ax.text(9.0, y + 38.5, r"GPTQ then protects the sink direction $s$", fontsize=6.3, color=INK, va="center")
-    # 3 evaluate
-    y = card(2, "Evaluate", "right pick in %d Llama base cases" % n_cases, "+%.1f" % cost,
-             "points of extra damage\nfrom the standard pick", ORANGE, "#FBE3DB")
-    for j, (lab, k, col) in enumerate((("standard: stream windows, no S", n_std, ORANGE),
-                                       ("deployment-matched: S in every window", n_dep, BLUE))):
-        yb = y + 25.0 + j * 12.0
-        ax.text(9.0, yb - 5.6, lab, fontsize=6.0, color=INK, va="center")
-        box(9.0, yb - 2.3, 104.0, 4.6, PALE, r=1.6, z=3)
-        if k > 0:
-            box(9.0, yb - 2.3, 104.0 * k / n_cases, 4.6, col, r=1.6, z=4)
-        ax.text(117.0, yb, "%d/%d" % (k, n_cases), fontsize=6.8, fontweight="bold",
-                color=BLUE if k else ORANGE, va="center")
-    # takeaway
-    yt = TOP + 3 * (ROW + GAP)
-    box(L, yt, W - 2 * L, H - yt - 1.0, BLUE, r=3.5)
-    ax.text(W / 2, yt + (H - yt - 1.0) / 2, "Calibrate and evaluate with inputs that begin as at deployment",
-            fontsize=6.9, fontweight="bold", color="white", ha="center", va="center")
+                box(xs, 20.5, tw, 6.0, PALE)
+            if c == 0 and lab != "omit":
+                ax.text(xs + tw / 2, 23.7, "S", fontsize=4.8, fontweight="bold", ha="center", va="center",
+                        color="white" if lab == "keep" else BLUE, zorder=4)
+        ax.annotate("", xy=(cx, 32.0), xytext=(cx, 28.2),
+                    arrowprops=dict(arrowstyle="-|>", color="#999999", linewidth=0.6, mutation_scale=5))
+        side = 27.0
+        ax.imshow(img, extent=(cx - side / 2, cx + side / 2, 33.0 + side, 33.0), interpolation="nearest", zorder=2)
+        ax.add_patch(Rectangle((cx - side / 2, 33.0), side, side, fill=False, ec=RULE, lw=0.5, zorder=3))
+        ax.text(cx, 67.0, formula, fontsize=6.8, color=INK, ha="center", va="center")
+    ax.set_xlim(0, W); ax.set_ylim(H, 0)                                   # imshow resets limits
+    ax.plot([3.0, W - 3.0], [73.5, 73.5], color="#DDDDDD", linewidth=0.5)
+
+    # ---------- (b) data: what each evaluation picks
+    panel_title(80.5, "b", "Extra FLORES damage of each protocol’s pick")
+    x0, x1, y0, y1 = 25.0, W - 4.0, 88.5, H - 12.0                        # axes box in pt
+    bx = fig.add_axes([x0 / W, 1 - y1 / H, (x1 - x0) / W, (y1 - y0) / H])
+    xs = np.arange(len(cost_std))
+    bx.vlines(xs, 0, cost_std, color=ORANGE, linewidth=0.9, alpha=0.55, zorder=2)
+    bx.scatter(xs, cost_std, s=11, color=ORANGE, zorder=3, edgecolor="white", linewidth=0.4,
+               label="standard WikiText-2 (no S)")
+    bx.scatter(xs, cost_dep, s=11, color=BLUE, zorder=4, edgecolor="white", linewidth=0.4,
+               label="deployment-matched (S first)")
+    bx.axhline(cost_std.mean(), color=ORANGE, linewidth=0.6, linestyle=(0, (3, 2)), zorder=1)
+    bx.text(len(xs) - 0.6, cost_std.mean() + 1.2, "mean +%.1f" % cost_std.mean(), fontsize=5.8, color=ORANGE,
+            ha="right", va="bottom")
+    bx.set_xlim(-0.7, len(xs) - 0.3); bx.set_ylim(-3, 47); bx.set_yticks([0, 20, 40])
+    bx.set_xticks([])
+    bx.set_xlabel("13 Llama base-model cases (model \u00d7 GPTQ setting), sorted", fontsize=5.9, labelpad=2,
+                  color=INK)
+    bx.set_ylabel("extra damage\n(points)", fontsize=5.9, labelpad=2, color=INK, linespacing=1.0)
+    bx.tick_params(axis="y", labelsize=5.9, length=2, color=MUTED, pad=1.5)
+    for sp in ("top", "right", "bottom"):
+        bx.spines[sp].set_visible(False)
+    bx.axhline(0, color=MUTED, linewidth=0.5, zorder=1)
+    bx.yaxis.grid(True, color=GRID, linewidth=0.4); bx.set_axisbelow(True)
+    bx.legend(loc="upper right", bbox_to_anchor=(1.0, 1.10), frameon=False, fontsize=5.9, handletextpad=0.1,
+              borderaxespad=0.0, labelspacing=0.3, markerscale=1.0)
     fig.savefig(os.path.join(OUT, "fig_glance.pdf"), metadata=PDF_META); fig.savefig(os.path.join(OUT, "fig_glance.png"), dpi=300)
     plt.close(fig)
 

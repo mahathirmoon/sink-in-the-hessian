@@ -70,7 +70,7 @@ step("analysis_sink_benefit_vs_saturation_cost.py",
      paper="Table 9 (all 20 settings); keep beats omit in 17 of 20")
 step("analysis_evaluation_protocol_ranking.py",
      ["analysis_evaluation_protocol_ranking.txt", "analysis_evaluation_protocol_ranking.json"],
-     paper="RQ2 headline (13/13, 0/13, 28/29, 8/29); Table 3; Table 10; Figure 1 step 3")
+     paper="RQ2 headline (13/13, 0/13, 28/29, 8/29); Table 3; Table 10; Figure 1b")
 step("analysis_choose_sink_row_by_WikiText_perplexity.py",
      ["analysis_choose_sink_row_by_WikiText_perplexity.txt", "analysis_choose_sink_row_by_WikiText_perplexity.json"],
      paper="'Deletion usually hurts' counts (Section 6); keep-or-delete rule (Table 11)")
