@@ -82,7 +82,7 @@ def analyse(F, pairs, title, short):
 
 
 # (1) GPTQModel
-F1 = os.path.join(HERE, "9_Rev6_Dec", "E23_GPTQModel_conflict_Llama-3.2-1B", "results_Llama-3.2-1B-x10gm.json")
+F1 = os.path.join(HERE, "9_Toolkit_conflict_and_Belebele", "E23_GPTQModel_conflict_Llama-3.2-1B", "results_Llama-3.2-1B-x10gm.json")
 P1 = [("GM2|their-recipe|their-rows|bs8|exclude", "GM1|their-recipe|their-rows|bs8|keep"),
       ("GM4|their-recipe|their-rows|bs1|exclude", "GM3|their-recipe|their-rows|bs1|keep"),
       ("GM6|their-recipe|our-windows|exclude", "GM5|their-recipe|our-windows|keep"),
@@ -94,7 +94,7 @@ say("batch size 8 vs 1 identical: %s" % all(
 say("")
 
 # (2) textbook GPTQ
-F2 = os.path.join(HERE, "9_Rev6_Dec", "E24_Textbook_GPTQ_conflict_Llama-3.2-1B", "results_Llama-3.2-1B-x10tb.json")
+F2 = os.path.join(HERE, "9_Toolkit_conflict_and_Belebele", "E24_Textbook_GPTQ_conflict_Llama-3.2-1B", "results_Llama-3.2-1B-x10tb.json")
 P2 = [("T2|their-rows|bos-row-deleted|sym-act|d0.01", "T1|their-rows|bos-kept|sym-act|d0.01"),
       ("T3|their-rows|no-bos|sym-act|d0.01", "T1|their-rows|bos-kept|sym-act|d0.01"),
       ("T6|anchor|our-windows|start-row-deleted|sym-act|d0.01", "T5|anchor|our-windows|start|sym-act|d0.01")]

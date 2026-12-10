@@ -1,7 +1,7 @@
 # Rev7 (9 Dec 2026): E29 sink-direction check, base Llama-3.2-1B, textbook GPTQ, damping 0.01, our 160 x 512 windows.
 # Question: why does the standard WikiText-2 protocol (39 of 40 windows start without the start token) favour
 # calibrations that leave the start token out? Predictions were frozen before the run in
-#   10_Rev7_Dec/FROZEN_PREDICTIONS_E29_9Dec2026.md
+#   10_Sink_direction_check/FROZEN_PREDICTIONS_E29_9Dec2026.md
 #   P1: error on s' (first tokens of standard windows 1..32, which sit at position 0 without the start token)
 #       is larger under keep than under omit, in both settings (asym, no act-order; sym + act-order).
 #   P2: error on s (the start token) is smaller under keep than under omit and than under delete.
@@ -15,7 +15,7 @@ import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 LATIN = {"en", "es", "fr", "de", "tr", "vi", "id", "sw", "yo"}
-F = sorted(glob.glob(os.path.join(HERE, "10_Rev7_Dec", "E29_*", "**", "results_*x11mech.json"), recursive=True))
+F = sorted(glob.glob(os.path.join(HERE, "10_Sink_direction_check", "E29_*", "**", "results_*x11mech.json"), recursive=True))
 assert F, "no E29 result file found"
 R = json.load(open(F[0]))
 assert R.get("partial") is False

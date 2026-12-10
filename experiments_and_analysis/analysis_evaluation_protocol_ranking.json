@@ -131,7 +131,7 @@
   {
    "model": "Llama-3.2-3B",
    "setting": "gptq_act",
-   "source": "6_Reviewer_Response_Experiments_25Nov\\E13a_Act-order_and_symmetric_Llama-3.2-3B\\results_Llama-3.2-3B-x7a.json",
+   "source": "6_Mechanism_and_settings_more_models\\E13a_Act-order_and_symmetric_Llama-3.2-3B\\results_Llama-3.2-3B-x7a.json",
    "row": {
     "omit": {
      "D": 4.994523474416901,
@@ -163,7 +163,7 @@
   {
    "model": "Llama-3.2-3B",
    "setting": "gptq_sym",
-   "source": "6_Reviewer_Response_Experiments_25Nov\\E13a_Act-order_and_symmetric_Llama-3.2-3B\\results_Llama-3.2-3B-x7b.json",
+   "source": "6_Mechanism_and_settings_more_models\\E13a_Act-order_and_symmetric_Llama-3.2-3B\\results_Llama-3.2-3B-x7b.json",
    "row": {
     "omit": {
      "D": 13.473007683089062,
@@ -195,7 +195,7 @@
   {
    "model": "Llama-3.2-3B",
    "setting": "gptq_sym_act",
-   "source": "6_Reviewer_Response_Experiments_25Nov\\E13a_Act-order_and_symmetric_Llama-3.2-3B\\results_Llama-3.2-3B-x7b.json",
+   "source": "6_Mechanism_and_settings_more_models\\E13a_Act-order_and_symmetric_Llama-3.2-3B\\results_Llama-3.2-3B-x7b.json",
    "row": {
     "omit": {
      "D": 7.685037389279826,
@@ -227,7 +227,7 @@
   {
    "model": "Qwen3-1.7B",
    "setting": "gptq_act",
-   "source": "6_Reviewer_Response_Experiments_25Nov\\E13a_Act-order_and_symmetric_Qwen3-1.7B\\results_Qwen3-1.7B-x7a.json",
+   "source": "6_Mechanism_and_settings_more_models\\E13a_Act-order_and_symmetric_Qwen3-1.7B\\results_Qwen3-1.7B-x7a.json",
    "row": {
     "omit": {
      "D": 7.907535241110302,
@@ -259,7 +259,7 @@
   {
    "model": "Qwen3-1.7B",
    "setting": "gptq_sym",
-   "source": "6_Reviewer_Response_Experiments_25Nov\\E13a_Act-order_and_symmetric_Qwen3-1.7B\\results_Qwen3-1.7B-x7b.json",
+   "source": "6_Mechanism_and_settings_more_models\\E13a_Act-order_and_symmetric_Qwen3-1.7B\\results_Qwen3-1.7B-x7b.json",
    "row": {
     "omit": {
      "D": 13.0294367225995,
@@ -291,7 +291,7 @@
   {
    "model": "Qwen3-1.7B",
    "setting": "gptq_sym_act",
-   "source": "6_Reviewer_Response_Experiments_25Nov\\E13a_Act-order_and_symmetric_Qwen3-1.7B\\results_Qwen3-1.7B-x7b.json",
+   "source": "6_Mechanism_and_settings_more_models\\E13a_Act-order_and_symmetric_Qwen3-1.7B\\results_Qwen3-1.7B-x7b.json",
    "row": {
     "omit": {
      "D": 11.087765471438896,
@@ -323,7 +323,7 @@
   {
    "model": "Llama-3.2-1B-Instruct",
    "setting": "gptq",
-   "source": "6_Reviewer_Response_Experiments_25Nov\\E14_Instruct_sink_row_weight_and_translation_Llama-3.2-1B-Instruct\\results_Llama-3.2-1B-Instruct-x8a.json",
+   "source": "6_Mechanism_and_settings_more_models\\E14_Instruct_sink_row_weight_and_translation_Llama-3.2-1B-Instruct\\results_Llama-3.2-1B-Instruct-x8a.json",
    "row": {
     "omit": {
      "D": 44.15398976161146,
@@ -355,7 +355,7 @@
   {
    "model": "Llama-3.2-1B-Instruct",
    "setting": "gptq_act",
-   "source": "6_Reviewer_Response_Experiments_25Nov\\E14_Instruct_sink_row_weight_and_translation_Llama-3.2-1B-Instruct\\results_Llama-3.2-1B-Instruct-x8a.json",
+   "source": "6_Mechanism_and_settings_more_models\\E14_Instruct_sink_row_weight_and_translation_Llama-3.2-1B-Instruct\\results_Llama-3.2-1B-Instruct-x8a.json",
    "row": {
     "omit": {
      "D": 19.510462898943832,
@@ -387,7 +387,7 @@
   {
    "model": "Llama-3.2-1B-Instruct",
    "setting": "gptq_sym",
-   "source": "6_Reviewer_Response_Experiments_25Nov\\E14_Instruct_sink_row_weight_and_translation_Llama-3.2-1B-Instruct\\results_Llama-3.2-1B-Instruct-x8b.json",
+   "source": "6_Mechanism_and_settings_more_models\\E14_Instruct_sink_row_weight_and_translation_Llama-3.2-1B-Instruct\\results_Llama-3.2-1B-Instruct-x8b.json",
    "row": {
     "omit": {
      "D": 48.94040476158797,
@@ -419,7 +419,7 @@
   {
    "model": "Llama-3.2-1B-Instruct",
    "setting": "gptq_sym_act",
-   "source": "6_Reviewer_Response_Experiments_25Nov\\E14_Instruct_sink_row_weight_and_translation_Llama-3.2-1B-Instruct\\results_Llama-3.2-1B-Instruct-x8b.json",
+   "source": "6_Mechanism_and_settings_more_models\\E14_Instruct_sink_row_weight_and_translation_Llama-3.2-1B-Instruct\\results_Llama-3.2-1B-Instruct-x8b.json",
    "row": {
     "omit": {
      "D": 23.54358523400706,
@@ -451,7 +451,7 @@
   {
    "model": "Qwen2.5-1.5B-Instruct",
    "setting": "gptq",
-   "source": "6_Reviewer_Response_Experiments_25Nov\\E14_Instruct_sink_row_weight_and_translation_Qwen2.5-1.5B-Instruct\\results_Qwen2.5-1.5B-Instruct-x8a.json",
+   "source": "6_Mechanism_and_settings_more_models\\E14_Instruct_sink_row_weight_and_translation_Qwen2.5-1.5B-Instruct\\results_Qwen2.5-1.5B-Instruct-x8a.json",
    "row": {
     "omit": {
      "D": 10.91596097510774,
@@ -483,7 +483,7 @@
   {
    "model": "Qwen2.5-1.5B-Instruct",
    "setting": "gptq_sym",
-   "source": "6_Reviewer_Response_Experiments_25Nov\\E14_Instruct_sink_row_weight_and_translation_Qwen2.5-1.5B-Instruct\\results_Qwen2.5-1.5B-Instruct-x8b.json",
+   "source": "6_Mechanism_and_settings_more_models\\E14_Instruct_sink_row_weight_and_translation_Qwen2.5-1.5B-Instruct\\results_Qwen2.5-1.5B-Instruct-x8b.json",
    "row": {
     "omit": {
      "D": 14.361735539611194,
@@ -515,7 +515,7 @@
   {
    "model": "Qwen2.5-1.5B-Instruct",
    "setting": "gptq_act",
-   "source": "6_Reviewer_Response_Experiments_25Nov\\E14_Instruct_sink_row_weight_and_translation_Qwen2.5-1.5B-Instruct\\results_Qwen2.5-1.5B-Instruct-x8c.json",
+   "source": "6_Mechanism_and_settings_more_models\\E14_Instruct_sink_row_weight_and_translation_Qwen2.5-1.5B-Instruct\\results_Qwen2.5-1.5B-Instruct-x8c.json",
    "row": {
     "omit": {
      "D": 10.970031828797053,
@@ -547,7 +547,7 @@
   {
    "model": "Qwen2.5-1.5B-Instruct",
    "setting": "gptq_sym_act",
-   "source": "6_Reviewer_Response_Experiments_25Nov\\E14_Instruct_sink_row_weight_and_translation_Qwen2.5-1.5B-Instruct\\results_Qwen2.5-1.5B-Instruct-x8d.json",
+   "source": "6_Mechanism_and_settings_more_models\\E14_Instruct_sink_row_weight_and_translation_Qwen2.5-1.5B-Instruct\\results_Qwen2.5-1.5B-Instruct-x8d.json",
    "row": {
     "omit": {
      "D": 11.931214905853,
@@ -675,7 +675,7 @@
   {
    "model": "Llama-3.2-3B",
    "setting": "gptq",
-   "source": "6_Reviewer_Response_Experiments_25Nov\\E12a_Mechanism_dose_response_random_control_Llama-3.2-3B\\results_Llama-3.2-3B-x6.json",
+   "source": "6_Mechanism_and_settings_more_models\\E12a_Mechanism_dose_response_random_control_Llama-3.2-3B\\results_Llama-3.2-3B-x6.json",
    "row": {
     "omit": {
      "D": 9.144997350866598,
@@ -791,7 +791,7 @@
   {
    "model": "Llama-3.2-1B",
    "setting": "GPTQModel, their recipe + rows",
-   "source": "9_Rev6_Dec/E23_GPTQModel_conflict_Llama-3.2-1B/results_Llama-3.2-1B-x10gm.json",
+   "source": "9_Toolkit_conflict_and_Belebele/E23_GPTQModel_conflict_Llama-3.2-1B/results_Llama-3.2-1B-x10gm.json",
    "row": {
     "keep": {
      "D": 12.970980187918034,
@@ -817,7 +817,7 @@
   {
    "model": "Llama-3.2-1B",
    "setting": "GPTQModel, their recipe, our windows",
-   "source": "9_Rev6_Dec/E23_GPTQModel_conflict_Llama-3.2-1B/results_Llama-3.2-1B-x10gm.json",
+   "source": "9_Toolkit_conflict_and_Belebele/E23_GPTQModel_conflict_Llama-3.2-1B/results_Llama-3.2-1B-x10gm.json",
    "row": {
     "keep": {
      "D": 15.576503495602115,
@@ -843,7 +843,7 @@
   {
    "model": "Llama-3.2-1B",
    "setting": "GPTQModel, our config",
-   "source": "9_Rev6_Dec/E23_GPTQModel_conflict_Llama-3.2-1B/results_Llama-3.2-1B-x10gm.json",
+   "source": "9_Toolkit_conflict_and_Belebele/E23_GPTQModel_conflict_Llama-3.2-1B/results_Llama-3.2-1B-x10gm.json",
    "row": {
     "keep": {
      "D": 10.600829406521436,
@@ -869,7 +869,7 @@
   {
    "model": "Llama-3.2-1B",
    "setting": "textbook, their rows, sym+act",
-   "source": "9_Rev6_Dec/E24_Textbook_GPTQ_conflict_Llama-3.2-1B/results_Llama-3.2-1B-x10tb.json",
+   "source": "9_Toolkit_conflict_and_Belebele/E24_Textbook_GPTQ_conflict_Llama-3.2-1B/results_Llama-3.2-1B-x10tb.json",
    "row": {
     "keep": {
      "D": 15.165253473367768,

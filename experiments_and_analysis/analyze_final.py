@@ -17,7 +17,7 @@ B = 20000
 def load_model_runs():
     runs = {}
     for f in sorted(glob.glob(os.path.join(HERE, "*", "*", "results_*.json"))):
-        if skip_folder(f):
+        if skip_folder(f) or os.path.basename(os.path.dirname(os.path.dirname(f))).startswith(("6_", "7_", "8_", "9_", "10_", "11_")):   # groups added after this script (20 Nov)
             continue
         R = json.load(open(f))
         name = os.path.basename(f)[8:-5].rsplit("-", 1)[0]  # results_<Model>-<part>.json

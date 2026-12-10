@@ -143,8 +143,8 @@ def dlang(nb, v, l):
     return 100.0 * (np.sum(nb[v][l]) / np.sum(nb["base"][l]) - 1.0)
 
 say("\n== 10. Which evaluation picks the FLORES-best calibration (RQ2, 29 cells)")
-TB = rd("9_Rev6_Dec/E24_Textbook_GPTQ_conflict_Llama-3.2-1B/results_Llama-3.2-1B-x10tb.json")
-GM = rd("9_Rev6_Dec/E23_GPTQModel_conflict_Llama-3.2-1B/results_Llama-3.2-1B-x10gm.json")
+TB = rd("9_Toolkit_conflict_and_Belebele/E24_Textbook_GPTQ_conflict_Llama-3.2-1B/results_Llama-3.2-1B-x10tb.json")
+GM = rd("9_Toolkit_conflict_and_Belebele/E23_GPTQModel_conflict_Llama-3.2-1B/results_Llama-3.2-1B-x10gm.json")
 # meaning of wikitext_ppl = [a, b] in the main engines (final_resident.py wt_ppl): a = all 2048-token test windows,
 # none with the start token; b = the same windows with the start token put first. The Rev6 files (make_rev6.py
 # wt2_ppl) use the first 40 windows, the first of which carries the start token (GPTQ-paper style), so their base
@@ -231,7 +231,7 @@ def acc(R, v):
     g = R["bele_gold"]; per = [np.mean([int(np.argmax(q)) == a for q, a in zip(R["bele"][v][l], g[l])]) for l in g]
     return 100.0 * float(np.mean(per))
 for m, w in (("Llama-3.2-3B", 5.6), ("Llama-3.1-8B", 5.1)):
-    new = json.load(open(glob.glob(os.path.join(HERE, "9_Rev6_Dec", "E*_Belebele_*", "results_%s-bele.json" % m))[0]))
+    new = json.load(open(glob.glob(os.path.join(HERE, "9_Toolkit_conflict_and_Belebele", "E*_Belebele_*", "results_%s-bele.json" % m))[0]))
     old = rd("1_Main_Result_GPTQ_vs_RTN_10_models/" + REFB[m])
     assert new["bele_gold"] == old["bele_gold"]
     check("%s start token alone" % m, acc(old, K("EN", "0.1", "bos")) - acc(new, K("EN", "0.1", "mid")), w, 0.06)

@@ -70,13 +70,13 @@ for model, pat in (("Mistral-7B", "1_*/E02d*Mistral-7B_English_calibration/resul
     row = {name: dict(D=Dmean(A, k, L), bn=Dl(A, k, "bn"), std=W[k][0], start=W[k][1])
            for name, k in (("omit", "gptq|EN|0.01|mid|d0"), ("keep", "gptq|EN|0.01|bos|d0"))}
     cells.append(dict(model=model, setting="gptq (keep vs omit only)", source=os.path.relpath(f, HERE), row=row))
-REV6 = [("9_Rev6_Dec/E23_GPTQModel_conflict_Llama-3.2-1B/results_Llama-3.2-1B-x10gm.json", "GPTQModel, their recipe + rows",
+REV6 = [("9_Toolkit_conflict_and_Belebele/E23_GPTQModel_conflict_Llama-3.2-1B/results_Llama-3.2-1B-x10gm.json", "GPTQModel, their recipe + rows",
          {"keep": "GM1|their-recipe|their-rows|bs8|keep", "delete": "GM2|their-recipe|their-rows|bs8|exclude"}),
-        ("9_Rev6_Dec/E23_GPTQModel_conflict_Llama-3.2-1B/results_Llama-3.2-1B-x10gm.json", "GPTQModel, their recipe, our windows",
+        ("9_Toolkit_conflict_and_Belebele/E23_GPTQModel_conflict_Llama-3.2-1B/results_Llama-3.2-1B-x10gm.json", "GPTQModel, their recipe, our windows",
          {"keep": "GM5|their-recipe|our-windows|keep", "delete": "GM6|their-recipe|our-windows|exclude"}),
-        ("9_Rev6_Dec/E23_GPTQModel_conflict_Llama-3.2-1B/results_Llama-3.2-1B-x10gm.json", "GPTQModel, our config",
+        ("9_Toolkit_conflict_and_Belebele/E23_GPTQModel_conflict_Llama-3.2-1B/results_Llama-3.2-1B-x10gm.json", "GPTQModel, our config",
          {"keep": "GM7|e15-config|our-windows|keep", "delete": "GM8|e15-config|our-windows|exclude"}),
-        ("9_Rev6_Dec/E24_Textbook_GPTQ_conflict_Llama-3.2-1B/results_Llama-3.2-1B-x10tb.json", "textbook, their rows, sym+act",
+        ("9_Toolkit_conflict_and_Belebele/E24_Textbook_GPTQ_conflict_Llama-3.2-1B/results_Llama-3.2-1B-x10tb.json", "textbook, their rows, sym+act",
          {"keep": "T1|their-rows|bos-kept|sym-act|d0.01", "delete": "T2|their-rows|bos-row-deleted|sym-act|d0.01",
           "omit": "T3|their-rows|no-bos|sym-act|d0.01"})]
 for f, setting, keys in REV6:

@@ -1,0 +1,14 @@
+# Only needed to re-run the GPU experiments in gpu_code/ (not needed for reproduce.py).
+# Versions as printed in the run logs; the runs used single 16 GB NVIDIA T4 GPUs (a few used an L4).
+torch==2.11.0          # +cu130; E15 and E23 (GPTQModel runs): torch 2.15.0+cu132
+transformers==5.20.2   # E15: 5.24.1; E23: 5.27.0
+datasets==4.8.5        # printed only by the E23 and E33 runs; the other logs do not record it
+safetensors
+huggingface_hub
+psutil
+packaging
+numpy
+scipy
+# Toolkit runs only:
+# gptqmodel==7.12.2    # E15 (GPTQModel end to end)
+# gptqmodel==7.15.0    # E23 (GPTQModel conflict, Table 4)

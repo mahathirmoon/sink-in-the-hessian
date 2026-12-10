@@ -1,7 +1,7 @@
 # Belebele: the effect of the start token ALONE, at equal damping.
 # Earlier runs had Belebele only for English calibration without the start token at damping .01 and with the start
 # token at damping .1, so their difference mixed the start-token effect with the damping effect. The Dec 2026 runs
-# (folder 9_Rev6_Dec, E24-E27) add English calibration without the start token at damping .1. This script pairs
+# (folder 9_Toolkit_conflict_and_Belebele, E24-E27) add English calibration without the start token at damping .1. This script pairs
 # each new run with the model's earlier file (same 300 questions, same 21 languages) and reports, with a paired
 # cluster bootstrap over questions (a question is resampled jointly across languages):
 #   start token alone        = EN with start token .1  - EN without start token .1
@@ -48,7 +48,7 @@ def fmt(r):
 
 if __name__ == "__main__":
     out = {}
-    for f in sorted(glob.glob(os.path.join(HERE, "9_Rev6_Dec", "E*_Belebele_*", "results_*-bele.json"))):
+    for f in sorted(glob.glob(os.path.join(HERE, "9_Toolkit_conflict_and_Belebele", "E*_Belebele_*", "results_*-bele.json"))):
         N = json.load(open(f))
         m = os.path.basename(f)[8:-len("-bele.json")]
         O = json.load(open(os.path.join(HERE, REF[m])))

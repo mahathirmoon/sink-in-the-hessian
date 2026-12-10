@@ -70,7 +70,8 @@ for f1 in sorted(glob.glob(os.path.join(HERE, "2_Cause_Start_Token_Row/E05-06_*"
         _, N4 = load(f4)
         main = {}
         for f in glob.glob(os.path.join(HERE, "*", "*", "results_%s-*.json" % m)):
-            if A.skip_folder(f) or os.path.basename(os.path.dirname(f)).startswith("x"):
+            if A.skip_folder(f) or os.path.basename(os.path.dirname(f)).startswith("x") \
+                    or os.path.basename(os.path.dirname(os.path.dirname(f))).startswith(("6_", "7_", "8_", "9_", "10_", "11_")):   # groups added after this script (20 Nov)
                 continue
             main.update(load(f)[1])
         print("  X4 draws: mean D per draw (d0-d2 from the main grid, d3-d4 new); RTN mean D %.2f" % np.mean([D(N4, "rtn", l) for l in langs]))

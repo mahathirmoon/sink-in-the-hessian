@@ -30,6 +30,13 @@
  "x2sgpt_qwen17": "4_Other_Methods_and_C4_Data/E11_SparseGPT_bug_fixed_rerun_Qwen3-1.7B",
  "x6_llama1b": "3_Mechanism_and_Toolkit_Settings/E12_Mechanism_dose_response_random_control_Llama-3.2-1B",
  "x7_llama1b": "3_Mechanism_and_Toolkit_Settings/E13_Act-order_and_symmetric_quantization_Llama-3.2-1B",
- "figures": "figures",
- "_code_backup": "_code_backup"
+ "_code_backup": "../gpu_code",
+ "6_Reviewer_Response_Experiments_25Nov": "6_Mechanism_and_settings_more_models",
+ "7_Second_Reviewer_Response_Experiments_28Nov": "7_Held-out_families_cap_and_diagnostics",
+ "8_Final_Held-out_Cap_Test_1Dec": "8_Held-out_cap_test",
+ "9_Rev6_Dec": "9_Toolkit_conflict_and_Belebele",
+ "10_Rev7_Dec": "10_Sink_direction_check",
+ "11_Rev8_Dec": "11_First_tokens_mixed_calibration_chat",
+ "3_Experiments_and_Analysis": ".",
+ "FINAL_PAPER/4_Code": "../gpu_code"
 }

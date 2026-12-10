@@ -39,8 +39,8 @@ def load():
         R = json.load(open(f))
         if "nll_bits" not in R:          # diagnostics-only files (no FLORES grid)
             continue
-        if os.path.basename(os.path.dirname(os.path.dirname(f))).startswith(("6_", "7_", "8_")):
-            continue                     # this analysis was frozen on 20 Nov 2026, before groups 6_-8_ existed
+        if os.path.basename(os.path.dirname(os.path.dirname(f))).startswith(("6_", "7_", "8_", "9_", "10_", "11_")):
+            continue                     # this analysis was frozen on 20 Nov 2026, before groups 6_-11_ existed
         name = os.path.basename(f)[8:-5].rsplit("-", 1)[0]
         d = runs.setdefault(name, {"nll": {}, "langs": R["langs"]})
         d["bytes"] = {l: np.array(v, float) for l, v in R["bytes"].items()}

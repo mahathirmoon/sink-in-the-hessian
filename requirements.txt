@@ -1,0 +1,8 @@
+# Everything needed to rebuild the paper's numbers, tables and figures on a CPU (python reproduce.py).
+# These are the versions the committed outputs were checked with (Python 3.12.10).
+# Other recent versions also work: JSON numbers may then differ in the last digit of a float, which
+# reproduce.py reports as "same numbers"; every rounded number in the .txt outputs stays identical.
+numpy==2.4.6
+scipy==1.17.1
+matplotlib==3.11.1
+mpmath==1.3.0

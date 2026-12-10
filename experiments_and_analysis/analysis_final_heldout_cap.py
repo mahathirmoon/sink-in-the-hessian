@@ -1,11 +1,11 @@
 # Final held-out cap test (1 Dec 2026). Scores the predictions frozen in
-# 8_Final_Held-out_Cap_Test_1Dec/FROZEN_RECIPE_AND_PREDICTIONS_1Dec2026.md. Written BEFORE the results arrived.
+# 8_Held-out_cap_test/FROZEN_RECIPE_AND_PREDICTIONS_1Dec2026.md. Written BEFORE the results arrived.
 # Run: python -I analysis_final_heldout_cap.py   -> analysis_final_heldout_cap.txt / .json
 import glob, json, os
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-G7 = os.path.join(HERE, "7_Second_Reviewer_Response_Experiments_28Nov"); G8 = os.path.join(HERE, "8_Final_Held-out_Cap_Test_1Dec")
+G7 = os.path.join(HERE, "7_Held-out_families_cap_and_diagnostics"); G8 = os.path.join(HERE, "8_Held-out_cap_test")
 out, J = [], []
 def say(s=""):
     print(s); out.append(s)

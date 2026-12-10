@@ -33,7 +33,7 @@ def bele_acc(R, v):
 files = sorted(glob.glob(os.path.join(HERE, "*", "*", "results_*.json")))
 for f in files:
     folder = os.path.basename(os.path.dirname(f))
-    if skip_folder(f):
+    if skip_folder(f) or os.path.basename(os.path.dirname(os.path.dirname(f))).startswith(("6_", "7_", "8_", "9_", "10_", "11_")):   # groups added after this script (20 Nov)
         continue
     R = json.load(open(f)); L = R["langs"]
     model = os.path.basename(f)[8:-5].rsplit("-", 1)[0]
